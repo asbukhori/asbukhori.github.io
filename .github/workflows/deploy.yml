@@ -24,12 +24,16 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
-      - name: Enable Corepack and install dependencies with Yarn
+      - name: Ensure Yarn and install dependencies
         run: |
-          corepack enable
-          yarn install
+          node -v
+          if ! command -v yarn >/dev/null 2>&1; then
+            npm install -g yarn
+          fi
+          yarn -v
+          yarn install --production=false
 
       - name: Build production bundle
         run: yarn build
