@@ -27,11 +27,11 @@ const emit = defineEmits(['select'])
         @click.prevent="emit('select', 'home')"
         class="flex items-center gap-3 group"
       >
-        <span
-          class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-chelsea-blue font-display text-sm font-extrabold tracking-wider text-white shadow-md shadow-chelsea-blue/40 transition group-hover:bg-chelsea-bright"
-        >
-          {{ profileData.shortName }}
-        </span>
+        <img
+          :src="profileData.heroMobileImage"
+          :alt="profileData.name"
+          class="h-10 w-10 rounded-full border-2 border-chelsea-blue bg-chelsea-900 object-cover object-top shadow-md shadow-chelsea-blue/40 transition group-hover:border-chelsea-bright"
+        />
         <div class="hidden lg:block leading-tight">
           <p class="font-display text-sm font-bold text-white">{{ profileData.name }}</p>
           <p class="text-xs text-chelsea-sky">{{ profileData.role }}</p>
