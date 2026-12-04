@@ -5,15 +5,16 @@ export const portfolios = [
     "domain": "syariahrooms.com",
     "tahun": 2017,
     "tahunn": 2018,
-    "powered": "Syairahrooms Hospitality",
+    "powered": "Syariahrooms Hospitality",
     "klien": "CV. Alfath Berkah Mandiri",
     "jenis": "Information System",
-    "lingkup": "Lodging Accomodation",
+    "lingkup": "Lodging Accommodation",
     "tim": "3",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/1-syariahrooms.jpg"
+    "gambar": "/img/portfolios/1-syariahrooms.jpg",
+    "contextType": "built"
   },
   {
     "id": "kelola.net",
@@ -27,9 +28,10 @@ export const portfolios = [
     "lingkup": "Health Tech",
     "tim": "3",
     "posisi": "Project Leader",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/2-kelola.jpg"
+    "gambar": "/img/portfolios/2-kelola.jpg",
+    "contextType": "built"
   },
   {
     "id": "kelolapasien",
@@ -43,9 +45,10 @@ export const portfolios = [
     "lingkup": "Health Tech",
     "tim": "2",
     "posisi": "Project Leader",
-    "teknologi": "Codeigniter 3, MySQL, Kotlin, Firebase",
+    "teknologi": "CodeIgniter 3, MySQL, Kotlin, Firebase",
     "done": false,
-    "gambar": "/img/portfolios/3-kelolapasien.jpg"
+    "gambar": "/img/portfolios/3-kelolapasien.jpg",
+    "contextType": "built"
   },
   {
     "id": "gigisehat",
@@ -59,9 +62,10 @@ export const portfolios = [
     "lingkup": "Health Tech",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/4-gigisehat.jpg"
+    "gambar": "/img/portfolios/4-gigisehat.jpg",
+    "contextType": "built"
   },
   {
     "id": "ruangpraktek",
@@ -75,9 +79,10 @@ export const portfolios = [
     "lingkup": "Health Teleconsultation",
     "tim": "3",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/5-ruangpraktek.jpg"
+    "gambar": "/img/portfolios/5-ruangpraktek.jpg",
+    "contextType": "built"
   },
   {
     "id": "ruangpraktekdokter",
@@ -91,9 +96,10 @@ export const portfolios = [
     "lingkup": "Health Teleconsultation",
     "tim": "3",
     "posisi": "Backend Developer",
-    "teknologi": "Codeigniter 3, MySQL, Kotlin, Firebase",
+    "teknologi": "CodeIgniter 3, MySQL, Kotlin, Firebase",
     "done": true,
-    "gambar": "/img/portfolios/6-ruangpraktekdokter.jpg"
+    "gambar": "/img/portfolios/6-ruangpraktekdokter.jpg",
+    "contextType": "built"
   },
   {
     "id": "ruangpraktekpasien",
@@ -107,9 +113,10 @@ export const portfolios = [
     "lingkup": "Health Teleconsultation",
     "tim": "3",
     "posisi": "Backend Developer",
-    "teknologi": "Codeigniter 3, MySQL, Kotlin, Firebase",
+    "teknologi": "CodeIgniter 3, MySQL, Kotlin, Firebase",
     "done": true,
-    "gambar": "/img/portfolios/7-ruangpraktekpasien.jpg"
+    "gambar": "/img/portfolios/7-ruangpraktekpasien.jpg",
+    "contextType": "built"
   },
   {
     "id": "erahn.id",
@@ -123,9 +130,10 @@ export const portfolios = [
     "lingkup": "Pawnshop",
     "tim": "3",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/8-erahn.jpg"
+    "gambar": "/img/portfolios/8-erahn.jpg",
+    "contextType": "built"
   },
   {
     "id": "koperasimuliajayaabadi",
@@ -139,13 +147,14 @@ export const portfolios = [
     "lingkup": "Crowdfunding",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/9-moliajayaabadi.jpg"
+    "gambar": "/img/portfolios/9-moliajayaabadi.jpg",
+    "contextType": "built"
   },
   {
     "id": "pekatala",
-    "nama": "PEKATALA - Pedoman Kalender Tanam Rumpur Laut",
+    "nama": "PEKATALA - Pedoman Kalender Tanam Rumput Laut",
     "domain": "pekatala.id",
     "tahun": 2019,
     "tahunn": 2019,
@@ -155,9 +164,10 @@ export const portfolios = [
     "lingkup": "Productivity Tools",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/10-pekatala.jpg"
+    "gambar": "/img/portfolios/10-pekatala.jpg",
+    "contextType": "built"
   },
   {
     "id": "pekatalaapp",
@@ -171,9 +181,10 @@ export const portfolios = [
     "lingkup": "Productivity Tools",
     "tim": "3",
     "posisi": "Backend Developer",
-    "teknologi": "Codeigniter 3, MySQL, Kotlin, Firebase",
+    "teknologi": "CodeIgniter 3, MySQL, Kotlin, Firebase",
     "done": true,
-    "gambar": "/img/portfolios/11-pekatalaapp.jpg"
+    "gambar": "/img/portfolios/11-pekatalaapp.jpg",
+    "contextType": "built"
   },
   {
     "id": "timangapp",
@@ -181,15 +192,16 @@ export const portfolios = [
     "domain": "https://play.google.com/store/apps/details?id=com.projek.timang",
     "tahun": 2020,
     "tahunn": 2020,
-    "powered": "Me",
+    "powered": "Personal Project",
     "klien": "Indonesian Health Innovation and Collaboration Institute (IHCI Institute)",
     "jenis": "Mobile Application",
-    "lingkup": "Healtcare",
+    "lingkup": "Healthcare",
     "tim": "2",
     "posisi": "Project Leader",
-    "teknologi": "Codeigniter 3, MySQL, Flutter, Firebase",
+    "teknologi": "CodeIgniter 3, MySQL, Flutter, Firebase",
     "done": true,
-    "gambar": "/img/portfolios/12-timangapp.jpg"
+    "gambar": "/img/portfolios/12-timangapp.jpg",
+    "contextType": "personal"
   },
   {
     "id": "kelolastres",
@@ -200,13 +212,14 @@ export const portfolios = [
     "powered": "Kelola.net",
     "klien": "PT. Alfath Teknologi Kreatif",
     "jenis": "Web Application",
-    "lingkup": "Healtcare",
+    "lingkup": "Healthcare",
     "tim": "1",
     "posisi": "Fullstack Developer",
     "teknologi": "PHP Native",
     "done": true,
     "gambar": "/img/portfolios/13-kelolastres.jpg",
-    "copyright": ""
+    "copyright": "",
+    "contextType": "built"
   },
   {
     "id": "gigikeluarga",
@@ -217,12 +230,13 @@ export const portfolios = [
     "powered": "Alfath Tech",
     "klien": "Tim Pengabdian Masyarakat Departemen Ilmu Kesehatan Gigi Masyarakat (IKGM)",
     "jenis": "Website",
-    "lingkup": "Healtcare",
+    "lingkup": "Healthcare",
     "tim": "2",
     "posisi": "Project Leader",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/14-gigikeluarga.png"
+    "gambar": "/img/portfolios/14-gigikeluarga.png",
+    "contextType": "built"
   },
   {
     "id": "tlc",
@@ -236,9 +250,10 @@ export const portfolios = [
     "lingkup": "e-Ticket",
     "tim": "2",
     "posisi": "Project Leader",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/15-tlcdentalcare.jpg"
+    "gambar": "/img/portfolios/15-tlcdentalcare.jpg",
+    "contextType": "built"
   },
   {
     "id": "bhanex",
@@ -252,9 +267,10 @@ export const portfolios = [
     "lingkup": "Online Shop",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/16-bhanex.jpeg"
+    "gambar": "/img/portfolios/16-bhanex.jpeg",
+    "contextType": "built"
   },
   {
     "id": "teamkreatif",
@@ -268,9 +284,10 @@ export const portfolios = [
     "lingkup": "Social Media Content Management",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/17-teamkreatif.jpeg"
+    "gambar": "/img/portfolios/17-teamkreatif.jpeg",
+    "contextType": "built"
   },
   {
     "id": "propertibersama",
@@ -284,9 +301,10 @@ export const portfolios = [
     "lingkup": "Developer Property",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/18-propertibersama.jpg"
+    "gambar": "/img/portfolios/18-propertibersama.jpg",
+    "contextType": "built"
   },
   {
     "id": "maharajavillage",
@@ -300,9 +318,10 @@ export const portfolios = [
     "lingkup": "Developer Property",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/19-maharajavillage.jpeg"
+    "gambar": "/img/portfolios/19-maharajavillage.jpeg",
+    "contextType": "built"
   },
   {
     "id": "griyajoyokost",
@@ -316,9 +335,10 @@ export const portfolios = [
     "lingkup": "Developer Property",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/default.jpeg"
+    "gambar": "/img/portfolios/default.jpeg",
+    "contextType": "built"
   },
   {
     "id": "sengguruhboardinghouse",
@@ -332,9 +352,10 @@ export const portfolios = [
     "lingkup": "Developer Property",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/default.jpeg"
+    "gambar": "/img/portfolios/default.jpeg",
+    "contextType": "built"
   },
   {
     "id": "villatelandalusia",
@@ -348,9 +369,10 @@ export const portfolios = [
     "lingkup": "Developer Property",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/default.jpeg"
+    "gambar": "/img/portfolios/default.jpeg",
+    "contextType": "built"
   },
   {
     "id": "mamiproperti",
@@ -364,9 +386,10 @@ export const portfolios = [
     "lingkup": "Developer Property",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/23-mamiproperti.png"
+    "gambar": "/img/portfolios/23-mamiproperti.png",
+    "contextType": "built"
   },
   {
     "id": "temasvictory",
@@ -380,9 +403,10 @@ export const portfolios = [
     "lingkup": "Developer Property",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/24-temasvictory.png"
+    "gambar": "/img/portfolios/24-temasvictory.png",
+    "contextType": "built"
   },
   {
     "id": "deensajayainternational",
@@ -398,7 +422,8 @@ export const portfolios = [
     "posisi": "Project Leader",
     "teknologi": "Bootstrap",
     "done": true,
-    "gambar": "/img/portfolios/25-deensajayainternational.png"
+    "gambar": "/img/portfolios/25-deensajayainternational.png",
+    "contextType": "built"
   },
   {
     "id": "sentralselulerindonesia",
@@ -412,9 +437,10 @@ export const portfolios = [
     "lingkup": "Company Profile",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/26-ptssi.jpeg"
+    "gambar": "/img/portfolios/26-ptssi.jpeg",
+    "contextType": "built"
   },
   {
     "id": "snacktelasin",
@@ -430,7 +456,8 @@ export const portfolios = [
     "posisi": "Project Leader",
     "teknologi": "Bootstrap",
     "done": true,
-    "gambar": "/img/portfolios/27-telasin.jpg"
+    "gambar": "/img/portfolios/27-telasin.jpg",
+    "contextType": "built"
   },
   {
     "id": "achsaniahendratmi",
@@ -444,9 +471,10 @@ export const portfolios = [
     "lingkup": "Personal Blog",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/28-achsaniahendratmi.jpeg"
+    "gambar": "/img/portfolios/28-achsaniahendratmi.jpeg",
+    "contextType": "built"
   },
   {
     "id": "dostingbeautypremium",
@@ -460,9 +488,10 @@ export const portfolios = [
     "lingkup": "Membership Management",
     "tim": "3",
     "posisi": "Project Leader",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": false,
-    "gambar": "/img/portfolios/29-dostingbeautypremium.jpeg"
+    "gambar": "/img/portfolios/29-dostingbeautypremium.jpeg",
+    "contextType": "built"
   },
   {
     "id": "ikazi",
@@ -470,15 +499,16 @@ export const portfolios = [
     "domain": "ikazi.com",
     "tahun": 2017,
     "tahunn": 2017,
-    "powered": "Me",
+    "powered": "Personal Project",
     "klien": "Ikatan Alumni Jurusan Gigi Fakultas Kedokteran Universitas Brawijaya",
     "jenis": "Information System",
     "lingkup": "Membership Management",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/30-ikazi.jpg"
+    "gambar": "/img/portfolios/30-ikazi.jpg",
+    "contextType": "personal"
   },
   {
     "id": "dapayweb",
@@ -486,15 +516,16 @@ export const portfolios = [
     "domain": "dapay.id",
     "tahun": 2021,
     "tahunn": 2022,
-    "powered": "Me",
+    "powered": "Personal Project",
     "klien": "Dapay",
     "jenis": "Web Application",
     "lingkup": "e-Wallet",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL, ReactJS",
+    "teknologi": "CodeIgniter 3, MySQL, ReactJS",
     "done": true,
-    "gambar": "/img/portfolios/31-dapayid.jpeg"
+    "gambar": "/img/portfolios/31-dapayid.jpeg",
+    "contextType": "personal"
   },
   {
     "id": "dapayapp",
@@ -502,15 +533,16 @@ export const portfolios = [
     "domain": "-",
     "tahun": 2021,
     "tahunn": 2022,
-    "powered": "Me",
+    "powered": "Personal Project",
     "klien": "Dapay",
     "jenis": "Mobile Application",
     "lingkup": "e-Wallet",
     "tim": "1",
     "posisi": "Fullstack Developer",
-    "teknologi": "Codeigniter 3, MySQL, Flutter, Firebase",
+    "teknologi": "CodeIgniter 3, MySQL, Flutter, Firebase",
     "done": true,
-    "gambar": "/img/portfolios/default.jpeg"
+    "gambar": "/img/portfolios/default.jpeg",
+    "contextType": "personal"
   },
   {
     "id": "ttsbahasaarab",
@@ -518,14 +550,15 @@ export const portfolios = [
     "domain": "ttsbahasaarab-mkbaum.com",
     "tahun": 2020,
     "tahunn": 2021,
-    "powered": "Me",
+    "powered": "Personal Project",
     "klien": "Project Akhir S2 Bahasa Arab Universitas Negeri Malang",
     "jenis": "Web Application",
     "lingkup": "Game",
     "tim": "2",
     "posisi": "Project Leader",
-    "teknologi": "Codeigniter 3, MySQL",
+    "teknologi": "CodeIgniter 3, MySQL",
     "done": true,
-    "gambar": "/img/portfolios/33-ttsbahasaarab.jpeg"
+    "gambar": "/img/portfolios/33-ttsbahasaarab.jpeg",
+    "contextType": "personal"
   }
 ]

@@ -39,6 +39,16 @@ function formatYear(item) {
   return item.tahunn && item.tahunn !== item.tahun ? `${item.tahun} – ${item.tahunn}` : `${item.tahun}`
 }
 
+function formatContext(item) {
+  if (item.contextType === 'personal' || item.powered === 'Personal Project') {
+    return 'Personal Project'
+  }
+  if (item.contextType === 'developed') {
+    return `Developed at ${item.powered}`
+  }
+  return `Built at ${item.powered}`
+}
+
 function openModal(item) {
   selected.value = item
   document.body.style.overflow = 'hidden'
@@ -171,7 +181,7 @@ onBeforeUnmount(() => {
               <h3 class="mt-0.5 font-display text-lg font-extrabold text-white sm:text-xl">
                 {{ selected.nama }}
               </h3>
-              <p class="mt-0.5 text-xs text-slate-400">Powered by: {{ selected.powered }}</p>
+              <p class="mt-0.5 text-xs text-slate-400">{{ formatContext(selected) }}</p>
             </div>
             <button
               type="button"
