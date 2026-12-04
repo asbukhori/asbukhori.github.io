@@ -1,0 +1,20 @@
+export const skillsList = [
+  { name: 'Android', img: '/img/skills/android.png' },
+  { name: 'CodeIgniter', img: '/img/skills/codeigniter.png' },
+  { name: 'Firebase', img: '/img/skills/firebase.jpg' },
+  { name: 'Flutter', img: '/img/skills/flutter.png' },
+  { name: 'GCP', img: '/img/skills/gcp.jpg' },
+  { name: 'Golang', img: '/img/skills/golang.png' },
+  { name: 'HTML', img: '/img/skills/html5.png' },
+  { name: 'Java', img: '/img/skills/java.png' },
+  { name: 'JavaScript', img: '/img/skills/javascript.jpeg' },
+  { name: 'jQuery', img: '/img/skills/jquery.jpg' },
+  { name: 'Kotlin', img: '/img/skills/kotlin.png' },
+  { name: 'Laravel', img: '/img/skills/laravel.jpg' },
+  { name: 'MySQL', img: '/img/skills/mysql.png' },
+  { name: 'NodeJS', img: '/img/skills/nodejs.png' },
+  { name: 'PHP', img: '/img/skills/php.jpg' },
+  { name: 'PostgreSQL', img: '/img/skills/postgresql.png' },
+  { name: 'ReactJS', img: '/img/skills/reactjs.png' },
+  { name: 'Socket.io', img: '/img/skills/socketio.png' }
+]

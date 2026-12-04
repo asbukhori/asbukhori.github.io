@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #040a17;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -15%, rgba(3, 70, 148, 0.35), transparent),
+      radial-gradient(ellipse 50% 40% at 90% 90%, rgba(11, 94, 215, 0.12), transparent);
+    background-attachment: fixed;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

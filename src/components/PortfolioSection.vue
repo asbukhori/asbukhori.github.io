@@ -1,0 +1,244 @@
+<script setup>
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
+import IconSvg from './IconSvg.vue'
+import { portfolios } from '../data/portfolios'
+
+const activeCategory = ref('ALL')
+const selected = ref(null)
+
+const sortedPortfolios = computed(() => {
+  return [...portfolios].sort((a, b) => Number(b.tahunn || b.tahun) - Number(a.tahunn || a.tahun))
+})
+
+const categories = computed(() => {
+  const unique = new Set(sortedPortfolios.value.map((p) => p.jenis))
+  return ['ALL', ...Array.from(unique)]
+})
+
+const filteredPortfolios = computed(() => {
+  if (activeCategory.value === 'ALL') return sortedPortfolios.value
+  return sortedPortfolios.value.filter(
+    (p) => p.jenis.toLowerCase() === activeCategory.value.toLowerCase()
+  )
+})
+
+function countByCategory(cat) {
+  if (cat === 'ALL') return sortedPortfolios.value.length
+  return sortedPortfolios.value.filter((p) => p.jenis.toLowerCase() === cat.toLowerCase()).length
+}
+
+function splitStacks(teknologi) {
+  if (!teknologi) return []
+  return teknologi
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean)
+}
+
+function formatYear(item) {
+  return item.tahunn && item.tahunn !== item.tahun ? `${item.tahun} – ${item.tahunn}` : `${item.tahun}`
+}
+
+function openModal(item) {
+  selected.value = item
+  document.body.style.overflow = 'hidden'
+}
+
+function closeModal() {
+  selected.value = null
+  document.body.style.overflow = ''
+}
+
+function onKeydown(e) {
+  if (e.key === 'Escape' && selected.value) {
+    closeModal()
+  }
+}
+
+onMounted(() => window.addEventListener('keydown', onKeydown))
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', onKeydown)
+  document.body.style.overflow = ''
+})
+</script>
+
+<template>
+  <section class="space-y-8 py-2 sm:py-4">
+    <!-- Section Title -->
+    <div class="text-center md:text-left">
+      <p class="text-xs font-bold uppercase tracking-[0.2em] text-chelsea-sky">Works</p>
+      <h1 class="mt-1 font-display text-3xl font-extrabold text-white sm:text-4xl">
+        My <span class="text-chelsea-sky">Portfolio</span>
+      </h1>
+      <div class="mx-auto mt-3 h-1 w-16 rounded-full bg-chelsea-blue md:mx-0"></div>
+    </div>
+
+    <!-- Category Filters (Mobile-first wrapping pills) -->
+    <div class="flex flex-wrap items-center justify-center gap-2 md:justify-start">
+      <button
+        v-for="cat in categories"
+        :key="cat"
+        type="button"
+        @click="activeCategory = cat"
+        class="inline-flex min-h-[40px] items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-semibold uppercase tracking-wide transition sm:text-sm"
+        :class="
+          activeCategory === cat
+            ? 'border-chelsea-bright bg-chelsea-blue text-white shadow-md shadow-chelsea-blue/35'
+            : 'border-chelsea-blue/30 bg-chelsea-900/80 text-slate-300 hover:border-chelsea-bright/60 hover:text-white'
+        "
+      >
+        <span>{{ cat }}</span>
+        <span
+          class="rounded-full px-1.5 py-0.5 text-[11px]"
+          :class="activeCategory === cat ? 'bg-white/20 text-white' : 'bg-chelsea-950 text-slate-400'"
+        >
+          {{ countByCategory(cat) }}
+        </span>
+      </button>
+    </div>
+
+    <!-- Portfolio Grid: 1 col mobile -> 2 col tablet -> 3 col desktop -->
+    <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+      <button
+        v-for="item in filteredPortfolios"
+        :key="item.id"
+        type="button"
+        @click="openModal(item)"
+        class="group flex flex-col overflow-hidden rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/80 text-left transition hover:-translate-y-0.5 hover:border-chelsea-bright hover:shadow-xl hover:shadow-chelsea-blue/20"
+      >
+        <div class="relative aspect-[16/10] w-full overflow-hidden bg-chelsea-950">
+          <img
+            :src="item.gambar"
+            :alt="item.nama"
+            loading="lazy"
+            class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+          />
+          <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-chelsea-950/90 to-transparent"></div>
+          <span
+            class="absolute left-3 top-3 rounded-full border border-chelsea-blue/50 bg-chelsea-950/85 px-2.5 py-1 text-[11px] font-semibold text-chelsea-sky backdrop-blur-sm"
+          >
+            {{ item.jenis }}
+          </span>
+          <span
+            class="absolute right-3 top-3 rounded-full bg-chelsea-blue/90 px-2.5 py-1 text-[11px] font-bold text-white"
+          >
+            {{ formatYear(item) }}
+          </span>
+        </div>
+
+        <div class="flex flex-1 flex-col justify-between p-4 sm:p-5">
+          <div>
+            <h2 class="font-display text-base font-bold text-white group-hover:text-chelsea-sky sm:text-lg">
+              {{ item.nama }}
+            </h2>
+            <p class="mt-1 text-xs font-medium text-slate-400">{{ item.lingkup }}</p>
+          </div>
+
+          <div class="mt-4 flex flex-wrap gap-1.5">
+            <span
+              v-for="tech in splitStacks(item.teknologi)"
+              :key="tech"
+              class="rounded-md border border-chelsea-blue/30 bg-chelsea-950/80 px-2 py-0.5 text-[11px] font-medium text-slate-300"
+            >
+              {{ tech }}
+            </span>
+          </div>
+        </div>
+      </button>
+    </div>
+
+    <!-- Accessible Detail Modal -->
+    <Teleport to="body">
+      <div
+        v-if="selected"
+        role="dialog"
+        aria-modal="true"
+        :aria-label="selected.nama"
+        class="fixed inset-0 z-50 flex items-end justify-center bg-black/75 p-0 backdrop-blur-sm sm:items-center sm:p-4"
+        @click.self="closeModal"
+      >
+        <div
+          class="flex max-h-[92dvh] w-full flex-col overflow-hidden rounded-t-3xl border border-chelsea-blue/40 bg-chelsea-900 shadow-2xl sm:max-w-3xl sm:rounded-2xl"
+        >
+          <!-- Modal Header -->
+          <div
+            class="flex items-start justify-between gap-4 border-b border-chelsea-blue/30 bg-chelsea-950/80 px-5 py-4"
+          >
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-chelsea-sky">
+                {{ selected.lingkup }}
+              </p>
+              <h3 class="mt-0.5 font-display text-lg font-extrabold text-white sm:text-xl">
+                {{ selected.nama }}
+              </h3>
+              <p class="mt-0.5 text-xs text-slate-400">Powered by: {{ selected.powered }}</p>
+            </div>
+            <button
+              type="button"
+              @click="closeModal"
+              aria-label="Close modal"
+              class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-chelsea-blue/40 bg-chelsea-900 text-slate-300 transition hover:bg-chelsea-blue hover:text-white"
+            >
+              <IconSvg name="close" size-class="w-5 h-5" />
+            </button>
+          </div>
+
+          <!-- Modal Body -->
+          <div class="overflow-y-auto p-5 space-y-5">
+            <div v-if="selected.copyright !== undefined" class="flex justify-start">
+              <a
+                href="https://pdki-indonesia.dgip.go.id/detail/EC00202012881?type=copyright"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex min-h-[40px] items-center gap-2 rounded-xl border border-chelsea-gold/40 bg-chelsea-gold/10 px-3.5 py-2 text-xs font-bold uppercase tracking-wider text-chelsea-gold hover:bg-chelsea-gold/20"
+              >
+                <IconSvg name="external" size-class="w-4 h-4" />
+                <span>Copyright Detail</span>
+              </a>
+            </div>
+
+            <dl class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
+                <dt class="text-xs uppercase tracking-wider text-slate-400">Project Type</dt>
+                <dd class="mt-0.5 text-sm font-semibold text-white">{{ selected.jenis }}</dd>
+              </div>
+              <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
+                <dt class="text-xs uppercase tracking-wider text-slate-400">Client</dt>
+                <dd class="mt-0.5 text-sm font-semibold text-white">{{ selected.klien }}</dd>
+              </div>
+              <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
+                <dt class="text-xs uppercase tracking-wider text-slate-400">Tech Stacks</dt>
+                <dd class="mt-0.5 text-sm font-semibold text-white">{{ selected.teknologi }}</dd>
+              </div>
+              <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
+                <dt class="text-xs uppercase tracking-wider text-slate-400">Year</dt>
+                <dd class="mt-0.5 text-sm font-semibold text-white">{{ formatYear(selected) }}</dd>
+              </div>
+              <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
+                <dt class="text-xs uppercase tracking-wider text-slate-400">Team Size</dt>
+                <dd class="mt-0.5 text-sm font-semibold text-white">{{ selected.tim }} Person</dd>
+              </div>
+              <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
+                <dt class="text-xs uppercase tracking-wider text-slate-400">Position</dt>
+                <dd class="mt-0.5 text-sm font-semibold text-white">{{ selected.posisi }}</dd>
+              </div>
+              <div
+                v-if="selected.domain && selected.domain !== '-'"
+                class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3 sm:col-span-2"
+              >
+                <dt class="text-xs uppercase tracking-wider text-slate-400">Domain / Reference</dt>
+                <dd class="mt-0.5 text-sm font-semibold text-chelsea-sky break-all">
+                  {{ selected.domain }}
+                </dd>
+              </div>
+            </dl>
+
+            <div class="overflow-hidden rounded-xl border border-chelsea-blue/30 bg-chelsea-950">
+              <img :src="selected.gambar" :alt="selected.nama" class="w-full object-contain" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </Teleport>
+  </section>
+</template>

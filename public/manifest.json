@@ -1,6 +1,6 @@
 {
-  "short_name": "Madxom WebPro",
-  "name": "Madxom WebPro - Full Stack Software Enginerr",
+  "short_name": "ASBukhori",
+  "name": "Abdush Shomad Bukhori — Full Stack Software Engineer",
   "icons": [
     {
       "src": "favicon.ico",
@@ -10,6 +10,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#034694",
+  "background_color": "#040A17"
 }
