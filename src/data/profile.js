@@ -1,12 +1,12 @@
 export const profileData = {
   name: 'Abdush Shomad Bukhori',
   shortName: 'ASB',
-  role: 'Full Stack Software Engineer',
+  role: 'Full Stack Developer',
   heroImage: '/img/profile.png',
   heroMobileImage: '/img/profile-mobile.png',
   cvUrl: '/cv-asbukhori-fullstack-software-engineer.pdf',
   summary:
-    'Full Stack Software Engineer with 9+ years of experience building web and mobile applications, delivering 30+ successful projects across Hospitality, Healthcare, E-Commerce, Online Shop, Company Profile, Games, E-Vote, Personal Blog, and Fintech. Strong critical thinker focused on solving technical problems effectively and efficiently.',
+    'Full Stack Developer with 9+ years of experience building web and mobile applications, delivering 30+ successful projects across Hospitality, Healthcare, E-Commerce, Online Shop, Company Profile, Games, E-Vote, Personal Blog, and Fintech. Strong critical thinker focused on solving technical problems effectively and efficiently.',
   yearsStart: 2017,
   yearsStartMonth: 10, // October 2017
   personalInfo: [
