@@ -8,7 +8,7 @@ import { portfolios } from '../data/portfolios'
 
 const lastProjectYear = computed(() => {
   if (!portfolios.length) return '-'
-  return Math.max(...portfolios.map((p) => Number(p.tahunn || p.tahun || 0)))
+  return Math.max(...portfolios.map((p) => Number(p.yearEnd || p.yearStart || 0)))
 })
 
 const stats = computed(() => [

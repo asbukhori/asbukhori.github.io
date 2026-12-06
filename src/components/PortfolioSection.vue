@@ -7,24 +7,28 @@ const activeCategory = ref('ALL')
 const selected = ref(null)
 
 const sortedPortfolios = computed(() => {
-  return [...portfolios].sort((a, b) => Number(b.tahunn || b.tahun) - Number(a.tahunn || a.tahun))
+  return [...portfolios].sort(
+    (a, b) => Number(b.yearEnd || b.yearStart) - Number(a.yearEnd || a.yearStart)
+  )
 })
 
 const categories = computed(() => {
-  const unique = new Set(sortedPortfolios.value.map((p) => p.jenis))
-  return ['ALL', ...Array.from(unique)]
+  const groups = Array.from(new Set(portfolios.map((p) => p.group).filter(Boolean)))
+  return ['ALL', ...groups]
 })
 
 const filteredPortfolios = computed(() => {
   if (activeCategory.value === 'ALL') return sortedPortfolios.value
   return sortedPortfolios.value.filter(
-    (p) => p.jenis.toLowerCase() === activeCategory.value.toLowerCase()
+    (p) => (p.group || '').toLowerCase() === activeCategory.value.toLowerCase()
   )
 })
 
 function countByCategory(cat) {
   if (cat === 'ALL') return sortedPortfolios.value.length
-  return sortedPortfolios.value.filter((p) => p.jenis.toLowerCase() === cat.toLowerCase()).length
+  return sortedPortfolios.value.filter(
+    (p) => (p.group || '').toLowerCase() === cat.toLowerCase()
+  ).length
 }
 
 function splitStacks(teknologi) {
@@ -36,7 +40,9 @@ function splitStacks(teknologi) {
 }
 
 function formatYear(item) {
-  return item.tahunn && item.tahunn !== item.tahun ? `${item.tahun} – ${item.tahunn}` : `${item.tahun}`
+  return item.yearEnd && item.yearEnd !== item.yearStart
+    ? `${item.yearStart} – ${item.yearEnd}`
+    : `${item.yearStart}`
 }
 
 function formatContext(item) {
@@ -195,19 +201,33 @@ onBeforeUnmount(() => {
 
           <!-- Modal Body -->
           <div class="overflow-y-auto p-5 space-y-5">
-            <div v-if="selected.copyright !== undefined" class="flex justify-start">
+            <div
+              v-if="selected.copyright?.url || (typeof selected.copyright === 'string' && selected.copyright)"
+              class="flex justify-start"
+            >
               <a
-                href="https://pdki-indonesia.dgip.go.id/detail/EC00202012881?type=copyright"
+                :href="selected.copyright?.url || selected.copyright"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex min-h-[40px] items-center gap-2 rounded-xl border border-chelsea-gold/40 bg-chelsea-gold/10 px-3.5 py-2 text-xs font-bold uppercase tracking-wider text-chelsea-gold hover:bg-chelsea-gold/20"
+                class="inline-flex min-h-[40px] flex-wrap items-center gap-2 rounded-xl border border-chelsea-gold/40 bg-chelsea-gold/10 px-3.5 py-2 text-xs font-bold uppercase tracking-wider text-chelsea-gold hover:bg-chelsea-gold/20"
               >
                 <IconSvg name="external" size-class="w-4 h-4" />
-                <span>Copyright Detail</span>
+                <span>
+                  Copyright Detail{{
+                    selected.copyright?.number ? ` — ${selected.copyright.number}` : ''
+                  }}
+                </span>
               </a>
             </div>
 
             <dl class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <div
+                v-if="selected.description"
+                class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3 sm:col-span-2"
+              >
+                <dt class="text-xs uppercase tracking-wider text-slate-400">Description</dt>
+                <dd class="mt-0.5 text-sm leading-relaxed text-white">{{ selected.description }}</dd>
+              </div>
               <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
                 <dt class="text-xs uppercase tracking-wider text-slate-400">Project Type</dt>
                 <dd class="mt-0.5 text-sm font-semibold text-white">{{ selected.jenis }}</dd>

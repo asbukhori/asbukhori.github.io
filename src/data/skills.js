@@ -11,7 +11,7 @@ export const skillsList = [
   { name: 'Bootstrap', img: '/img/skills/bootstrap.svg' },
   { name: 'Tailwind CSS', img: '/img/skills/tailwindcss.svg' },
   { name: 'Vue.js', img: '/img/skills/vuejs.svg' },
-  { name: 'ReactJS', img: '/img/skills/reactjs.png' },
+  { name: 'React.js', img: '/img/skills/reactjs.png' },
   { name: 'NodeJS', img: '/img/skills/nodejs.png' },
   { name: 'Express.js', img: '/img/skills/express.svg' },
   { name: 'Python', img: '/img/skills/python.svg' },
