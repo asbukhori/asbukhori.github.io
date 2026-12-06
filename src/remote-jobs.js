@@ -24,16 +24,24 @@ const UI_COPY = {
     updatedLabel: 'Last updated:',
     statTotal: 'Companies Listed',
     statOpen: 'Hiring Now',
-    statDev: 'Engineering Open',
+    statDev: 'IT / Eng Open',
     statSaved: 'Saved (Local)',
     searchLabel: 'Search',
     searchPlaceholder: 'Company, role group, stack, work policy, salary...',
     regionLabel: 'Region',
     allRegions: 'All Regions',
+    roleGroupLabel: 'Role Group',
+    roleGroupAll: 'All Role Groups',
+    roleGroups: {
+      'it-eng': 'IT — Engineering & Dev',
+      'it-data-qa': 'IT — Data, AI & QA',
+      'it-pm': 'IT — Product & Project Mgmt',
+      design: 'Design & UX',
+      marketing: 'Marketing & Growth'
+    },
     statusLabel: 'Status',
     statusAll: 'All Statuses',
     statusOpen: 'Open Roles Only',
-    statusDev: 'Has Engineering Roles',
     statusNone: 'No Open Roles',
     statusSaved: 'Saved Only',
     resetFilters: 'Reset Filters',
@@ -71,16 +79,24 @@ const UI_COPY = {
     updatedLabel: 'Diperbarui:',
     statTotal: 'Perusahaan Terdaftar',
     statOpen: 'Sedang Buka',
-    statDev: 'Lowongan Engineering',
+    statDev: 'Lowongan IT / Eng',
     statSaved: 'Tersimpan (Lokal)',
     searchLabel: 'Pencarian',
     searchPlaceholder: 'Nama perusahaan, peran, teknologi, lokasi/kebijakan, gaji...',
     regionLabel: 'Wilayah',
     allRegions: 'Semua Wilayah',
+    roleGroupLabel: 'Kelompok Peran',
+    roleGroupAll: 'Semua Divisi',
+    roleGroups: {
+      'it-eng': 'IT — Engineering & Dev',
+      'it-data-qa': 'IT — Data, AI & QA',
+      'it-pm': 'IT — Produk & Manajemen Proyek',
+      design: 'Desain & UX',
+      marketing: 'Pemasaran & Growth'
+    },
     statusLabel: 'Status',
     statusAll: 'Semua Status',
     statusOpen: 'Hanya yang Membuka Lowongan',
-    statusDev: 'Ada Lowongan Engineering',
     statusNone: 'Belum Ada Lowongan',
     statusSaved: 'Hanya Tersimpan',
     resetFilters: 'Reset Filter',
@@ -115,6 +131,7 @@ const state = {
   lang: getQuickFallbackLocale(),
   search: '',
   region: 'ALL',
+  roleGroup: 'ALL',
   status: 'ALL',
   saved: loadSavedIds()
 }
@@ -142,6 +159,8 @@ const el = {
   searchInput: document.getElementById('search-input'),
   labelRegion: document.getElementById('label-region'),
   regionFilter: document.getElementById('region-filter'),
+  labelRoleGroup: document.getElementById('label-role-group'),
+  roleGroupFilter: document.getElementById('role-group-filter'),
   labelStatus: document.getElementById('label-status'),
   statusFilter: document.getElementById('status-filter'),
   resultCount: document.getElementById('result-count'),
@@ -244,6 +263,7 @@ function applyStaticCopy() {
   el.labelSearch.textContent = c.searchLabel
   el.searchInput.placeholder = c.searchPlaceholder
   el.labelRegion.textContent = c.regionLabel
+  el.labelRoleGroup.textContent = c.roleGroupLabel
   el.labelStatus.textContent = c.statusLabel
   el.resetBtn.textContent = c.resetFilters
   el.emptyState.textContent = c.emptyState
@@ -251,10 +271,16 @@ function applyStaticCopy() {
   const allRegionOpt = el.regionFilter.querySelector('option[value="ALL"]')
   if (allRegionOpt) allRegionOpt.textContent = c.allRegions
 
+  const allRoleOpt = el.roleGroupFilter.querySelector('option[value="ALL"]')
+  if (allRoleOpt) allRoleOpt.textContent = c.roleGroupAll
+  Object.entries(c.roleGroups).forEach(([val, text]) => {
+    const opt = el.roleGroupFilter.querySelector(`option[value="${val}"]`)
+    if (opt) opt.textContent = text
+  })
+
   const statusLabels = {
     ALL: c.statusAll,
     OPEN: c.statusOpen,
-    DEV: c.statusDev,
     NONE: c.statusNone,
     SAVED: c.statusSaved
   }
@@ -295,8 +321,11 @@ function getFilteredCompanies() {
   const q = state.search.trim().toLowerCase()
   return companies.filter((c) => {
     if (state.region !== 'ALL' && c.region !== state.region) return false
+    if (state.roleGroup !== 'ALL') {
+      const cats = Array.isArray(c.roleCategories) ? c.roleCategories : []
+      if (!cats.includes(state.roleGroup)) return false
+    }
     if (state.status === 'OPEN' && !(c.openRolesCount > 0)) return false
-    if (state.status === 'DEV' && !c.hasDevRoles) return false
     if (state.status === 'NONE' && c.openRolesCount > 0) return false
     if (state.status === 'SAVED' && !state.saved.has(c.no)) return false
 
@@ -499,6 +528,11 @@ el.regionFilter.addEventListener('change', (e) => {
   render()
 })
 
+el.roleGroupFilter.addEventListener('change', (e) => {
+  state.roleGroup = e.target.value
+  render()
+})
+
 el.statusFilter.addEventListener('change', (e) => {
   state.status = e.target.value
   render()
@@ -507,9 +541,11 @@ el.statusFilter.addEventListener('change', (e) => {
 el.resetBtn.addEventListener('click', () => {
   state.search = ''
   state.region = 'ALL'
+  state.roleGroup = 'ALL'
   state.status = 'ALL'
   el.searchInput.value = ''
   el.regionFilter.value = 'ALL'
+  el.roleGroupFilter.value = 'ALL'
   el.statusFilter.value = 'ALL'
   render()
 })

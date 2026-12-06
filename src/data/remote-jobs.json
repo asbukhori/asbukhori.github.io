@@ -11,6 +11,7 @@
       "careersUrl": "https://fueled.com/careers/",
       "openRolesCount": 9,
       "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-pm", "design", "marketing"],
       "roleGroups": {
         "en": ["Engineering (2)", "Design / UX (4)", "Growth / Strategy (2)", "Project Management (1)"],
         "id": ["Engineering (2)", "Desain / UX (4)", "Growth / Strategi (2)", "Manajemen Proyek (1)"]
@@ -37,6 +38,7 @@
       "careersUrl": "https://jobs.lever.co/15five",
       "openRolesCount": 5,
       "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-data-qa", "marketing"],
       "roleGroups": {
         "en": ["Engineering (2)", "Data Science (1)", "Customer Support (1)", "Marketing (1)"],
         "id": ["Engineering (2)", "Data Science (1)", "Dukungan Pelanggan (1)", "Pemasaran (1)"]
@@ -63,6 +65,7 @@
       "careersUrl": "https://wellfound.com/company/17hats",
       "openRolesCount": 0,
       "hasDevRoles": false,
+      "roleCategories": [],
       "roleGroups": {
         "en": [],
         "id": []
@@ -89,6 +92,7 @@
       "careersUrl": "https://jobs.ashbyhq.com/1password",
       "openRolesCount": 72,
       "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-pm", "marketing"],
       "roleGroups": {
         "en": ["GTM / Sales (28)", "Technology / Eng (20)", "Apono R&D (8)", "G&A (6)", "Product (5)", "Marketing (4)", "Customer Experience (1)"],
         "id": ["GTM / Penjualan (28)", "Teknologi / Eng (20)", "Apono R&D (8)", "G&A (6)", "Produk (5)", "Pemasaran (4)", "Customer Experience (1)"]
@@ -115,6 +119,7 @@
       "careersUrl": "https://wellfound.com/company/42",
       "openRolesCount": 0,
       "hasDevRoles": false,
+      "roleCategories": [],
       "roleGroups": {
         "en": [],
         "id": []
@@ -141,6 +146,7 @@
       "careersUrl": "https://abiturma.de/jobs/kursleiterin",
       "openRolesCount": 1,
       "hasDevRoles": false,
+      "roleCategories": [],
       "roleGroups": {
         "en": ["Teaching / Math Coaching (1)"],
         "id": ["Pengajar / Tutor Matematika (1)"]
@@ -167,6 +173,7 @@
       "careersUrl": "https://job-boards.eu.greenhouse.io/ably30",
       "openRolesCount": 3,
       "hasDevRoles": true,
+      "roleCategories": ["it-eng"],
       "roleGroups": {
         "en": ["Engineering (2)", "Developer Experience (1)"],
         "id": ["Engineering (2)", "Developer Experience (1)"]
@@ -193,6 +200,7 @@
       "careersUrl": "https://www.abstractapi.com",
       "openRolesCount": 0,
       "hasDevRoles": false,
+      "roleCategories": [],
       "roleGroups": {
         "en": [],
         "id": []
@@ -219,6 +227,7 @@
       "careersUrl": "https://qualitydigital.gupy.io/",
       "openRolesCount": 38,
       "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-data-qa", "it-pm"],
       "roleGroups": {
         "en": ["Support & Infra (17)", "Engineering (6)", "Operations / PM (5)", "Talent Pool (3)", "Product (2)", "HR / Apprentice (2)", "QA / Data / Commercial (3)"],
         "id": ["Dukungan & Infra (17)", "Engineering (6)", "Operasional / PM (5)", "Talent Pool (3)", "Produk (2)", "HR / Magang (2)", "QA / Data / Komersial (3)"]
@@ -235,6 +244,249 @@
       "notes": {
         "en": "ACCT was acquired by Quality Digital (Jan 2022); active openings are listed on Gupy.",
         "id": "ACCT diakuisisi Quality Digital (Jan 2022); lowongan aktif tersedia melalui portal Gupy."
+      }
+    },
+    {
+      "no": 12,
+      "name": "Acquia",
+      "region": "Worldwide",
+      "website": "https://www.acquia.com/",
+      "careersUrl": "https://job-boards.greenhouse.io/acquia",
+      "openRolesCount": 3,
+      "hasDevRoles": false,
+      "roleCategories": ["it-eng"],
+      "roleGroups": {
+        "en": ["Solutions Engineering (1)", "Sales / Account Management (2)"],
+        "id": ["Solutions Engineering (1)", "Penjualan / Account Management (2)"]
+      },
+      "workPolicy": {
+        "en": "Remote — United States (Sales) & Japan (Solutions Engineering)",
+        "id": "Remote — Amerika Serikat (Penjualan) & Jepang (Solutions Engineering)"
+      },
+      "techAndDomain": ["Digital Experience Platform", "Drupal", "Cloud SaaS"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Hosted on Greenhouse; currently hiring regional Sales and Japan Solutions roles.",
+        "id": "Menggunakan Greenhouse; saat ini membuka posisi Sales AS dan Solutions Engineering Jepang."
+      }
+    },
+    {
+      "no": 13,
+      "name": "ActiveCampaign",
+      "region": "Dublin, Ireland; USA",
+      "website": "https://www.activecampaign.com/",
+      "careersUrl": "https://jobs.lever.co/activecampaign",
+      "openRolesCount": 8,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-data-qa"],
+      "roleGroups": {
+        "en": ["Engineering & Tech Management (2)", "Data Engineering (2)", "Sales & Partner (3)", "General Talent Pool (1)"],
+        "id": ["Engineering & Manajemen Teknis (2)", "Data Engineering (2)", "Penjualan & Kemitraan (3)", "Talent Pool Umum (1)"]
+      },
+      "workPolicy": {
+        "en": "Hub-based (Krakow, Heredia, Chicago, São Paulo, Australia, Ireland, Mexico, US)",
+        "id": "Berbasis hub regional (Krakow, Heredia, Chicago, São Paulo, Australia, Irlandia, Meksiko, AS)"
+      },
+      "techAndDomain": ["Marketing Automation", "AI Platform", "Data Engineering"],
+      "salaryInfo": {
+        "en": "184,000 – 451,000 PLN/yr (Krakow Eng); $46,808 – $64,361 USD/yr (US Sales)",
+        "id": "184.000 – 451.000 PLN/tahun (Eng Krakow); $46.808 – $64.361 USD/tahun (Sales AS)"
+      },
+      "notes": {
+        "en": "Hosted on Lever ATS; engineering openings are currently focused in Krakow and Heredia.",
+        "id": "Menggunakan Lever ATS; lowongan engineering saat ini berfokus di Krakow dan Heredia."
+      }
+    },
+    {
+      "no": 14,
+      "name": "Ad Hoc",
+      "region": "USA",
+      "website": "https://adhoc.team/",
+      "careersUrl": "https://adhoc.team/careers/jobs/",
+      "openRolesCount": 12,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-data-qa", "it-pm", "marketing"],
+      "roleGroups": {
+        "en": ["Engineering & Cloud (8)", "Data & AI (1)", "Program Management (2)", "Growth & Strategy (1)"],
+        "id": ["Engineering & Cloud (8)", "Data & AI (1)", "Manajemen Program (2)", "Growth & Strategi (1)"]
+      },
+      "workPolicy": {
+        "en": "US Remote (45+ US states & DC; federal digital services)",
+        "id": "Khusus Remote AS (45+ negara bagian & DC; layanan digital pemerintah federal AS)"
+      },
+      "techAndDomain": ["GovTech", "Java / Spring Boot", "Drupal", "Angular", "AWS / Terraform"],
+      "salaryInfo": {
+        "en": "$85,000 – $250,000 USD/year",
+        "id": "$85.000 – $250.000 USD/tahun"
+      },
+      "notes": {
+        "en": "Uses ClearCompany; includes active openings and evergreen talent network postings.",
+        "id": "Menggunakan ClearCompany; mencakup lowongan aktif serta talent network berkelanjutan."
+      }
+    },
+    {
+      "no": 15,
+      "name": "Adaface",
+      "region": "Asia",
+      "website": "https://www.adaface.com",
+      "careersUrl": "https://wellfound.com/company/adaface",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Asia-based remote team",
+        "id": "Tim remote berbasis di Asia"
+      },
+      "techAndDomain": ["HR Tech / Skills Assessment"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Website active; 0 company-owned open roles currently listed on Wellfound.",
+        "id": "Situs aktif; saat ini belum ada lowongan terbuka milik perusahaan di Wellfound."
+      }
+    },
+    {
+      "no": 16,
+      "name": "AddStructure (Bazaarvoice)",
+      "region": "USA",
+      "website": "https://www.bazaarvoice.com/",
+      "careersUrl": "https://jobs.lever.co/bazaarvoice",
+      "openRolesCount": 10,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-data-qa"],
+      "roleGroups": {
+        "en": ["Engineering / DevOps / Security (3)", "Client Services & Data (3)", "Sales (3)", "Finance (1)"],
+        "id": ["Engineering / DevOps / Security (3)", "Layanan Klien & Data (3)", "Penjualan (3)", "Keuangan (1)"]
+      },
+      "workPolicy": {
+        "en": "Hub-based (Belfast, Bengaluru, Vilnius, Austin / US Remote, Paris, Amsterdam, Sydney)",
+        "id": "Berbasis hub kota (Belfast, Bengaluru, Vilnius, Austin / Remote AS, Paris, Amsterdam, Sydney)"
+      },
+      "techAndDomain": ["E-Commerce / UGC Platform", "TypeScript", "Python / Django", "AWS / Terraform"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "AddStructure was acquired by Bazaarvoice; open roles are hosted on Lever.",
+        "id": "AddStructure diakuisisi Bazaarvoice; daftar lowongan tersedia di Lever."
+      }
+    },
+    {
+      "no": 17,
+      "name": "AE Studio",
+      "region": "USA, BR",
+      "website": "https://ae.studio/",
+      "careersUrl": "https://boards.greenhouse.io/aestudio",
+      "openRolesCount": 8,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-data-qa"],
+      "roleGroups": {
+        "en": ["AI / Data Science (4)", "Engineering (2)", "Legal & Ops (2)"],
+        "id": ["AI / Data Science (4)", "Engineering (2)", "Legal & Operasional (2)"]
+      },
+      "workPolicy": {
+        "en": "US Remote / Los Angeles, Brazil Remote (Florianopolis), & UAE On-site (Curveglass)",
+        "id": "Remote AS / Los Angeles, Remote Brasil (Florianopolis), & On-site UEA (Curveglass)"
+      },
+      "techAndDomain": ["AI Safety", "Data Science", "Full Stack (React / Next.js / TS)", "Aviation SaaS"],
+      "salaryInfo": {
+        "en": "$75,000 – $300,000 USD/year",
+        "id": "$75.000 – $300.000 USD/tahun"
+      },
+      "notes": {
+        "en": "Hosted on Greenhouse; blends AI safety research with software product engineering.",
+        "id": "Menggunakan Greenhouse; menggabungkan riset AI safety dengan pengembangan produk perangkat lunak."
+      }
+    },
+    {
+      "no": 18,
+      "name": "Aerolab",
+      "region": "Latin America",
+      "website": "https://aerolab.co/",
+      "careersUrl": "https://aerolab.recruitee.com/",
+      "openRolesCount": 3,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-pm", "design"],
+      "roleGroups": {
+        "en": ["Engineering (1)", "Design / UX (1)", "Project Management (1)"],
+        "id": ["Engineering (1)", "Desain / UX (1)", "Manajemen Proyek (1)"]
+      },
+      "workPolicy": {
+        "en": "Remote from Argentina (Buenos Aires)",
+        "id": "Remote dari Argentina (Buenos Aires)"
+      },
+      "techAndDomain": ["Digital Product Agency", "TypeScript", "React / Next.js", "React Native", "Node.js"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Hosted on Recruitee; open roles are rolling talent pools for Argentina-based remote talent.",
+        "id": "Menggunakan Recruitee; lowongan berstatus talent pool berkelanjutan khusus talenta di Argentina."
+      }
+    },
+    {
+      "no": 19,
+      "name": "Aerostrat",
+      "region": "USA",
+      "website": "https://aerostratsoftware.com/",
+      "careersUrl": "https://jobs.lever.co/aerostrat",
+      "openRolesCount": 2,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng"],
+      "roleGroups": {
+        "en": ["Software Engineering (2)"],
+        "id": ["Software Engineering (2)"]
+      },
+      "workPolicy": {
+        "en": "Seattle, USA (Full-Time)",
+        "id": "Seattle, AS (Full-Time)"
+      },
+      "techAndDomain": ["Aviation SaaS", "C# / .NET", "Go"],
+      "salaryInfo": {
+        "en": "$140,000 – $200,000 USD/year",
+        "id": "$140.000 – $200.000 USD/tahun"
+      },
+      "notes": {
+        "en": "Hosted on Lever ATS; both open senior engineering positions list Seattle.",
+        "id": "Menggunakan Lever ATS; kedua posisi senior engineering mencantumkan lokasi Seattle."
+      }
+    },
+    {
+      "no": 20,
+      "name": "AgFlow",
+      "region": "Europe",
+      "website": "https://www.agflowintelligence.com/",
+      "careersUrl": "https://www.agflowintelligence.com/careers",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Geneva, Switzerland (selective inquiries)",
+        "id": "Jenewa, Swiss (rekrutmen selektif)"
+      },
+      "techAndDomain": ["AgTech / Commodity Market Intelligence", "Quantitative & Risk Data"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Public platform moved to agflowintelligence.com; does not maintain continuous open job listings.",
+        "id": "Situs aktif di agflowintelligence.com; tidak membuka lowongan publik secara rutin (kontak: hello@agflowintelligence.com)."
       }
     }
   ]

@@ -97,8 +97,8 @@
 
       <!-- Filters & Search -->
       <section aria-label="Search and filters" class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4 sm:p-5 space-y-4">
-        <div class="grid grid-cols-1 gap-3 md:grid-cols-12">
-          <div class="md:col-span-6">
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-12">
+          <div class="sm:col-span-2 lg:col-span-5">
             <label id="label-search" for="search-input" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
               Search
             </label>
@@ -109,7 +109,7 @@
               class="mt-1.5 w-full rounded-xl border border-chelsea-blue/35 bg-chelsea-950/90 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-chelsea-bright focus:outline-none focus:ring-2 focus:ring-chelsea-bright/40"
             />
           </div>
-          <div class="md:col-span-3">
+          <div class="lg:col-span-2">
             <label id="label-region" for="region-filter" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
               Region
             </label>
@@ -120,7 +120,23 @@
               <option value="ALL">All Regions</option>
             </select>
           </div>
-          <div class="md:col-span-3">
+          <div class="lg:col-span-3">
+            <label id="label-role-group" for="role-group-filter" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              Role Group
+            </label>
+            <select
+              id="role-group-filter"
+              class="mt-1.5 w-full rounded-xl border border-chelsea-blue/35 bg-chelsea-950/90 px-3.5 py-2.5 text-sm text-white focus:border-chelsea-bright focus:outline-none focus:ring-2 focus:ring-chelsea-bright/40"
+            >
+              <option value="ALL">All Role Groups</option>
+              <option value="it-eng">IT — Engineering &amp; Dev</option>
+              <option value="it-data-qa">IT — Data, AI &amp; QA</option>
+              <option value="it-pm">IT — Product &amp; Project Mgmt</option>
+              <option value="design">Design &amp; UX</option>
+              <option value="marketing">Marketing &amp; Growth</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2 lg:col-span-2">
             <label id="label-status" for="status-filter" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
               Status
             </label>
@@ -130,7 +146,6 @@
             >
               <option value="ALL">All Statuses</option>
               <option value="OPEN">Open Roles Only</option>
-              <option value="DEV">Has Engineering Roles</option>
               <option value="NONE">No Open Roles</option>
               <option value="SAVED">Saved Only</option>
             </select>
