@@ -2,7 +2,9 @@
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import IconSvg from './IconSvg.vue'
 import { portfolios } from '../data/portfolios'
+import { useLocale } from '../composables/useLocale'
 
+const { lang, t } = useLocale()
 const activeCategory = ref('ALL')
 const selected = ref(null)
 
@@ -47,12 +49,12 @@ function formatYear(item) {
 
 function formatContext(item) {
   if (item.contextType === 'personal' || item.powered === 'Personal Project') {
-    return 'Personal Project'
+    return t({ en: 'Personal Project', id: 'Proyek Pribadi' })
   }
   if (item.contextType === 'developed') {
-    return `Developed at ${item.powered}`
+    return `${t({ en: 'Developed at', id: 'Dikembangkan di' })} ${item.powered}`
   }
-  return `Built at ${item.powered}`
+  return `${t({ en: 'Built at', id: 'Dibangun di' })} ${item.powered}`
 }
 
 function openModal(item) {
@@ -82,9 +84,11 @@ onBeforeUnmount(() => {
   <section class="space-y-8 py-2 sm:py-4">
     <!-- Section Title -->
     <div class="text-center md:text-left">
-      <p class="text-xs font-bold uppercase tracking-[0.2em] text-chelsea-sky">Works</p>
+      <p class="text-xs font-bold uppercase tracking-[0.2em] text-chelsea-sky">
+        {{ t({ en: 'Works', id: 'Karya' }) }}
+      </p>
       <h1 class="mt-1 font-display text-3xl font-extrabold text-white sm:text-4xl">
-        My <span class="text-chelsea-sky">Portfolio</span>
+        {{ t({ en: 'My', id: 'Portofolio' }) }} <span class="text-chelsea-sky">{{ t({ en: 'Portfolio', id: 'Saya' }) }}</span>
       </h1>
       <div class="mx-auto mt-3 h-1 w-16 rounded-full bg-chelsea-blue md:mx-0"></div>
     </div>
@@ -103,7 +107,7 @@ onBeforeUnmount(() => {
             : 'border-chelsea-blue/30 bg-chelsea-900/80 text-slate-300 hover:border-chelsea-bright/60 hover:text-white'
         "
       >
-        <span>{{ cat }}</span>
+        <span>{{ cat === 'ALL' && lang === 'id' ? 'SEMUA' : cat }}</span>
         <span
           class="rounded-full px-1.5 py-0.5 text-[11px]"
           :class="activeCategory === cat ? 'bg-white/20 text-white' : 'bg-chelsea-950 text-slate-400'"
@@ -192,7 +196,7 @@ onBeforeUnmount(() => {
             <button
               type="button"
               @click="closeModal"
-              aria-label="Close modal"
+              :aria-label="t({ en: 'Close modal', id: 'Tutup modal' })"
               class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-chelsea-blue/40 bg-chelsea-900 text-slate-300 transition hover:bg-chelsea-blue hover:text-white"
             >
               <IconSvg name="close" size-class="w-5 h-5" />
@@ -213,7 +217,7 @@ onBeforeUnmount(() => {
               >
                 <IconSvg name="external" size-class="w-4 h-4" />
                 <span>
-                  Copyright Detail{{
+                  {{ t({ en: 'Copyright Detail', id: 'Detail Hak Cipta' }) }}{{
                     selected.copyright?.number ? ` — ${selected.copyright.number}` : ''
                   }}
                 </span>
@@ -222,41 +226,59 @@ onBeforeUnmount(() => {
 
             <dl class="grid grid-cols-1 gap-3 sm:grid-cols-2">
               <div
-                v-if="selected.description"
+                v-if="t(selected.description)"
                 class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3 sm:col-span-2"
               >
-                <dt class="text-xs uppercase tracking-wider text-slate-400">Description</dt>
-                <dd class="mt-0.5 text-sm leading-relaxed text-white">{{ selected.description }}</dd>
+                <dt class="text-xs uppercase tracking-wider text-slate-400">
+                  {{ t({ en: 'Description', id: 'Deskripsi' }) }}
+                </dt>
+                <dd class="mt-0.5 text-sm leading-relaxed text-white">{{ t(selected.description) }}</dd>
               </div>
               <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
-                <dt class="text-xs uppercase tracking-wider text-slate-400">Project Type</dt>
+                <dt class="text-xs uppercase tracking-wider text-slate-400">
+                  {{ t({ en: 'Project Type', id: 'Tipe Proyek' }) }}
+                </dt>
                 <dd class="mt-0.5 text-sm font-semibold text-white">{{ selected.jenis }}</dd>
               </div>
               <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
-                <dt class="text-xs uppercase tracking-wider text-slate-400">Client</dt>
-                <dd class="mt-0.5 text-sm font-semibold text-white">{{ selected.klien }}</dd>
+                <dt class="text-xs uppercase tracking-wider text-slate-400">
+                  {{ t({ en: 'Client', id: 'Klien' }) }}
+                </dt>
+                <dd class="mt-0.5 text-sm font-semibold text-white">{{ t(selected.klien) }}</dd>
               </div>
               <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
-                <dt class="text-xs uppercase tracking-wider text-slate-400">Tech Stacks</dt>
+                <dt class="text-xs uppercase tracking-wider text-slate-400">
+                  {{ t({ en: 'Tech Stacks', id: 'Teknologi' }) }}
+                </dt>
                 <dd class="mt-0.5 text-sm font-semibold text-white">{{ selected.teknologi }}</dd>
               </div>
               <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
-                <dt class="text-xs uppercase tracking-wider text-slate-400">Year</dt>
+                <dt class="text-xs uppercase tracking-wider text-slate-400">
+                  {{ t({ en: 'Year', id: 'Tahun' }) }}
+                </dt>
                 <dd class="mt-0.5 text-sm font-semibold text-white">{{ formatYear(selected) }}</dd>
               </div>
               <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
-                <dt class="text-xs uppercase tracking-wider text-slate-400">Team Size</dt>
-                <dd class="mt-0.5 text-sm font-semibold text-white">{{ selected.tim }} Person</dd>
+                <dt class="text-xs uppercase tracking-wider text-slate-400">
+                  {{ t({ en: 'Team Size', id: 'Ukuran Tim' }) }}
+                </dt>
+                <dd class="mt-0.5 text-sm font-semibold text-white">
+                  {{ selected.tim }} {{ t({ en: 'Person', id: 'Orang' }) }}
+                </dd>
               </div>
               <div class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3">
-                <dt class="text-xs uppercase tracking-wider text-slate-400">Position</dt>
+                <dt class="text-xs uppercase tracking-wider text-slate-400">
+                  {{ t({ en: 'Position', id: 'Posisi' }) }}
+                </dt>
                 <dd class="mt-0.5 text-sm font-semibold text-white">{{ selected.posisi }}</dd>
               </div>
               <div
                 v-if="selected.domain && selected.domain !== '-'"
                 class="rounded-xl border border-chelsea-blue/25 bg-chelsea-950/70 px-4 py-3 sm:col-span-2"
               >
-                <dt class="text-xs uppercase tracking-wider text-slate-400">Domain / Reference</dt>
+                <dt class="text-xs uppercase tracking-wider text-slate-400">
+                  {{ t({ en: 'Domain / Reference', id: 'Domain / Referensi' }) }}
+                </dt>
                 <dd class="mt-0.5 text-sm font-semibold text-chelsea-sky break-all">
                   {{ selected.domain }}
                 </dd>

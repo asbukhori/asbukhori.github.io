@@ -1,7 +1,9 @@
 <script setup>
 import IconSvg from './IconSvg.vue'
 import { profileData } from '../data/profile'
+import { useLocale } from '../composables/useLocale'
 
+const { t } = useLocale()
 const emit = defineEmits(['navigate'])
 </script>
 
@@ -37,13 +39,21 @@ const emit = defineEmits(['navigate'])
             class="mt-2 flex items-center justify-between rounded-xl bg-chelsea-950/90 px-4 py-3 border border-chelsea-blue/25"
           >
             <div>
-              <p class="text-xs uppercase tracking-wider text-slate-400">Experience</p>
-              <p class="font-display text-lg font-bold text-chelsea-gold">9+ Years</p>
+              <p class="text-xs uppercase tracking-wider text-slate-400">
+                {{ t({ en: 'Experience', id: 'Pengalaman' }) }}
+              </p>
+              <p class="font-display text-lg font-bold text-chelsea-gold">
+                {{ t({ en: '9+ Years', id: '9+ Tahun' }) }}
+              </p>
             </div>
             <div class="h-8 w-px bg-chelsea-blue/30"></div>
             <div class="text-right">
-              <p class="text-xs uppercase tracking-wider text-slate-400">Delivered</p>
-              <p class="font-display text-lg font-bold text-white">30+ Projects</p>
+              <p class="text-xs uppercase tracking-wider text-slate-400">
+                {{ t({ en: 'Delivered', id: 'Selesai' }) }}
+              </p>
+              <p class="font-display text-lg font-bold text-white">
+                {{ t({ en: '30+ Projects', id: '30+ Proyek' }) }}
+              </p>
             </div>
           </div>
         </div>
@@ -59,7 +69,7 @@ const emit = defineEmits(['navigate'])
         </div>
 
         <h1 class="font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
-          I'm
+          {{ t({ en: "I'm", id: 'Saya' }) }}
           <span class="block text-chelsea-sky sm:inline"> {{ profileData.name }}</span>
         </h1>
 
@@ -68,17 +78,17 @@ const emit = defineEmits(['navigate'])
           <span
             class="rounded-full border border-chelsea-gold/35 bg-chelsea-gold/10 px-3 py-1 text-xs font-semibold text-chelsea-gold"
           >
-            9+ Years Experience
+            {{ t({ en: '9+ Years Experience', id: '9+ Tahun Pengalaman' }) }}
           </span>
           <span
             class="rounded-full border border-chelsea-blue/40 bg-chelsea-900 px-3 py-1 text-xs font-semibold text-slate-200"
           >
-            30+ Completed Projects
+            {{ t({ en: '30+ Completed Projects', id: '30+ Proyek Selesai' }) }}
           </span>
         </div>
 
         <p class="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base lg:mx-0">
-          {{ profileData.summary }}
+          {{ t(profileData.summary) }}
         </p>
 
         <!-- Primary Navigation Actions -->
@@ -89,7 +99,7 @@ const emit = defineEmits(['navigate'])
             class="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-xl bg-chelsea-blue px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-chelsea-blue/35 transition hover:bg-chelsea-bright"
           >
             <IconSvg name="briefcase" size-class="w-4 h-4" />
-            <span>Explore Portfolio</span>
+            <span>{{ t({ en: 'Explore Portfolio', id: 'Lihat Portofolio' }) }}</span>
           </button>
 
           <button
@@ -98,7 +108,7 @@ const emit = defineEmits(['navigate'])
             class="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-xl border border-chelsea-blue/50 bg-chelsea-900 px-6 py-3 text-sm font-semibold text-white transition hover:border-chelsea-bright hover:bg-chelsea-800"
           >
             <IconSvg name="user" size-class="w-4 h-4" />
-            <span>About &amp; Resume</span>
+            <span>{{ t({ en: 'About & Resume', id: 'Tentang & Resume' }) }}</span>
           </button>
         </div>
 

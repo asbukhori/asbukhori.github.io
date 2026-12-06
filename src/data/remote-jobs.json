@@ -1,12 +1,5 @@
 {
   "meta": {
-    "title": "Remote Companies Directory",
-    "batchesCompleted": 1,
-    "batchSize": 10,
-    "scannedTotal": 10,
-    "listedTotal": 9,
-    "skippedTotal": 1,
-    "sourceTotal": 546,
     "lastUpdated": "2026-12-07"
   },
   "companies": [
@@ -16,19 +9,25 @@
       "region": "Worldwide",
       "website": "https://10up.com/",
       "careersUrl": "https://fueled.com/careers/",
-      "status": "Open Roles",
       "openRolesCount": 9,
       "hasDevRoles": true,
-      "roleGroups": [
-        "Engineering (2)",
-        "Design / UX (4)",
-        "Growth / Strategy (2)",
-        "Project Management (1)"
-      ],
-      "workPolicy": "Remote-first (selected roles specify LATAM, EMEA, or US timezones)",
+      "roleGroups": {
+        "en": ["Engineering (2)", "Design / UX (4)", "Growth / Strategy (2)", "Project Management (1)"],
+        "id": ["Engineering (2)", "Desain / UX (4)", "Growth / Strategi (2)", "Manajemen Proyek (1)"]
+      },
+      "workPolicy": {
+        "en": "Remote-first (selected roles specify LATAM, EMEA, or US timezones)",
+        "id": "Remote-first (beberapa posisi mensyaratkan zona waktu LATAM, EMEA, atau AS)"
+      },
       "techAndDomain": ["Enterprise WordPress", "PHP", "React.js", "AWS / Azure", "DevOps"],
-      "salaryInfo": "Paid in USD (contractor; range not listed)",
-      "notes": "10up merged into Fueled; active roles are published on fueled.com/careers/."
+      "salaryInfo": {
+        "en": "Paid in USD (contractor; range not listed)",
+        "id": "Dibayar dalam USD (kontraktor; nominal tidak dicantumkan)"
+      },
+      "notes": {
+        "en": "10up merged into Fueled; active openings are listed on fueled.com/careers/.",
+        "id": "10up bergabung ke Fueled; lowongan aktif dipublikasikan di fueled.com/careers/."
+      }
     },
     {
       "no": 2,
@@ -36,19 +35,25 @@
       "region": "Europe, Americas",
       "website": "https://www.15five.com",
       "careersUrl": "https://jobs.lever.co/15five",
-      "status": "Open Roles",
       "openRolesCount": 5,
       "hasDevRoles": true,
-      "roleGroups": [
-        "Engineering (2)",
-        "Data Science (1)",
-        "Customer Support (1)",
-        "Marketing (1)"
-      ],
-      "workPolicy": "US Remote (Full-Time Exempt)",
+      "roleGroups": {
+        "en": ["Engineering (2)", "Data Science (1)", "Customer Support (1)", "Marketing (1)"],
+        "id": ["Engineering (2)", "Data Science (1)", "Dukungan Pelanggan (1)", "Pemasaran (1)"]
+      },
+      "workPolicy": {
+        "en": "US Remote (Full-Time Exempt)",
+        "id": "Khusus Remote AS (Full-Time)"
+      },
       "techAndDomain": ["HR Tech / Performance SaaS", "AI Platform", "DevOps", "Python"],
-      "salaryInfo": "$98,000 – $195,000 USD/year",
-      "notes": "Hosted on Lever ATS; all current openings list US, Remote."
+      "salaryInfo": {
+        "en": "$98,000 – $195,000 USD/year",
+        "id": "$98.000 – $195.000 USD/tahun"
+      },
+      "notes": {
+        "en": "Hosted on Lever ATS; all current openings require US location.",
+        "id": "Menggunakan Lever ATS; seluruh posisi aktif saat ini khusus wilayah AS."
+      }
     },
     {
       "no": 3,
@@ -56,14 +61,25 @@
       "region": "Worldwide",
       "website": "https://www.17hats.com/",
       "careersUrl": "https://wellfound.com/company/17hats",
-      "status": "No Open Roles",
       "openRolesCount": 0,
       "hasDevRoles": false,
-      "roleGroups": [],
-      "workPolicy": "Small US-based remote team",
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Small US-based remote team",
+        "id": "Tim remote kecil berbasis di AS"
+      },
       "techAndDomain": ["CRM / Small Business SaaS"],
-      "salaryInfo": "Not listed",
-      "notes": "Website active; no dedicated /careers page and 0 open listings on Wellfound."
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Website active; no dedicated /careers page and 0 open listings on Wellfound.",
+        "id": "Situs aktif; tidak memiliki halaman /careers khusus dan 0 lowongan di Wellfound."
+      }
     },
     {
       "no": 5,
@@ -71,22 +87,25 @@
       "region": "North America, UK",
       "website": "https://1password.com/",
       "careersUrl": "https://jobs.ashbyhq.com/1password",
-      "status": "Open Roles",
       "openRolesCount": 72,
       "hasDevRoles": true,
-      "roleGroups": [
-        "GTM / Sales (28)",
-        "Technology / Eng (20)",
-        "Apono R&D (8)",
-        "G&A (6)",
-        "Product (5)",
-        "Marketing (4)",
-        "Customer Experience (1)"
-      ],
-      "workPolicy": "Remote (US & Canada for Technology, Tel Aviv for Apono; select GTM in UK & Sydney)",
+      "roleGroups": {
+        "en": ["GTM / Sales (28)", "Technology / Eng (20)", "Apono R&D (8)", "G&A (6)", "Product (5)", "Marketing (4)", "Customer Experience (1)"],
+        "id": ["GTM / Penjualan (28)", "Teknologi / Eng (20)", "Apono R&D (8)", "G&A (6)", "Produk (5)", "Pemasaran (4)", "Customer Experience (1)"]
+      },
+      "workPolicy": {
+        "en": "Remote (US & Canada for Technology, Tel Aviv for Apono; select GTM in UK & Sydney)",
+        "id": "Remote (AS & Kanada untuk tim Teknologi, Tel Aviv untuk Apono; sebagian GTM di UK & Sydney)"
+      },
       "techAndDomain": ["Cybersecurity / IAM", "Cloud Platform", "Device Trust", "Enterprise SaaS"],
-      "salaryInfo": "$117,000 – $369,000 USD/year (US/Canada Tech roles)",
-      "notes": "Hosted on Ashby ATS; includes Apono engineering division in Tel Aviv."
+      "salaryInfo": {
+        "en": "$117,000 – $369,000 USD/year (US/Canada Tech roles)",
+        "id": "$117.000 – $369.000 USD/tahun (posisi Tech AS/Kanada)"
+      },
+      "notes": {
+        "en": "Hosted on Ashby ATS; includes the Apono engineering division in Tel Aviv.",
+        "id": "Menggunakan Ashby ATS; mencakup divisi engineering Apono di Tel Aviv."
+      }
     },
     {
       "no": 6,
@@ -94,14 +113,25 @@
       "region": "Worldwide",
       "website": "https://www.42technologies.com/",
       "careersUrl": "https://wellfound.com/company/42",
-      "status": "No Open Roles",
       "openRolesCount": 0,
       "hasDevRoles": false,
-      "roleGroups": [],
-      "workPolicy": "Remote-first (YC-backed distributed team)",
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Remote-first (YC-backed distributed team)",
+        "id": "Remote-first (tim terdistribusi, dukungan Y Combinator)"
+      },
       "techAndDomain": ["Retail Analytics", "Data / BI SaaS"],
-      "salaryInfo": "Not listed",
-      "notes": "Website /about links to Wellfound profile; currently 0 company-owned open listings."
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "About page links to Wellfound profile; currently 0 company-owned open roles.",
+        "id": "Halaman About menautkan profil Wellfound; saat ini belum ada lowongan terbuka."
+      }
     },
     {
       "no": 7,
@@ -109,14 +139,25 @@
       "region": "Germany",
       "website": "https://abiturma.de/",
       "careersUrl": "https://abiturma.de/jobs/kursleiterin",
-      "status": "Open Roles",
       "openRolesCount": 1,
       "hasDevRoles": false,
-      "roleGroups": ["Teaching / Math Coaching (1)"],
-      "workPolicy": "Germany (German-language instruction)",
+      "roleGroups": {
+        "en": ["Teaching / Math Coaching (1)"],
+        "id": ["Pengajar / Tutor Matematika (1)"]
+      },
+      "workPolicy": {
+        "en": "Germany (German-language instruction)",
+        "id": "Jerman (pengajaran berbahasa Jerman)"
+      },
       "techAndDomain": ["EdTech / Exam Prep"],
-      "salaryInfo": "Not listed",
-      "notes": "Currently recruiting math course instructors (Kursleiter*in) in German."
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Currently recruiting math course instructors (Kursleiter*in) in German.",
+        "id": "Saat ini membuka rekrutmen pengajar kursus matematika (Kursleiter*in) berbahasa Jerman."
+      }
     },
     {
       "no": 8,
@@ -124,17 +165,25 @@
       "region": "Europe",
       "website": "https://ably.com/",
       "careersUrl": "https://job-boards.eu.greenhouse.io/ably30",
-      "status": "Open Roles",
       "openRolesCount": 3,
       "hasDevRoles": true,
-      "roleGroups": [
-        "Engineering (2)",
-        "Developer Experience (1)"
-      ],
-      "workPolicy": "London, UK (Remote) — hires across UK & Europe (2x/yr in-person meetups)",
+      "roleGroups": {
+        "en": ["Engineering (2)", "Developer Experience (1)"],
+        "id": ["Engineering (2)", "Developer Experience (1)"]
+      },
+      "workPolicy": {
+        "en": "London, UK (Remote) — hires across UK & Europe (2x/yr in-person meetups)",
+        "id": "London, UK (Remote) — merekrut di wilayah Inggris & Eropa (pertemuan langsung 2x/tahun)"
+      },
       "techAndDomain": ["Realtime Infrastructure", "Distributed Systems", "Pub/Sub", "Go / Node.js / Ruby on Rails"],
-      "salaryInfo": "Not listed (EMI equity + GBP workstation/L&D perks)",
-      "notes": "Greenhouse EU board (ably30) embedded via JS on ably.com/careers."
+      "salaryInfo": {
+        "en": "Not listed (EMI equity + GBP workstation/L&D perks)",
+        "id": "Tidak dicantumkan (opsi saham EMI + tunjangan perangkat & belajar GBP)"
+      },
+      "notes": {
+        "en": "Greenhouse EU board (ably30) embedded on ably.com/careers.",
+        "id": "Papan lowongan Greenhouse EU (ably30) terpasang di ably.com/careers."
+      }
     },
     {
       "no": 9,
@@ -142,14 +191,25 @@
       "region": "Worldwide",
       "website": "https://www.abstractapi.com",
       "careersUrl": "https://www.abstractapi.com",
-      "status": "No Open Roles",
       "openRolesCount": 0,
       "hasDevRoles": false,
-      "roleGroups": [],
-      "workPolicy": "Fully remote small team",
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Fully remote small team",
+        "id": "Tim inti kecil fully-remote"
+      },
       "techAndDomain": ["Developer APIs / SaaS"],
-      "salaryInfo": "Not listed",
-      "notes": "Website active; no public /careers page or open job listings found (general contact: team@abstractapi.com)."
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Website active; no public /careers page or open job listings found.",
+        "id": "Situs aktif; belum ditemukan halaman /careers khusus maupun lowongan terbuka."
+      }
     },
     {
       "no": 10,
@@ -157,22 +217,25 @@
       "region": "Worldwide",
       "website": "https://qualitydigital.global/",
       "careersUrl": "https://qualitydigital.gupy.io/",
-      "status": "Open Roles",
       "openRolesCount": 38,
       "hasDevRoles": true,
-      "roleGroups": [
-        "Support & Infra (17)",
-        "Engineering (6)",
-        "Operations / PM (5)",
-        "Talent Pool (3)",
-        "Product (2)",
-        "HR / Apprentice (2)",
-        "QA / Data / Commercial (3)"
-      ],
-      "workPolicy": "Brazil (Remote within Brazil, Hybrid & On-site in Brazilian cities; Portuguese)",
+      "roleGroups": {
+        "en": ["Support & Infra (17)", "Engineering (6)", "Operations / PM (5)", "Talent Pool (3)", "Product (2)", "HR / Apprentice (2)", "QA / Data / Commercial (3)"],
+        "id": ["Dukungan & Infra (17)", "Engineering (6)", "Operasional / PM (5)", "Talent Pool (3)", "Produk (2)", "HR / Magang (2)", "QA / Data / Komersial (3)"]
+      },
+      "workPolicy": {
+        "en": "Brazil (Remote within Brazil, Hybrid & On-site in Brazilian cities; Portuguese)",
+        "id": "Brasil (Remote khusus Brasil, Hybrid & On-site di kota-kota Brasil; berbahasa Portugis)"
+      },
       "techAndDomain": ["E-Commerce Consulting", "VTEX", "Python (FastAPI)", "Golang", "Node.js"],
-      "salaryInfo": "Not listed",
-      "notes": "Former acct.global domain is offline; ACCT was acquired by Quality Digital (Jan 2022) and hires via Gupy."
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "ACCT was acquired by Quality Digital (Jan 2022); active openings are listed on Gupy.",
+        "id": "ACCT diakuisisi Quality Digital (Jan 2022); lowongan aktif tersedia melalui portal Gupy."
+      }
     }
   ]
 }

@@ -5,6 +5,9 @@ import { profileData } from '../data/profile'
 import { skillsList } from '../data/skills'
 import { experienceList, educationList } from '../data/experience'
 import { portfolios } from '../data/portfolios'
+import { useLocale } from '../composables/useLocale'
+
+const { t } = useLocale()
 
 const lastProjectYear = computed(() => {
   if (!portfolios.length) return '-'
@@ -12,10 +15,10 @@ const lastProjectYear = computed(() => {
 })
 
 const stats = computed(() => [
-  { label: 'Years of Experience', value: '9+', accent: 'text-chelsea-gold' },
-  { label: 'Completed Projects', value: '30+', accent: 'text-white' },
-  { label: 'Portfolio Items', value: `${portfolios.length}`, accent: 'text-chelsea-sky' },
-  { label: 'Last Portfolio Year', value: `${lastProjectYear.value}`, accent: 'text-white' }
+  { label: t({ en: 'Years of Experience', id: 'Tahun Pengalaman' }), value: '9+', accent: 'text-chelsea-gold' },
+  { label: t({ en: 'Completed Projects', id: 'Proyek Selesai' }), value: '30+', accent: 'text-white' },
+  { label: t({ en: 'Portfolio Items', id: 'Item Portofolio' }), value: `${portfolios.length}`, accent: 'text-chelsea-sky' },
+  { label: t({ en: 'Last Portfolio Year', id: 'Tahun Portofolio Terbaru' }), value: `${lastProjectYear.value}`, accent: 'text-white' }
 ])
 </script>
 
@@ -23,9 +26,11 @@ const stats = computed(() => [
   <section class="space-y-12 py-2 sm:py-4">
     <!-- Section Title -->
     <div class="text-center md:text-left">
-      <p class="text-xs font-bold uppercase tracking-[0.2em] text-chelsea-sky">Resume</p>
+      <p class="text-xs font-bold uppercase tracking-[0.2em] text-chelsea-sky">
+        {{ t({ en: 'Resume', id: 'Profil & Resume' }) }}
+      </p>
       <h1 class="mt-1 font-display text-3xl font-extrabold text-white sm:text-4xl">
-        About <span class="text-chelsea-sky">Me</span>
+        {{ t({ en: 'About', id: 'Tentang' }) }} <span class="text-chelsea-sky">{{ t({ en: 'Me', id: 'Saya' }) }}</span>
       </h1>
       <div class="mx-auto mt-3 h-1 w-16 rounded-full bg-chelsea-blue md:mx-0"></div>
     </div>
@@ -36,15 +41,17 @@ const stats = computed(() => [
       <div
         class="rounded-2xl border border-chelsea-blue/30 bg-chelsea-900/80 p-5 sm:p-6 md:col-span-7"
       >
-        <h2 class="font-display text-lg font-bold text-white">Personal Information</h2>
+        <h2 class="font-display text-lg font-bold text-white">
+          {{ t({ en: 'Personal Information', id: 'Informasi Pribadi' }) }}
+        </h2>
         <dl class="mt-4 grid grid-cols-1 gap-3.5 sm:grid-cols-2">
           <div
-            v-for="item in profileData.personalInfo"
-            :key="item.label"
+            v-for="(item, idx) in profileData.personalInfo"
+            :key="idx"
             class="rounded-xl border border-chelsea-blue/20 bg-chelsea-950/60 px-4 py-3"
           >
             <dt class="text-xs font-medium uppercase tracking-wider text-slate-400">
-              {{ item.label }}
+              {{ t(item.label) }}
             </dt>
             <dd class="mt-1 text-sm font-semibold text-white break-words">
               <a
@@ -54,9 +61,9 @@ const stats = computed(() => [
                 :rel="item.href.startsWith('http') ? 'noopener noreferrer' : undefined"
                 class="text-chelsea-sky hover:underline"
               >
-                {{ item.value }}
+                {{ t(item.value) }}
               </a>
-              <span v-else>{{ item.value }}</span>
+              <span v-else>{{ t(item.value) }}</span>
             </dd>
           </div>
         </dl>
@@ -68,7 +75,7 @@ const stats = computed(() => [
             class="inline-flex min-h-[46px] w-full items-center justify-center gap-2.5 rounded-xl bg-chelsea-blue px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-chelsea-blue/30 transition hover:bg-chelsea-bright sm:w-auto"
           >
             <IconSvg name="download" size-class="w-4 h-4" />
-            <span>Download CV</span>
+            <span>{{ t({ en: 'Download CV', id: 'Unduh CV' }) }}</span>
           </a>
         </div>
       </div>
@@ -93,8 +100,12 @@ const stats = computed(() => [
     <!-- Skills (Unified single section) -->
     <div>
       <div class="mb-5 flex items-center justify-between">
-        <h2 class="font-display text-xl font-bold text-white sm:text-2xl">My Stacks</h2>
-        <span class="text-xs font-medium text-slate-400">{{ skillsList.length }} Technologies</span>
+        <h2 class="font-display text-xl font-bold text-white sm:text-2xl">
+          {{ t({ en: 'My Stacks', id: 'Teknologi & Stack' }) }}
+        </h2>
+        <span class="text-xs font-medium text-slate-400">
+          {{ skillsList.length }} {{ t({ en: 'Technologies', id: 'Teknologi' }) }}
+        </span>
       </div>
 
       <div class="grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 sm:gap-4">
@@ -128,13 +139,15 @@ const stats = computed(() => [
           >
             <IconSvg name="briefcase" size-class="w-4 h-4" />
           </span>
-          <h2 class="font-display text-xl font-bold text-white sm:text-2xl">Experience</h2>
+          <h2 class="font-display text-xl font-bold text-white sm:text-2xl">
+            {{ t({ en: 'Experience', id: 'Pengalaman Kerja' }) }}
+          </h2>
         </div>
 
         <ol class="relative space-y-6 border-l-2 border-chelsea-blue/40 pl-5 sm:pl-6">
           <li
-            v-for="exp in experienceList"
-            :key="`${exp.company}-${exp.period}`"
+            v-for="(exp, expIdx) in experienceList"
+            :key="expIdx"
             class="relative rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/75 p-4 sm:p-5"
           >
             <span
@@ -151,7 +164,7 @@ const stats = computed(() => [
                     : 'border border-chelsea-blue/40 bg-chelsea-blue/15 text-chelsea-sky'
                 "
               >
-                {{ exp.period }}
+                {{ t(exp.period) }}
               </span>
             </div>
 
@@ -168,8 +181,8 @@ const stats = computed(() => [
               >
                 <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-chelsea-sky"></span>
                 <span>
-                  <strong v-if="b.prefix" class="font-semibold text-white">{{ b.prefix }} </strong>
-                  {{ b.text }}
+                  <strong v-if="b.prefix" class="font-semibold text-white">{{ t(b.prefix) }} </strong>
+                  {{ t(b.text) }}
                 </span>
               </li>
             </ul>
@@ -185,7 +198,9 @@ const stats = computed(() => [
           >
             <IconSvg name="graduation" size-class="w-4 h-4" />
           </span>
-          <h2 class="font-display text-xl font-bold text-white sm:text-2xl">Education</h2>
+          <h2 class="font-display text-xl font-bold text-white sm:text-2xl">
+            {{ t({ en: 'Education', id: 'Pendidikan' }) }}
+          </h2>
         </div>
 
         <ol class="relative space-y-6 border-l-2 border-chelsea-blue/40 pl-5 sm:pl-6">
@@ -201,14 +216,14 @@ const stats = computed(() => [
             <span
               class="inline-flex items-center rounded-full border border-chelsea-blue/40 bg-chelsea-blue/15 px-2.5 py-0.5 text-xs font-semibold text-chelsea-sky"
             >
-              {{ edu.period }}
+              {{ t(edu.period) }}
             </span>
 
             <h3 class="mt-2.5 font-display text-base font-bold text-white sm:text-lg">
-              {{ edu.degree }}
+              {{ t(edu.degree) }}
             </h3>
             <p class="text-sm font-medium text-chelsea-sky">{{ edu.institution }}</p>
-            <p class="mt-1 text-xs font-semibold text-chelsea-gold">{{ edu.subtitle }}</p>
+            <p class="mt-1 text-xs font-semibold text-chelsea-gold">{{ t(edu.subtitle) }}</p>
 
             <ul class="mt-3 space-y-2 text-sm leading-relaxed text-slate-300">
               <li
@@ -217,7 +232,7 @@ const stats = computed(() => [
                 class="flex items-start gap-2.5"
               >
                 <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-chelsea-sky"></span>
-                <span>{{ item }}</span>
+                <span>{{ t(item) }}</span>
               </li>
             </ul>
           </li>

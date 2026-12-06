@@ -244,7 +244,10 @@ export const portfolios = [
     "yearStart": 2020,
     "yearEnd": 2020,
     "powered": "Alfath Tech",
-    "klien": "Community Service Team — Dept. of Dental Public Health (IKGM)",
+    "klien": {
+      "en": "Community Service Team — Dept. of Dental Public Health (IKGM)",
+      "id": "Tim Pengabdian Masyarakat — Departemen Ilmu Kesehatan Gigi Masyarakat (IKGM)"
+    },
     "group": "Website & Landing Page",
     "jenis": "Website",
     "lingkup": "Healthcare",
@@ -496,7 +499,10 @@ export const portfolios = [
     "yearStart": 2020,
     "yearEnd": 2020,
     "powered": "Alfath Tech",
-    "klien": "Dr. Achsania Hendratmi, SE., M.Si. — Faculty of Economics and Business, Universitas Airlangga",
+    "klien": {
+      "en": "Dr. Achsania Hendratmi, SE., M.Si. — Faculty of Economics and Business, Universitas Airlangga",
+      "id": "Dr. Achsania Hendratmi, SE., M.Si. — Fakultas Ekonomi dan Bisnis, Universitas Airlangga"
+    },
     "group": "Website & Landing Page",
     "jenis": "Website",
     "lingkup": "Personal Blog",
@@ -532,7 +538,10 @@ export const portfolios = [
     "yearStart": 2017,
     "yearEnd": 2017,
     "powered": "Personal Project",
-    "klien": "Dental Alumni Association, Faculty of Medicine, Universitas Brawijaya",
+    "klien": {
+      "en": "Dental Alumni Association, Faculty of Medicine, Universitas Brawijaya",
+      "id": "Ikatan Alumni Kedokteran Gigi, Fakultas Kedokteran, Universitas Brawijaya"
+    },
     "group": "Web Application",
     "jenis": "Information System",
     "lingkup": "Membership Management",
@@ -586,7 +595,10 @@ export const portfolios = [
     "yearStart": 2020,
     "yearEnd": 2021,
     "powered": "Personal Project",
-    "klien": "Master's Student — Arabic Education, Universitas Negeri Malang",
+    "klien": {
+      "en": "Master's Student — Arabic Education, Universitas Negeri Malang",
+      "id": "Mahasiswa S2 — Pendidikan Bahasa Arab, Universitas Negeri Malang"
+    },
     "group": "Web Application",
     "jenis": "Web Application",
     "lingkup": "EdTech / Educational Game",

@@ -1,19 +1,29 @@
 <script setup>
 import IconSvg from './IconSvg.vue'
 import { profileData } from '../data/profile'
+import { useLocale } from '../composables/useLocale'
+
+const { t } = useLocale()
 </script>
 
 <template>
   <section class="space-y-8 py-2 sm:py-4">
     <!-- Section Title -->
     <div class="text-center md:text-left">
-      <p class="text-xs font-bold uppercase tracking-[0.2em] text-chelsea-sky">Connect</p>
+      <p class="text-xs font-bold uppercase tracking-[0.2em] text-chelsea-sky">
+        {{ t({ en: 'Connect', id: 'Kontak' }) }}
+      </p>
       <h1 class="mt-1 font-display text-3xl font-extrabold text-white sm:text-4xl">
-        Get In <span class="text-chelsea-sky">Touch</span>
+        {{ t({ en: 'Get In', id: 'Hubungi' }) }} <span class="text-chelsea-sky">{{ t({ en: 'Touch', id: 'Saya' }) }}</span>
       </h1>
       <div class="mx-auto mt-3 h-1 w-16 rounded-full bg-chelsea-blue md:mx-0"></div>
       <p class="mx-auto mt-4 max-w-xl text-sm text-slate-300 md:mx-0 sm:text-base">
-        Reach out directly through any of the channels below.
+        {{
+          t({
+            en: 'Reach out directly through any of the channels below.',
+            id: 'Silakan hubungi saya langsung melalui salah satu kanal di bawah ini.'
+          })
+        }}
       </p>
     </div>
 

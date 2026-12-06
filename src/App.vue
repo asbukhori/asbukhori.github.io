@@ -1,20 +1,23 @@
 <script setup>
-import { onBeforeUnmount, onMounted, ref } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import Navbar from './components/Navbar.vue'
 import HeroSection from './components/HeroSection.vue'
 import AboutSection from './components/AboutSection.vue'
 import PortfolioSection from './components/PortfolioSection.vue'
 import ContactSection from './components/ContactSection.vue'
 import { profileData } from './data/profile'
+import { useLocale } from './composables/useLocale'
 
-const tabs = [
-  { id: 'home', label: 'Home', icon: 'home' },
-  { id: 'about', label: 'About', icon: 'user' },
-  { id: 'portfolio', label: 'Portfolio', icon: 'briefcase' },
-  { id: 'contact', label: 'Contact', icon: 'mail' }
-]
+const { t } = useLocale()
 
-const validIds = new Set(tabs.map((t) => t.id))
+const tabs = computed(() => [
+  { id: 'home', label: t({ en: 'Home', id: 'Beranda' }), icon: 'home' },
+  { id: 'about', label: t({ en: 'About', id: 'Tentang' }), icon: 'user' },
+  { id: 'portfolio', label: t({ en: 'Portfolio', id: 'Portofolio' }), icon: 'briefcase' },
+  { id: 'contact', label: t({ en: 'Contact', id: 'Kontak' }), icon: 'mail' }
+])
+
+const validIds = new Set(['home', 'about', 'portfolio', 'contact'])
 
 function readHashTab() {
   const hash = window.location.hash.replace('#', '').toLowerCase()

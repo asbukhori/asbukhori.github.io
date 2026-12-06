@@ -1,31 +1,158 @@
 import './style.css'
 import directoryData from './data/remote-jobs.json'
+import {
+  applyDocumentLang,
+  detectCountryLocale,
+  getFlagSvg,
+  getQuickFallbackLocale,
+  pickText,
+  setStoredLocale
+} from './utils/locale'
 
 const BOOKMARK_STORAGE_KEY = 'remote_directory_saved_v1'
+
+const UI_COPY = {
+  en: {
+    pageTitle: 'Remote Companies Directory',
+    navBrand: 'Remote Jobs Directory',
+    navCadence: 'Updated at least once a week',
+    heroEyebrow: 'Public Directory',
+    heroTitle: 'Remote <span class="text-chelsea-sky">Companies</span> List',
+    subtitle:
+      'Curated directory of active remote companies, career portals, and open role groups. Updated at least once a week.',
+    weeklyBadge: 'Updated min. 1x / week',
+    updatedLabel: 'Last updated:',
+    statTotal: 'Companies Listed',
+    statOpen: 'Hiring Now',
+    statDev: 'Engineering Open',
+    statSaved: 'Saved (Local)',
+    searchLabel: 'Search',
+    searchPlaceholder: 'Company, role group, stack, work policy, salary...',
+    regionLabel: 'Region',
+    allRegions: 'All Regions',
+    statusLabel: 'Status',
+    statusAll: 'All Statuses',
+    statusOpen: 'Open Roles Only',
+    statusDev: 'Has Engineering Roles',
+    statusNone: 'No Open Roles',
+    statusSaved: 'Saved Only',
+    resetFilters: 'Reset Filters',
+    thNo: 'No',
+    thCompany: 'Company',
+    thRegion: 'Region',
+    thRoles: 'Open Roles & Groups',
+    thPolicy: 'Work Policy & Stack',
+    thSalary: 'Salary',
+    thLinks: 'Links',
+    badgeOpen: 'Open Roles',
+    badgeNone: 'No Open Roles',
+    totalLabel: 'Total:',
+    rolesUnit: 'role(s)',
+    noneYet: 'None currently',
+    domainStack: 'Domain & Stack',
+    salaryPrefix: 'Salary:',
+    websiteBtn: 'Website',
+    careersBtn: 'Careers',
+    saveBtn: 'Save',
+    savedBtn: 'Saved',
+    saveTitle: 'Save locally in browser',
+    emptyState: 'No companies match the current filters.',
+    showingCount: (shown, total) => `Showing ${shown} of ${total} companies`
+  },
+  id: {
+    pageTitle: 'Direktori Perusahaan Remote',
+    navBrand: 'Direktori Kerja Remote',
+    navCadence: 'Diperbarui minimal 1 minggu sekali',
+    heroEyebrow: 'Direktori Publik',
+    heroTitle: 'Daftar <span class="text-chelsea-sky">Perusahaan</span> Remote',
+    subtitle:
+      'Direktori perusahaan remote aktif beserta tautan karier, kelompok peran yang dibuka, dan kebijakan kerja. Diperbarui minimal 1 minggu sekali.',
+    weeklyBadge: 'Update min. 1x / minggu',
+    updatedLabel: 'Diperbarui:',
+    statTotal: 'Perusahaan Terdaftar',
+    statOpen: 'Sedang Buka',
+    statDev: 'Lowongan Engineering',
+    statSaved: 'Tersimpan (Lokal)',
+    searchLabel: 'Pencarian',
+    searchPlaceholder: 'Nama perusahaan, peran, teknologi, lokasi/kebijakan, gaji...',
+    regionLabel: 'Wilayah',
+    allRegions: 'Semua Wilayah',
+    statusLabel: 'Status',
+    statusAll: 'Semua Status',
+    statusOpen: 'Hanya yang Membuka Lowongan',
+    statusDev: 'Ada Lowongan Engineering',
+    statusNone: 'Belum Ada Lowongan',
+    statusSaved: 'Hanya Tersimpan',
+    resetFilters: 'Reset Filter',
+    thNo: 'No',
+    thCompany: 'Perusahaan',
+    thRegion: 'Wilayah',
+    thRoles: 'Lowongan & Divisi',
+    thPolicy: 'Kebijakan Kerja & Stack',
+    thSalary: 'Gaji',
+    thLinks: 'Tautan',
+    badgeOpen: 'Buka Lowongan',
+    badgeNone: 'Belum Buka',
+    totalLabel: 'Total:',
+    rolesUnit: 'lowongan',
+    noneYet: 'Belum ada saat ini',
+    domainStack: 'Bidang & Teknologi',
+    salaryPrefix: 'Gaji:',
+    websiteBtn: 'Situs Web',
+    careersBtn: 'Karier',
+    saveBtn: 'Simpan',
+    savedBtn: 'Tersimpan',
+    saveTitle: 'Simpan di browser ini',
+    emptyState: 'Tidak ada perusahaan yang sesuai dengan filter saat ini.',
+    showingCount: (shown, total) => `Menampilkan ${shown} dari ${total} perusahaan`
+  }
+}
 
 const companies = Array.isArray(directoryData?.companies) ? directoryData.companies : []
 const meta = directoryData?.meta || {}
 
 const state = {
+  lang: getQuickFallbackLocale(),
   search: '',
   region: 'ALL',
   status: 'ALL',
   saved: loadSavedIds()
 }
 
+applyDocumentLang(state.lang)
+
 const el = {
+  navBrand: document.getElementById('nav-brand'),
+  navCadence: document.getElementById('nav-cadence'),
+  langSwitcher: document.getElementById('lang-switcher'),
+  heroEyebrow: document.getElementById('hero-eyebrow'),
+  heroTitle: document.getElementById('hero-title'),
   metaSubtitle: document.getElementById('meta-subtitle'),
-  progressBadge: document.getElementById('progress-badge'),
+  weeklyBadgeText: document.getElementById('weekly-badge-text'),
   updatedBadge: document.getElementById('updated-badge'),
+  labelStatTotal: document.getElementById('label-stat-total'),
+  labelStatOpen: document.getElementById('label-stat-open'),
+  labelStatDev: document.getElementById('label-stat-dev'),
+  labelStatSaved: document.getElementById('label-stat-saved'),
   statTotal: document.getElementById('stat-total'),
   statOpen: document.getElementById('stat-open'),
   statDev: document.getElementById('stat-dev'),
   statSaved: document.getElementById('stat-saved'),
+  labelSearch: document.getElementById('label-search'),
   searchInput: document.getElementById('search-input'),
+  labelRegion: document.getElementById('label-region'),
   regionFilter: document.getElementById('region-filter'),
+  labelStatus: document.getElementById('label-status'),
   statusFilter: document.getElementById('status-filter'),
   resultCount: document.getElementById('result-count'),
   resetBtn: document.getElementById('reset-filters-btn'),
+  thNo: document.getElementById('th-no'),
+  thCompany: document.getElementById('th-company'),
+  thRegion: document.getElementById('th-region'),
+  thRoles: document.getElementById('th-roles'),
+  thPolicy: document.getElementById('th-policy'),
+  thSalary: document.getElementById('th-salary'),
+  thLinks: document.getElementById('th-links'),
   tableBody: document.getElementById('desktop-table-body'),
   mobileContainer: document.getElementById('mobile-cards-container'),
   emptyState: document.getElementById('empty-state')
@@ -64,21 +191,88 @@ function safeUrl(url) {
   return /^https?:\/\//i.test(trimmed) ? trimmed : ''
 }
 
-function getStatusBadge(company) {
-  if (company.openRolesCount > 0) {
-    return '<span class="inline-flex items-center rounded-full border border-emerald-500/40 bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-300">Open Roles</span>'
+function getRoleGroups(company, lang) {
+  const rg = company.roleGroups
+  if (Array.isArray(rg)) return rg
+  if (rg && typeof rg === 'object') {
+    return Array.isArray(rg[lang]) ? rg[lang] : rg.en || rg.id || []
   }
-  return '<span class="inline-flex items-center rounded-full border border-slate-600/60 bg-slate-800/70 px-2.5 py-0.5 text-[11px] font-medium text-slate-300">No Open Roles</span>'
+  return []
 }
 
-function populateMetaAndRegions() {
-  const scanned = meta.scannedTotal ?? companies.length
-  const totalSource = meta.sourceTotal ?? scanned
-  const skipped = meta.skippedTotal ?? 0
-  el.metaSubtitle.textContent = `Verified directory of active remote companies (${scanned} of ${totalSource} checked; ${skipped} closed/inactive skipped).`
-  el.progressBadge.textContent = `Checked: ${scanned} / ${totalSource}`
-  el.updatedBadge.textContent = `Updated: ${meta.lastUpdated || '-'}`
+function getAllRoleGroupText(company) {
+  const rg = company.roleGroups
+  if (Array.isArray(rg)) return rg
+  if (rg && typeof rg === 'object') {
+    return [...(rg.en || []), ...(rg.id || [])]
+  }
+  return []
+}
 
+const flagIdSvg = getFlagSvg('id', 'w-5 h-3.5')
+const flagEnSvg = getFlagSvg('en', 'w-5 h-3.5')
+
+function renderLangSwitcher() {
+  const mkBtn = (code, label, aria, svg) => {
+    const active = state.lang === code
+    const cls = active
+      ? 'bg-chelsea-blue text-white shadow-sm shadow-chelsea-blue/40'
+      : 'text-slate-300 hover:bg-chelsea-800/70 hover:text-white'
+    return `<button type="button" data-lang="${code}" aria-pressed="${active}" aria-label="${escapeHtml(aria)}" class="inline-flex min-h-[34px] items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${cls}">${svg}<span>${label}</span></button>`
+  }
+
+  el.langSwitcher.innerHTML =
+    mkBtn('id', 'ID', 'Bahasa Indonesia', flagIdSvg) + mkBtn('en', 'EN', 'English', flagEnSvg)
+}
+
+function applyStaticCopy() {
+  const c = UI_COPY[state.lang] || UI_COPY.en
+  document.title = c.pageTitle
+  el.navBrand.textContent = c.navBrand
+  el.navCadence.textContent = c.navCadence
+  el.heroEyebrow.textContent = c.heroEyebrow
+  el.heroTitle.innerHTML = c.heroTitle
+  el.metaSubtitle.textContent = c.subtitle
+  el.weeklyBadgeText.textContent = c.weeklyBadge
+  el.updatedBadge.textContent = `${c.updatedLabel} ${meta.lastUpdated || '-'}`
+
+  el.labelStatTotal.textContent = c.statTotal
+  el.labelStatOpen.textContent = c.statOpen
+  el.labelStatDev.textContent = c.statDev
+  el.labelStatSaved.textContent = c.statSaved
+
+  el.labelSearch.textContent = c.searchLabel
+  el.searchInput.placeholder = c.searchPlaceholder
+  el.labelRegion.textContent = c.regionLabel
+  el.labelStatus.textContent = c.statusLabel
+  el.resetBtn.textContent = c.resetFilters
+  el.emptyState.textContent = c.emptyState
+
+  const allRegionOpt = el.regionFilter.querySelector('option[value="ALL"]')
+  if (allRegionOpt) allRegionOpt.textContent = c.allRegions
+
+  const statusLabels = {
+    ALL: c.statusAll,
+    OPEN: c.statusOpen,
+    DEV: c.statusDev,
+    NONE: c.statusNone,
+    SAVED: c.statusSaved
+  }
+  Object.entries(statusLabels).forEach(([val, text]) => {
+    const opt = el.statusFilter.querySelector(`option[value="${val}"]`)
+    if (opt) opt.textContent = text
+  })
+
+  el.thNo.textContent = c.thNo
+  el.thCompany.textContent = c.thCompany
+  el.thRegion.textContent = c.thRegion
+  el.thRoles.textContent = c.thRoles
+  el.thPolicy.textContent = c.thPolicy
+  el.thSalary.textContent = c.thSalary
+  el.thLinks.textContent = c.thLinks
+}
+
+function populateRegions() {
   const regions = Array.from(new Set(companies.map((c) => c.region).filter(Boolean))).sort((a, b) =>
     a.localeCompare(b)
   )
@@ -110,10 +304,13 @@ function getFilteredCompanies() {
     const haystack = [
       c.name,
       c.region,
-      c.workPolicy,
-      c.salaryInfo,
-      c.notes,
-      ...(c.roleGroups || []),
+      pickText(c.workPolicy, 'en'),
+      pickText(c.workPolicy, 'id'),
+      pickText(c.salaryInfo, 'en'),
+      pickText(c.salaryInfo, 'id'),
+      pickText(c.notes, 'en'),
+      pickText(c.notes, 'id'),
+      ...getAllRoleGroupText(c),
       ...(c.techAndDomain || [])
     ]
       .join(' ')
@@ -122,34 +319,42 @@ function getFilteredCompanies() {
   })
 }
 
-function renderLinksHtml(company) {
+function getStatusBadge(company, copy) {
+  if (company.openRolesCount > 0) {
+    return `<span class="inline-flex items-center rounded-full border border-emerald-500/40 bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-300">${escapeHtml(copy.badgeOpen)}</span>`
+  }
+  return `<span class="inline-flex items-center rounded-full border border-slate-600/60 bg-slate-800/70 px-2.5 py-0.5 text-[11px] font-medium text-slate-300">${escapeHtml(copy.badgeNone)}</span>`
+}
+
+function renderLinksHtml(company, copy) {
   const site = safeUrl(company.website)
   const careers = safeUrl(company.careersUrl)
   const parts = []
   if (site) {
     parts.push(
-      `<a href="${escapeHtml(site)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-lg border border-chelsea-blue/40 bg-chelsea-950/90 px-2.5 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-chelsea-bright hover:text-white">Website</a>`
+      `<a href="${escapeHtml(site)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-lg border border-chelsea-blue/40 bg-chelsea-950/90 px-2.5 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-chelsea-bright hover:text-white">${escapeHtml(copy.websiteBtn)}</a>`
     )
   }
   if (careers && careers !== site) {
     parts.push(
-      `<a href="${escapeHtml(careers)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-lg border border-chelsea-bright/60 bg-chelsea-blue/90 px-2.5 py-1.5 text-xs font-semibold text-white transition hover:bg-chelsea-bright">Careers</a>`
+      `<a href="${escapeHtml(careers)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-lg border border-chelsea-bright/60 bg-chelsea-blue/90 px-2.5 py-1.5 text-xs font-semibold text-white transition hover:bg-chelsea-bright">${escapeHtml(copy.careersBtn)}</a>`
     )
   }
   return parts.join('')
 }
 
-function renderBookmarkBtn(company) {
+function renderBookmarkBtn(company, copy) {
   const saved = state.saved.has(company.no)
   const activeClass = saved
     ? 'border-chelsea-gold/60 bg-chelsea-gold/20 text-chelsea-gold'
     : 'border-slate-700 bg-chelsea-950/80 text-slate-400 hover:border-chelsea-gold/50 hover:text-chelsea-gold'
-  return `<button type="button" data-bookmark="${company.no}" aria-pressed="${saved}" title="Save locally" class="inline-flex items-center rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${activeClass}">${saved ? 'Saved' : 'Save'}</button>`
+  return `<button type="button" data-bookmark="${company.no}" aria-pressed="${saved}" title="${escapeHtml(copy.saveTitle)}" class="inline-flex items-center rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${activeClass}">${escapeHtml(saved ? copy.savedBtn : copy.saveBtn)}</button>`
 }
 
 function render() {
+  const copy = UI_COPY[state.lang] || UI_COPY.en
   const list = getFilteredCompanies()
-  el.resultCount.textContent = `Showing ${list.length} of ${companies.length} companies`
+  el.resultCount.textContent = copy.showingCount(list.length, companies.length)
   updateStats()
 
   if (!list.length) {
@@ -163,7 +368,10 @@ function render() {
 
   el.tableBody.innerHTML = list
     .map((c) => {
-      const roleBadges = (c.roleGroups || [])
+      const workPolicy = pickText(c.workPolicy, state.lang)
+      const salaryInfo = pickText(c.salaryInfo, state.lang)
+      const notes = pickText(c.notes, state.lang)
+      const roleBadges = getRoleGroups(c, state.lang)
         .map(
           (g) =>
             `<span class="rounded-md border border-chelsea-blue/30 bg-chelsea-950/80 px-2 py-0.5 text-[11px] text-slate-200">${escapeHtml(g)}</span>`
@@ -181,23 +389,23 @@ function render() {
           <td class="px-4 py-4 font-mono text-xs text-slate-400">#${escapeHtml(c.no)}</td>
           <td class="px-4 py-4 min-w-[180px]">
             <div class="font-display font-bold text-white">${escapeHtml(c.name)}</div>
-            <div class="mt-1">${getStatusBadge(c)}</div>
-            ${c.notes ? `<p class="mt-2 text-xs leading-relaxed text-slate-400">${escapeHtml(c.notes)}</p>` : ''}
+            <div class="mt-1">${getStatusBadge(c, copy)}</div>
+            ${notes ? `<p class="mt-2 text-xs leading-relaxed text-slate-400">${escapeHtml(notes)}</p>` : ''}
           </td>
           <td class="px-4 py-4 text-xs font-medium text-chelsea-sky min-w-[130px]">${escapeHtml(c.region)}</td>
           <td class="px-4 py-4 min-w-[210px]">
-            <div class="text-xs font-semibold text-white">Total: ${escapeHtml(c.openRolesCount)} role(s)</div>
+            <div class="text-xs font-semibold text-white">${escapeHtml(copy.totalLabel)} ${escapeHtml(c.openRolesCount)} ${escapeHtml(copy.rolesUnit)}</div>
             <div class="mt-1.5 flex flex-wrap gap-1">${roleBadges || '<span class="text-xs text-slate-500">-</span>'}</div>
           </td>
           <td class="px-4 py-4 min-w-[230px]">
-            <p class="text-xs text-slate-200">${escapeHtml(c.workPolicy)}</p>
+            <p class="text-xs text-slate-200">${escapeHtml(workPolicy)}</p>
             <div class="mt-2 flex flex-wrap gap-1">${techBadges}</div>
           </td>
-          <td class="px-4 py-4 text-xs text-slate-300 min-w-[140px]">${escapeHtml(c.salaryInfo || 'Not listed')}</td>
+          <td class="px-4 py-4 text-xs text-slate-300 min-w-[140px]">${escapeHtml(salaryInfo)}</td>
           <td class="px-4 py-4 text-right min-w-[190px]">
             <div class="flex flex-wrap justify-end gap-1.5">
-              ${renderLinksHtml(c)}
-              ${renderBookmarkBtn(c)}
+              ${renderLinksHtml(c, copy)}
+              ${renderBookmarkBtn(c, copy)}
             </div>
           </td>
         </tr>
@@ -207,7 +415,10 @@ function render() {
 
   el.mobileContainer.innerHTML = list
     .map((c) => {
-      const roleBadges = (c.roleGroups || [])
+      const workPolicy = pickText(c.workPolicy, state.lang)
+      const salaryInfo = pickText(c.salaryInfo, state.lang)
+      const notes = pickText(c.notes, state.lang)
+      const roleBadges = getRoleGroups(c, state.lang)
         .map(
           (g) =>
             `<span class="rounded-md border border-chelsea-blue/30 bg-chelsea-950/80 px-2 py-0.5 text-[11px] text-slate-200">${escapeHtml(g)}</span>`
@@ -228,28 +439,35 @@ function render() {
                 <p class="font-mono text-[11px] text-slate-400">#${escapeHtml(c.no)} · ${escapeHtml(c.region)}</p>
                 <h2 class="mt-0.5 font-display text-base font-bold text-white">${escapeHtml(c.name)}</h2>
               </div>
-              ${getStatusBadge(c)}
+              ${getStatusBadge(c, copy)}
             </div>
-            <p class="text-xs text-slate-200">${escapeHtml(c.workPolicy)}</p>
+            <p class="text-xs text-slate-200">${escapeHtml(workPolicy)}</p>
             <div>
-              <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Open Roles (${escapeHtml(c.openRolesCount)})</p>
-              <div class="mt-1 flex flex-wrap gap-1">${roleBadges || '<span class="text-xs text-slate-500">None currently</span>'}</div>
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">${escapeHtml(copy.thRoles)} (${escapeHtml(c.openRolesCount)})</p>
+              <div class="mt-1 flex flex-wrap gap-1">${roleBadges || `<span class="text-xs text-slate-500">${escapeHtml(copy.noneYet)}</span>`}</div>
             </div>
             <div>
-              <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Domain &amp; Stack</p>
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">${escapeHtml(copy.domainStack)}</p>
               <div class="mt-1 flex flex-wrap gap-1">${techBadges}</div>
             </div>
-            <p class="text-xs text-slate-300"><span class="text-slate-400">Salary:</span> ${escapeHtml(c.salaryInfo || 'Not listed')}</p>
-            ${c.notes ? `<p class="text-xs leading-relaxed text-slate-400">${escapeHtml(c.notes)}</p>` : ''}
+            <p class="text-xs text-slate-300"><span class="text-slate-400">${escapeHtml(copy.salaryPrefix)}</span> ${escapeHtml(salaryInfo)}</p>
+            ${notes ? `<p class="text-xs leading-relaxed text-slate-400">${escapeHtml(notes)}</p>` : ''}
           </div>
           <div class="flex flex-wrap items-center justify-between gap-2 border-t border-chelsea-blue/20 pt-3">
-            <div class="flex flex-wrap gap-1.5">${renderLinksHtml(c)}</div>
-            ${renderBookmarkBtn(c)}
+            <div class="flex flex-wrap gap-1.5">${renderLinksHtml(c, copy)}</div>
+            ${renderBookmarkBtn(c, copy)}
           </div>
         </article>
       `
     })
     .join('')
+}
+
+function setLang(nextLang) {
+  state.lang = setStoredLocale(nextLang)
+  renderLangSwitcher()
+  applyStaticCopy()
+  render()
 }
 
 function handleBookmarkClick(event) {
@@ -264,6 +482,12 @@ function handleBookmarkClick(event) {
   persistSavedIds()
   render()
 }
+
+el.langSwitcher.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-lang]')
+  if (!btn) return
+  setLang(btn.getAttribute('data-lang'))
+})
 
 el.searchInput.addEventListener('input', (e) => {
   state.search = e.target.value
@@ -293,5 +517,16 @@ el.resetBtn.addEventListener('click', () => {
 el.tableBody.addEventListener('click', handleBookmarkClick)
 el.mobileContainer.addEventListener('click', handleBookmarkClick)
 
-populateMetaAndRegions()
+populateRegions()
+renderLangSwitcher()
+applyStaticCopy()
 render()
+
+detectCountryLocale().then((resolved) => {
+  if (resolved !== state.lang) {
+    state.lang = resolved
+    renderLangSwitcher()
+    applyStaticCopy()
+    render()
+  }
+})

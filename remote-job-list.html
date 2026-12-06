@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#034694" />
     <meta
       name="description"
-      content="Curated directory of remote-friendly tech companies, career portals, open role groups, and work policies."
+      content="Curated directory of active remote-friendly companies, career portals, open role groups, and work policies."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,50 +18,79 @@
     <title>Remote Companies Directory</title>
   </head>
   <body class="min-h-screen bg-chelsea-950 text-slate-100 antialiased selection:bg-chelsea-blue selection:text-white">
-    <main class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 space-y-6">
-      <!-- Header -->
-      <header class="flex flex-col gap-4 rounded-2xl border border-chelsea-blue/30 bg-chelsea-900/75 p-5 sm:flex-row sm:items-end sm:justify-between sm:p-6">
+    <!-- Standalone Navbar with Flag Language Switcher -->
+    <header class="sticky top-0 z-40 border-b border-chelsea-blue/30 bg-chelsea-950/90 backdrop-blur-md">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-chelsea-blue text-xs font-extrabold text-white shadow-md shadow-chelsea-blue/35">
+            RJ
+          </span>
+          <div class="min-w-0">
+            <p id="nav-brand" class="truncate font-display text-sm font-bold text-white sm:text-base">
+              Remote Jobs Directory
+            </p>
+            <p id="nav-cadence" class="truncate text-[11px] font-medium text-chelsea-sky">
+              Updated at least once a week
+            </p>
+          </div>
+        </div>
+
+        <div
+          id="lang-switcher"
+          role="group"
+          aria-label="Language switcher"
+          class="inline-flex shrink-0 items-center rounded-xl border border-chelsea-blue/35 bg-chelsea-900/90 p-0.5"
+        ></div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8 space-y-6">
+      <!-- Intro Banner -->
+      <section class="flex flex-col gap-4 rounded-2xl border border-chelsea-blue/30 bg-chelsea-900/75 p-5 sm:flex-row sm:items-end sm:justify-between sm:p-6">
         <div>
-          <p class="text-xs font-bold uppercase tracking-[0.2em] text-chelsea-sky">Directory Portal</p>
-          <h1 class="mt-1 font-display text-2xl font-extrabold text-white sm:text-3xl">
+          <p id="hero-eyebrow" class="text-xs font-bold uppercase tracking-[0.2em] text-chelsea-sky">
+            Public Directory
+          </p>
+          <h1 id="hero-title" class="mt-1 font-display text-2xl font-extrabold text-white sm:text-3xl">
             Remote <span class="text-chelsea-sky">Companies</span> List
           </h1>
           <p id="meta-subtitle" class="mt-1.5 text-sm text-slate-300">
-            Loading directory data...
+            Curated directory of active remote companies, career portals, and work policies. Updated at least once a week.
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-2 text-xs text-slate-300">
           <span
-            id="progress-badge"
-            class="inline-flex items-center rounded-full border border-chelsea-blue/40 bg-chelsea-950/80 px-3 py-1.5 font-semibold text-chelsea-sky"
+            id="weekly-badge"
+            class="inline-flex items-center gap-1.5 rounded-full border border-chelsea-blue/40 bg-chelsea-950/80 px-3 py-1.5 font-semibold text-chelsea-sky"
           >
-            Batch 1 (1–10)
+            <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+            <span id="weekly-badge-text">Updated min. 1x / week</span>
           </span>
           <span
             id="updated-badge"
             class="inline-flex items-center rounded-full border border-slate-700 bg-chelsea-950/80 px-3 py-1.5 font-medium text-slate-300"
           >
-            Updated: -
+            Last updated: -
           </span>
         </div>
-      </header>
+      </section>
 
       <!-- Stats -->
       <section aria-label="Directory summary" class="grid grid-cols-2 gap-3 sm:grid-cols-4">
         <div class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4">
-          <p class="text-xs font-medium uppercase tracking-wider text-slate-400">Active Listed</p>
+          <p id="label-stat-total" class="text-xs font-medium uppercase tracking-wider text-slate-400">Companies Listed</p>
           <p id="stat-total" class="mt-1 font-display text-2xl font-extrabold text-white">0</p>
         </div>
         <div class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4">
-          <p class="text-xs font-medium uppercase tracking-wider text-slate-400">Open Roles</p>
+          <p id="label-stat-open" class="text-xs font-medium uppercase tracking-wider text-slate-400">Hiring Now</p>
           <p id="stat-open" class="mt-1 font-display text-2xl font-extrabold text-emerald-400">0</p>
         </div>
         <div class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4">
-          <p class="text-xs font-medium uppercase tracking-wider text-slate-400">With Dev Roles</p>
+          <p id="label-stat-dev" class="text-xs font-medium uppercase tracking-wider text-slate-400">Engineering Open</p>
           <p id="stat-dev" class="mt-1 font-display text-2xl font-extrabold text-chelsea-sky">0</p>
         </div>
         <div class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4">
-          <p class="text-xs font-medium uppercase tracking-wider text-slate-400">Saved (Local)</p>
+          <p id="label-stat-saved" class="text-xs font-medium uppercase tracking-wider text-slate-400">Saved (Local)</p>
           <p id="stat-saved" class="mt-1 font-display text-2xl font-extrabold text-chelsea-gold">0</p>
         </div>
       </section>
@@ -70,7 +99,7 @@
       <section aria-label="Search and filters" class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4 sm:p-5 space-y-4">
         <div class="grid grid-cols-1 gap-3 md:grid-cols-12">
           <div class="md:col-span-6">
-            <label for="search-input" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <label id="label-search" for="search-input" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
               Search
             </label>
             <input
@@ -81,7 +110,7 @@
             />
           </div>
           <div class="md:col-span-3">
-            <label for="region-filter" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <label id="label-region" for="region-filter" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
               Region
             </label>
             <select
@@ -92,7 +121,7 @@
             </select>
           </div>
           <div class="md:col-span-3">
-            <label for="status-filter" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <label id="label-status" for="status-filter" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
               Status
             </label>
             <select
@@ -126,13 +155,13 @@
           <table class="w-full border-collapse text-left text-sm">
             <thead>
               <tr class="border-b border-chelsea-blue/30 bg-chelsea-950/90 text-xs font-bold uppercase tracking-wider text-slate-300">
-                <th class="px-4 py-3.5 w-14">No</th>
-                <th class="px-4 py-3.5">Company</th>
-                <th class="px-4 py-3.5">Region</th>
-                <th class="px-4 py-3.5">Open Roles &amp; Groups</th>
-                <th class="px-4 py-3.5">Work Policy &amp; Stack</th>
-                <th class="px-4 py-3.5">Salary</th>
-                <th class="px-4 py-3.5 text-right">Links</th>
+                <th id="th-no" class="px-4 py-3.5 w-14">No</th>
+                <th id="th-company" class="px-4 py-3.5">Company</th>
+                <th id="th-region" class="px-4 py-3.5">Region</th>
+                <th id="th-roles" class="px-4 py-3.5">Open Roles &amp; Groups</th>
+                <th id="th-policy" class="px-4 py-3.5">Work Policy &amp; Stack</th>
+                <th id="th-salary" class="px-4 py-3.5">Salary</th>
+                <th id="th-links" class="px-4 py-3.5 text-right">Links</th>
               </tr>
             </thead>
             <tbody id="desktop-table-body" class="divide-y divide-chelsea-blue/15"></tbody>
