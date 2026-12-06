@@ -478,6 +478,930 @@
         "en": "Public platform moved to agflowintelligence.com; does not maintain continuous open job listings.",
         "id": "Situs aktif di agflowintelligence.com; tidak membuka lowongan publik secara rutin (kontak: hello@agflowintelligence.com)."
       }
+    },
+    {
+      "name": "Aha!",
+      "region": "USA, Canada",
+      "hiringRegions": ["North America", "USA", "Canada"],
+      "openToIndonesia": false,
+      "website": "https://www.aha.io",
+      "careersUrl": "https://www.aha.io/company/careers/current-openings",
+      "openRolesCount": 1,
+      "hasDevRoles": false,
+      "roleCategories": ["it-pm", "design"],
+      "roleGroups": {
+        "en": ["Product / UX Executive (1)"],
+        "id": ["Eksekutif Produk / UX (1)"]
+      },
+      "workPolicy": {
+        "en": "Remote — United States & Canada (currently hiring VP, Product and UX only)",
+        "id": "Remote — Amerika Serikat & Kanada (saat ini hanya membuka VP, Product and UX)"
+      },
+      "techAndDomain": ["Product Management SaaS", "B2B Software"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Engineering, Customer Success, and Marketing teams are currently not hiring.",
+        "id": "Divisi Engineering, Customer Success, dan Marketing sedang tidak membuka rekrutmen."
+      }
+    },
+    {
+      "name": "Aim India",
+      "region": "India",
+      "hiringRegions": ["Asia", "India"],
+      "openToIndonesia": false,
+      "website": "https://www.aimincorp.com/",
+      "careersUrl": "https://www.aimincorp.com/careers",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "India (New Delhi & Kolkata offices)",
+        "id": "India (kantor New Delhi & Kolkata)"
+      },
+      "techAndDomain": ["Wealth Management", "Financial Advisory"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Financial advisory firm (non-IT); career portal returned HTTP 502 during automated check.",
+        "id": "Firma konsultan keuangan (non-IT); halaman karier mengembalikan HTTP 502 saat pengecekan otomatis."
+      }
+    },
+    {
+      "name": "Airbyte",
+      "region": "USA, Canada",
+      "hiringRegions": ["North America", "USA", "Canada"],
+      "openToIndonesia": false,
+      "website": "https://airbyte.com/",
+      "careersUrl": "https://jobs.ashbyhq.com/airbyte",
+      "openRolesCount": 11,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "marketing"],
+      "roleGroups": {
+        "en": ["Engineering (4)", "Sales (4)", "Marketing / BDR (2)", "IT & Security (1)"],
+        "id": ["Engineering (4)", "Penjualan (4)", "Pemasaran / BDR (2)", "IT & Security (1)"]
+      },
+      "workPolicy": {
+        "en": "San Francisco (in-person office culture for Engineering) & Toronto / Canada (Sales & BDR)",
+        "id": "San Francisco (kerja tatap muka di kantor untuk Engineering) & Toronto / Kanada (Sales & BDR)"
+      },
+      "techAndDomain": ["Data Infrastructure / ETL", "Agent Infrastructure", "Platform Fullstack", "SRE"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Hosted on Ashby ATS; engineering roles require working in the San Francisco office.",
+        "id": "Menggunakan Ashby ATS; posisi engineering menuntut kehadiran di kantor San Francisco."
+      }
+    },
+    {
+      "name": "AirGarage",
+      "region": "USA",
+      "hiringRegions": ["North America", "USA"],
+      "openToIndonesia": false,
+      "website": "https://www.airgarage.com/",
+      "careersUrl": "https://jobs.ashbyhq.com/airgarage",
+      "openRolesCount": 24,
+      "hasDevRoles": false,
+      "roleCategories": ["marketing"],
+      "roleGroups": {
+        "en": ["Operations (16)", "Sales (6)", "Marketing (1)", "Finance (1)"],
+        "id": ["Operasional (16)", "Penjualan (6)", "Pemasaran (1)", "Keuangan (1)"]
+      },
+      "workPolicy": {
+        "en": "USA (US city operations & US remote)",
+        "id": "AS (operasional lapangan di kota AS & remote AS)"
+      },
+      "techAndDomain": ["Mobility / Parking Tech"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Hosted on Ashby ATS; currently hiring Operations, Sales, Finance, and Performance Marketing.",
+        "id": "Menggunakan Ashby ATS; saat ini membuka posisi Operasional, Sales, Keuangan, dan Marketing."
+      }
+    },
+    {
+      "name": "AirTreks",
+      "region": "Worldwide",
+      "hiringRegions": ["Worldwide"],
+      "openToIndonesia": true,
+      "website": "https://airtreks.com/",
+      "careersUrl": "https://airtreks.com/about#team",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Fully remote globally distributed team",
+        "id": "Tim fully-remote terdistribusi secara global"
+      },
+      "techAndDomain": ["Travel Tech / Multi-Stop Ticketing"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Website active; small remote team (~11–50 people) with no public openings listed right now.",
+        "id": "Situs aktif; tim remote kecil (~11–50 orang) tanpa lowongan terbuka saat ini."
+      }
+    },
+    {
+      "name": "Aivitex",
+      "region": "Germany",
+      "hiringRegions": ["Europe", "Germany"],
+      "openToIndonesia": false,
+      "website": "https://aivitex.com/",
+      "careersUrl": "https://aivitex.com/",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Germany (Berlin / Stuttgart micro-enterprise)",
+        "id": "Jerman (perusahaan rintisan kecil di Berlin / Stuttgart)"
+      },
+      "techAndDomain": ["B2B Remote Visual Support SaaS"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Active B2B software startup in Germany with no continuous public job board; timed out on automated check.",
+        "id": "Startup software B2B aktif di Jerman tanpa papan lowongan rutin; timeout saat dicek otomatis."
+      }
+    },
+    {
+      "name": "Alami",
+      "region": "Indonesia",
+      "hiringRegions": ["Asia", "Southeast Asia", "APAC", "Indonesia"],
+      "openToIndonesia": true,
+      "website": "https://alamisharia.co.id/en/",
+      "careersUrl": "https://alamisharia.co.id/en/career/",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Indonesia (Jakarta / remote-hybrid)",
+        "id": "Indonesia (Jakarta / remote-hybrid)"
+      },
+      "techAndDomain": ["Sharia Fintech", "Digital Banking (Hijra)"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Career portal currently displays 0 active openings; check LinkedIn or Glints for updates.",
+        "id": "Halaman karier saat ini menampilkan 0 posisi aktif; pantau LinkedIn atau Glints untuk pembaruan."
+      }
+    },
+    {
+      "name": "Alan",
+      "region": "France, Belgium, Spain, Netherlands, Canada, Saudi Arabia, Senegal, Ivory Coast, Armenia",
+      "hiringRegions": ["Europe", "EMEA", "North America", "France", "Belgium", "Spain", "Netherlands", "Canada", "Saudi Arabia", "Senegal", "Ivory Coast", "Armenia"],
+      "openToIndonesia": false,
+      "website": "https://alan.com/",
+      "careersUrl": "https://jobs.ashbyhq.com/alan",
+      "openRolesCount": 143,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-data-qa", "it-pm", "design", "marketing"],
+      "roleGroups": {
+        "en": ["Sales (45)", "Operations & Medical/Insurance (52)", "Engineering (17)", "Design & Research (5)", "Data (4)", "Product (4)", "Marketing (4)", "Finance / People / Other (12)"],
+        "id": ["Penjualan (45)", "Operasional, Medis & Asuransi (52)", "Engineering (17)", "Desain & Riset (5)", "Data (4)", "Produk (4)", "Pemasaran (4)", "Keuangan / HR / Lainnya (12)"]
+      },
+      "workPolicy": {
+        "en": "Work anywhere within France, Belgium, or Spain (Engineering); local hubs in EU, CA, SA, SN/CI, AM",
+        "id": "Remote khusus di Prancis, Belgia, atau Spanyol (Engineering); serta hub lokal di UE, CA, SA, SN/CI, AM"
+      },
+      "techAndDomain": ["HealthTech / Digital Insurance", "Full Stack", "AI Health Companion", "Data Engineering"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Hosted on Ashby ATS; Engineering roles require legal eligibility to work in France, Belgium, or Spain.",
+        "id": "Menggunakan Ashby ATS; posisi Engineering mewajibkan izin kerja legal di Prancis, Belgia, atau Spanyol."
+      }
+    },
+    {
+      "name": "Algorand",
+      "region": "USA",
+      "hiringRegions": ["North America", "USA"],
+      "openToIndonesia": false,
+      "website": "https://algorand.co/",
+      "careersUrl": "https://ats.rippling.com/algorand-foundation/jobs",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "USA / Distributed",
+        "id": "AS / Terdistribusi"
+      },
+      "techAndDomain": ["Blockchain / Web3 Protocol"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Main site redirects to algorand.co; Rippling ATS board (algorand-foundation) currently shows 0 open roles.",
+        "id": "Situs utama mengarah ke algorand.co; papan Rippling (algorand-foundation) saat ini menampilkan 0 lowongan."
+      }
+    },
+    {
+      "name": "ALICE (Actabl)",
+      "region": "USA, Philippines",
+      "hiringRegions": ["North America", "USA", "Asia", "Southeast Asia", "APAC", "Philippines"],
+      "openToIndonesia": false,
+      "website": "https://actabl.com/",
+      "careersUrl": "https://jobs.gem.com/actabl",
+      "openRolesCount": 3,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": ["Customer Onboarding (1)", "Accounts Receivable (1)", "Rev Ops / GTM Systems (1)"],
+        "id": ["Customer Onboarding (1)", "Accounts Receivable (1)", "Rev Ops / Sistem GTM (1)"]
+      },
+      "workPolicy": {
+        "en": "Remote — Restricted to United States (2 roles) & Philippines (1 role)",
+        "id": "Remote — Terbatas di Amerika Serikat (2 posisi) & Filipina (1 posisi)"
+      },
+      "techAndDomain": ["Hospitality SaaS", "Hotel Operations"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "ALICE merged into Actabl; live Gem job board lists onboarding, AR, and GTM systems roles in US and Philippines.",
+        "id": "ALICE telah bergabung menjadi Actabl; papan Gem saat ini membuka posisi onboarding, AR, dan sistem GTM untuk AS dan Filipina."
+      }
+    },
+    {
+      "name": "Alight Solutions",
+      "region": "India, USA, Canada",
+      "hiringRegions": ["Asia", "India", "North America", "USA", "Canada"],
+      "openToIndonesia": false,
+      "website": "https://www.alight.com/",
+      "careersUrl": "https://careers.alight.com/",
+      "openRolesCount": 89,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-data-qa"],
+      "roleGroups": {
+        "en": ["Delivery Operations (64)", "Technology / Engineering (9)", "Customer Care (6)", "Application Services / AI & Full Stack (4)", "Consulting (3)", "Finance & Accounting (3)"],
+        "id": ["Operasional Delivery (64)", "Teknologi / Engineering (9)", "Layanan Pelanggan (6)", "Application Services / AI & Full Stack (4)", "Konsultasi (3)", "Keuangan & Akuntansi (3)"]
+      },
+      "workPolicy": {
+        "en": "Country-restricted hubs in India (83), USA (4), and Canada (2)",
+        "id": "Terbatas pada hub negara India (83), AS (4), dan Kanada (2)"
+      },
+      "techAndDomain": ["Cloud Benefits", "HR & Wellbeing SaaS", "Data Engineering"],
+      "salaryInfo": {
+        "en": "Not listed in search summary",
+        "id": "Tidak dicantumkan di ringkasan lowongan"
+      },
+      "notes": {
+        "en": "Engineering and Application Services roles are hired strictly in India (Gurgaon, Noida, Chennai) and Illinois, USA.",
+        "id": "Posisi Engineering dan Application Services hanya merekrut di India (Gurgaon, Noida, Chennai) dan Illinois, AS."
+      }
+    },
+    {
+      "name": "Alley",
+      "region": "USA, Canada, Europe",
+      "hiringRegions": ["North America", "USA", "Canada", "Europe"],
+      "openToIndonesia": false,
+      "website": "https://alley.com/",
+      "careersUrl": "https://alley.com/careers/",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Fully remote across 6 countries and 24 US states (currently no open roles)",
+        "id": "Fully remote di 6 negara dan 24 negara bagian AS (saat ini 0 lowongan)"
+      },
+      "techAndDomain": ["WordPress VIP", "Digital Media Agency", "Design & Engineering"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Currently has no open positions and invites general talent-pool submissions via its careers form.",
+        "id": "Saat ini belum ada lowongan terbuka; menyediakan formulir talent pool umum di halaman karir."
+      }
+    },
+    {
+      "name": "AlphaSights",
+      "region": "USA, UK, Germany, Brazil, UAE, Hong Kong, Japan, South Korea",
+      "hiringRegions": ["North America", "USA", "Europe", "EMEA", "UK", "Germany", "LATAM", "Brazil", "Asia", "Hong Kong", "Japan", "South Korea", "UAE"],
+      "openToIndonesia": false,
+      "website": "https://www.alphasights.com/",
+      "careersUrl": "https://boards.greenhouse.io/alphasights",
+      "openRolesCount": 65,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-data-qa"],
+      "roleGroups": {
+        "en": ["Client Service (48)", "Talent Acquisition (4)", "Legal & Compliance (4)", "IT Engineering (3)", "Software Engineering (2)", "Finance / L&D / Analytics / Workplace (4)"],
+        "id": ["Layanan Klien (48)", "Rekrutmen / Talent (4)", "Legal & Kepatuhan (4)", "IT Engineering (3)", "Software Engineering (2)", "Keuangan / L&D / Analitik / Workplace (4)"]
+      },
+      "workPolicy": {
+        "en": "Hub offices (NY, SF, London, Hamburg, Dubai, HK, Seoul, Tokyo) plus US Remote & Brazil Remote for Engineering",
+        "id": "Kantor hub global plus Remote AS & Remote Brazil untuk Engineering"
+      },
+      "techAndDomain": ["Expert Network", "AWS / DevOps", "Internal Platforms"],
+      "salaryInfo": {
+        "en": "Not listed in ATS summary",
+        "id": "Tidak dicantumkan di ringkasan ATS"
+      },
+      "notes": {
+        "en": "Greenhouse board lists DevOps Engineer (Brazil Remote), Application Support (US Remote), IT Engineering (NY/HK), and Bahasa Indonesia Client Service (based in Hong Kong).",
+        "id": "Papan Greenhouse memuat DevOps Engineer (Remote Brazil), Application Support (Remote AS), IT Engineering (NY/HK), serta Client Service Bahasa Indonesia (penempatan Hong Kong)."
+      }
+    },
+    {
+      "name": "Ambaum",
+      "region": "USA",
+      "hiringRegions": ["North America", "USA"],
+      "openToIndonesia": false,
+      "website": "https://ambaum.com/",
+      "careersUrl": "https://ambaum.com/careers",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Remote or Burien, WA office (US agency offering US health/dental benefits)",
+        "id": "Remote atau kantor Burien, WA (agensi AS dengan paket benefit kesehatan AS)"
+      },
+      "techAndDomain": ["Shopify Plus", "eCommerce Agency", "Conversion & AI Enablement"],
+      "salaryInfo": {
+        "en": "Competitive salaries (DOE)",
+        "id": "Gaji kompetitif sesuai pengalaman (nominal tidak dicantumkan)"
+      },
+      "notes": {
+        "en": "No individual job listings posted; accepts speculative applications via jobs@ambaum.com.",
+        "id": "Tidak menampilkan daftar lowongan spesifik; menerima lamaran terbuka melalui jobs@ambaum.com."
+      }
+    },
+    {
+      "name": "Animalz",
+      "region": "Americas, EMEA",
+      "hiringRegions": ["North America", "LATAM", "Europe", "EMEA"],
+      "openToIndonesia": false,
+      "website": "https://www.animalz.co",
+      "careersUrl": "https://animalz.bamboohr.com/careers",
+      "openRolesCount": 2,
+      "hasDevRoles": false,
+      "roleCategories": ["marketing"],
+      "roleGroups": {
+        "en": ["Content Marketing (2)"],
+        "id": ["Content Marketing (2)"]
+      },
+      "workPolicy": {
+        "en": "Fully remote — Americas or EMEA with 4+ hours overlap with US timezones (EST/PST)",
+        "id": "Fully remote — khusus Amerika atau EMEA dengan overlap minimal 4 jam zona waktu AS (EST/PST)"
+      },
+      "techAndDomain": ["B2B SaaS Content Marketing", "SEO & AEO", "Editorial"],
+      "salaryInfo": {
+        "en": "$70,000 – $85,000 USD/yr",
+        "id": "$70.000 – $85.000 USD/tahun"
+      },
+      "notes": {
+        "en": "Hiring Senior Content Marketers on BambooHR; explicitly limited to Americas or EMEA.",
+        "id": "Membuka posisi Senior Content Marketer di BambooHR; eksplisit terbatas untuk wilayah Amerika atau EMEA."
+      }
+    },
+    {
+      "name": "Annertech",
+      "region": "Europe",
+      "hiringRegions": ["Europe", "EMEA", "Ireland", "UK", "France", "Spain", "Sweden", "Czechia", "Croatia"],
+      "openToIndonesia": false,
+      "website": "https://www.annertech.com",
+      "careersUrl": "https://www.annertech.com/careers",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Remote-first across Europe (currently 0 open roles)",
+        "id": "Remote-first di seluruh Eropa (saat ini 0 lowongan)"
+      },
+      "techAndDomain": ["Drupal", "LocalGov Drupal", "Open-Source Digital Agency"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Explicitly notes no open positions currently; accepts speculative CVs at working@annertech.com.",
+        "id": "Secara eksplisit menyatakan belum ada lowongan terbuka saat ini; menerima CV spekulatif melalui working@annertech.com."
+      }
+    },
+    {
+      "name": "Anomali",
+      "region": "USA, UAE, Saudi Arabia",
+      "hiringRegions": ["North America", "USA", "UAE", "Saudi Arabia"],
+      "openToIndonesia": false,
+      "website": "https://www.anomali.com/",
+      "careersUrl": "https://jobs.lever.co/anomali/",
+      "openRolesCount": 5,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": ["Customer Success (2)", "Sales Engineers / Pre-Sales (1)", "Sales Ops (1)", "Field Sales (1)"],
+        "id": ["Customer Success (2)", "Sales Engineers / Pre-Sales (1)", "Sales Ops (1)", "Field Sales (1)"]
+      },
+      "workPolicy": {
+        "en": "Regional remote & field roles in US, Dubai (UAE), and Riyadh (Saudi Arabia)",
+        "id": "Remote regional & lapangan di AS, Dubai (UEA), dan Riyadh (Arab Saudi)"
+      },
+      "techAndDomain": ["Cybersecurity", "SIEM / Threat Intelligence"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Lever job board currently focuses exclusively on sales, pre-sales, and customer success roles in the US and Middle East.",
+        "id": "Papan Lever saat ini hanya berfokus pada posisi sales, pre-sales, dan customer success di AS dan Timur Tengah."
+      }
+    },
+    {
+      "name": "Apartment Therapy",
+      "region": "USA",
+      "hiringRegions": ["North America", "USA"],
+      "openToIndonesia": false,
+      "website": "https://www.apartmenttherapy.com/",
+      "careersUrl": "https://boards.greenhouse.io/apartmenttherapyMedia",
+      "openRolesCount": 2,
+      "hasDevRoles": false,
+      "roleCategories": ["design"],
+      "roleGroups": {
+        "en": ["Editorial Art & Design Freelance (1)", "Finance (1)"],
+        "id": ["Freelance Seni & Desain Editorial (1)", "Keuangan (1)"]
+      },
+      "workPolicy": {
+        "en": "US — New York, NY (Hybrid/On-site & NY Remote freelance)",
+        "id": "AS — New York, NY (Hybrid/On-site & freelance remote NY)"
+      },
+      "techAndDomain": ["Digital Media", "Lifestyle Publishing"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Apartment Therapy Media Greenhouse board lists NY-based editorial design and finance roles with 0 engineering openings.",
+        "id": "Papan Greenhouse Apartment Therapy Media memuat posisi desain editorial dan keuangan berbasis NY tanpa lowongan engineering."
+      }
+    },
+    {
+      "name": "Appinio",
+      "region": "Europe, Germany, France, Mexico",
+      "hiringRegions": ["Europe", "EMEA", "Germany", "France", "LATAM", "Mexico"],
+      "openToIndonesia": false,
+      "website": "https://www.appinio.com/en/",
+      "careersUrl": "https://job-boards.eu.greenhouse.io/appinio",
+      "openRolesCount": 5,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": ["Market Research (2)", "Sales (1)", "Finance (1)", "People Operations (1)"],
+        "id": ["Riset Pasar (2)", "Sales (1)", "Keuangan (1)", "People Operations (1)"]
+      },
+      "workPolicy": {
+        "en": "Germany (Hamburg), France (Paris), Mexico (Mexico City), and Europe-only remote (People Ops)",
+        "id": "Jerman (Hamburg), Prancis (Paris), Meksiko (Mexico City), dan remote khusus Eropa (People Ops)"
+      },
+      "techAndDomain": ["Market Research", "AI Consumer Insights SaaS"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Greenhouse EU job descriptions clarify the People Ops opening is Europe-based despite the 'Global' location tag.",
+        "id": "Deskripsi resmi di Greenhouse EU menegaskan posisi People Ops khusus Eropa meskipun tag lokasi mencantumkan 'Global'."
+      }
+    },
+    {
+      "name": "Applaudo",
+      "region": "LATAM, USA",
+      "hiringRegions": ["LATAM", "El Salvador", "Mexico", "Colombia", "Peru", "Brazil", "Guatemala", "North America", "USA"],
+      "openToIndonesia": false,
+      "website": "https://www.applaudo.com/",
+      "careersUrl": "https://careers.smartrecruiters.com/ApplaudoStudios",
+      "openRolesCount": 43,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-data-qa", "it-pm"],
+      "roleGroups": {
+        "en": ["Technology / Engineering (14)", "DevOps (6)", "Sales (6)", "Digital Solutions Delivery (4)", "PMO (2)", "QA (2)", "Information & Security (2)", "Operations / TA / CS / Solutions Arch / Delivery (7)"],
+        "id": ["Teknologi / Engineering (14)", "DevOps (6)", "Sales (6)", "Pengiriman Solusi Digital (4)", "PMO (2)", "QA (2)", "Keamanan Informasi (2)", "Operasional / TA / CS / Arsitek Solusi / Delivery (7)"]
+      },
+      "workPolicy": {
+        "en": "Nearshore Americas — Restricted to El Salvador, Mexico, Colombia, Peru, Brazil, Guatemala, and USA",
+        "id": "Nearshore Amerika — Terbatas di El Salvador, Meksiko, Kolombia, Peru, Brasil, Guatemala, dan AS"
+      },
+      "techAndDomain": ["Cloud / GCP / Azure", "Microsoft Fabric / AI", "Nearshore Software Consulting"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "SmartRecruiters board tracks 43 open roles strictly across Latin America and US hubs rather than worldwide.",
+        "id": "Papan SmartRecruiters menampilkan 43 lowongan yang seluruhnya terbatas di Amerika Latin dan AS, bukan worldwide."
+      }
+    },
+    {
+      "name": "Argyle",
+      "region": "USA, Lithuania, Brazil",
+      "hiringRegions": ["North America", "USA", "Europe", "Lithuania", "LATAM", "Brazil"],
+      "openToIndonesia": false,
+      "website": "https://www.argyle.com/",
+      "careersUrl": "https://ats.rippling.com/argyle/jobs",
+      "openRolesCount": 2,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng"],
+      "roleGroups": {
+        "en": ["Research & Development — Head of Search (1)", "Sales & Marketing — RevOps Analyst (1)"],
+        "id": ["Riset & Pengembangan — Head of Search (1)", "Sales & Marketing — Analis RevOps (1)"]
+      },
+      "workPolicy": {
+        "en": "Remote restricted to US, Europe (Lithuania), and Brazil",
+        "id": "Remote terbatas untuk AS, Eropa (Lituania), dan Brasil"
+      },
+      "techAndDomain": ["Fintech API", "Payroll & Income Verification"],
+      "salaryInfo": {
+        "en": "Not listed in summary",
+        "id": "Tidak dicantumkan di ringkasan"
+      },
+      "notes": {
+        "en": "Rippling ATS shows Head of Search open in US, Lithuania, and Brazil, plus RevOps Analyst in the US.",
+        "id": "Rippling ATS membuka posisi Head of Search di AS, Lituania, dan Brasil serta RevOps Analyst di AS."
+      }
+    },
+    {
+      "name": "ARK",
+      "region": "Worldwide",
+      "hiringRegions": ["Worldwide"],
+      "openToIndonesia": true,
+      "website": "https://www.ark.io/",
+      "careersUrl": "https://www.ark.io/",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Distributed open-source blockchain project (currently 0 open roles)",
+        "id": "Proyek blockchain open-source terdistribusi (saat ini 0 lowongan)"
+      },
+      "techAndDomain": ["Blockchain Ecosystem", "Web3 Wallets & Core"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Previous /careers path returns 404 and the current site/sitemap has no active public job board.",
+        "id": "Tautan /careers lama mengembalikan 404 dan situs/sitemap saat ini tidak memiliki papan lowongan publik aktif."
+      }
+    },
+    {
+      "name": "Arkency",
+      "region": "Worldwide",
+      "hiringRegions": ["Worldwide"],
+      "openToIndonesia": true,
+      "website": "https://arkency.com/",
+      "careersUrl": "https://arkency.com/join-our-team",
+      "openRolesCount": 1,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng"],
+      "roleGroups": {
+        "en": ["Ruby on Rails / React Software Developer — Rolling (1)"],
+        "id": ["Software Developer Ruby on Rails / React — Rolling (1)"]
+      },
+      "workPolicy": {
+        "en": "100% remote and async worldwide (always hiring)",
+        "id": "100% remote dan asinkron di seluruh dunia (selalu membuka lamaran)"
+      },
+      "techAndDomain": ["Ruby on Rails", "React.js / Redux", "DDD / CQRS"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Boutique consultancy hiring Rails & React developers globally with strong TDD, DDD, GitHub, and technical blogging.",
+        "id": "Konsultan butik yang rutin merekrut developer Ruby on Rails & React secara global dengan syarat TDD, DDD, GitHub, dan blog teknis aktif."
+      }
+    },
+    {
+      "name": "Art & Logic",
+      "region": "Americas",
+      "hiringRegions": ["North America", "USA", "Canada", "LATAM"],
+      "openToIndonesia": false,
+      "website": "https://artandlogic.com/",
+      "careersUrl": "https://artandlogic.com/about/",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Remote across the Americas overlapping US business hours (currently not hiring)",
+        "id": "Remote di kawasan Amerika dengan overlap jam kerja AS (sedang tidak merekrut)"
+      },
+      "techAndDomain": ["Custom Software Engineering", "Legacy Modernization", "Pro Audio"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Website explicitly states 'We're not hiring right now' and restricts remote teams to the Americas.",
+        "id": "Situs secara eksplisit menyatakan belum membuka rekrutmen saat ini dan membatasi tim remote di kawasan Amerika."
+      }
+    },
+    {
+      "name": "Artefactual Systems",
+      "region": "Canada, USA",
+      "hiringRegions": ["North America", "Canada", "USA"],
+      "openToIndonesia": false,
+      "website": "https://www.artefactual.com",
+      "careersUrl": "https://www.artefactual.com/careers",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Remote in countries with employment entities (Canada/US focus; currently 0 open roles)",
+        "id": "Remote di negara dengan entitas kerja resmi (fokus Kanada/AS; saat ini 0 lowongan)"
+      },
+      "techAndDomain": ["Digital Preservation", "Archivematica", "AtoM (PHP/Symfony)"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Open-source digital preservation company; /job-postings currently lists no open roles.",
+        "id": "Perusahaan preservasi digital open-source; halaman /job-postings saat ini tidak menampilkan lowongan aktif."
+      }
+    },
+    {
+      "name": "Articulate",
+      "region": "USA",
+      "hiringRegions": ["North America", "USA"],
+      "openToIndonesia": false,
+      "website": "https://www.articulate.com",
+      "careersUrl": "https://www.articulate.com/about/careers/",
+      "openRolesCount": 2,
+      "hasDevRoles": false,
+      "roleCategories": ["marketing"],
+      "roleGroups": {
+        "en": ["Product Marketing (1)", "Finance / Tax (1)"],
+        "id": ["Product Marketing (1)", "Keuangan / Pajak (1)"]
+      },
+      "workPolicy": {
+        "en": "Remote — Restricted to United States",
+        "id": "Remote — Terbatas di Amerika Serikat"
+      },
+      "techAndDomain": ["E-Learning SaaS", "Course Authoring Tools"],
+      "salaryInfo": {
+        "en": "Not listed in Lever API",
+        "id": "Tidak dicantumkan di Lever API"
+      },
+      "notes": {
+        "en": "Powered by Lever ATS (articulate); current openings are US-only marketing and tax roles.",
+        "id": "Menggunakan Lever ATS (articulate); lowongan saat ini hanya marketing dan pajak khusus AS."
+      }
+    },
+    {
+      "name": "Astronomer",
+      "region": "USA, UK, Ireland, Germany",
+      "hiringRegions": ["North America", "USA", "Europe", "UK", "Ireland", "Germany"],
+      "openToIndonesia": false,
+      "website": "https://www.astronomer.io/",
+      "careersUrl": "https://www.astronomer.io/careers/",
+      "openRolesCount": 23,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-pm", "marketing"],
+      "roleGroups": {
+        "en": ["Sales (12)", "Engineering (9)", "Marketing (1)", "Finance (1)"],
+        "id": ["Sales (12)", "Engineering (9)", "Marketing (1)", "Keuangan (1)"]
+      },
+      "workPolicy": {
+        "en": "Hybrid & regional remote across US hubs, London, Dublin, and Germany",
+        "id": "Hybrid & remote regional di hub AS, London, Dublin, dan Jerman"
+      },
+      "techAndDomain": ["Apache Airflow", "Data Orchestration", "Cloud Infrastructure"],
+      "salaryInfo": {
+        "en": "Not listed in Ashby JSON",
+        "id": "Tidak dicantumkan di Ashby JSON"
+      },
+      "notes": {
+        "en": "Ashby ATS shows 9 engineering positions across NY, Bay Area, US Remote, London, and Dublin.",
+        "id": "Ashby ATS membuka 9 posisi engineering khusus di NY, Bay Area, Remote AS, London, dan Dublin."
+      }
+    },
+    {
+      "name": "Atlassian",
+      "region": "USA, UK, India, Australia, Canada, Philippines, Poland, Germany, France, Singapore",
+      "hiringRegions": ["North America", "USA", "Canada", "Europe", "EMEA", "UK", "Poland", "Germany", "France", "APAC", "Asia", "India", "Australia", "Philippines", "Southeast Asia", "Singapore"],
+      "openToIndonesia": false,
+      "website": "https://www.atlassian.com/",
+      "careersUrl": "https://www.atlassian.com/company/careers/all-jobs",
+      "openRolesCount": 210,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-data-qa", "it-pm", "design", "marketing"],
+      "roleGroups": {
+        "en": ["Engineering / Data / Product / Design / Sales / Ops (210 across approved hubs & Team Anywhere countries)"],
+        "id": ["Engineering / Data / Produk / Desain / Sales / Ops (210 di negara hub & Team Anywhere resmi)"]
+      },
+      "workPolicy": {
+        "en": "Team Anywhere only within countries where Atlassian has legal entities (excludes Indonesia)",
+        "id": "Kebijakan Team Anywhere hanya berlaku di negara dengan entitas hukum Atlassian (tidak mencakup Indonesia)"
+      },
+      "techAndDomain": ["Collaboration SaaS", "Developer Tools", "Enterprise Cloud"],
+      "salaryInfo": {
+        "en": "Not listed in job index",
+        "id": "Tidak dicantumkan di indeks lowongan"
+      },
+      "notes": {
+        "en": "210 active openings across US, UK, India, Australia, Canada, Philippines, Poland, Germany, France, and Singapore.",
+        "id": "210 posisi aktif tersebar di AS, Inggris, India, Australia, Kanada, Filipina, Polandia, Jerman, Prancis, dan Singapura."
+      }
+    },
+    {
+      "name": "Audiense",
+      "region": "USA",
+      "hiringRegions": ["North America", "USA"],
+      "openToIndonesia": false,
+      "website": "https://www.audiense.com/",
+      "careersUrl": "https://ats.rippling.com/en-GB/buxtoncocareers/jobs",
+      "openRolesCount": 1,
+      "hasDevRoles": false,
+      "roleCategories": ["marketing"],
+      "roleGroups": {
+        "en": ["Marketing (1)"],
+        "id": ["Marketing (1)"]
+      },
+      "workPolicy": {
+        "en": "Remote — Restricted to United States",
+        "id": "Remote — Terbatas di Amerika Serikat"
+      },
+      "techAndDomain": ["Audience Intelligence", "Consumer Analytics SaaS"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Combined with Buxton; Rippling ATS currently lists one US-remote Integrated Marketing Specialist position.",
+        "id": "Bergabung dalam grup Buxton; Rippling ATS saat ini hanya memuat 1 posisi Integrated Marketing Specialist khusus remote AS."
+      }
+    },
+    {
+      "name": "Aula Education",
+      "region": "Worldwide (UK HQ)",
+      "hiringRegions": ["Worldwide", "Europe", "UK"],
+      "openToIndonesia": true,
+      "website": "https://aula.education/",
+      "careersUrl": "https://aula.education/careers",
+      "openRolesCount": 0,
+      "hasDevRoles": false,
+      "roleCategories": [],
+      "roleGroups": {
+        "en": [],
+        "id": []
+      },
+      "workPolicy": {
+        "en": "Globally distributed remote-first EdTech team (currently not hiring)",
+        "id": "Tim EdTech remote-first terdistribusi global (sedang tidak merekrut)"
+      },
+      "techAndDomain": ["EdTech", "Learning Experience Platform (LXP)"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Part of Coventry University Group; linked Notion hiring board currently indicates no open positions.",
+        "id": "Bagian dari Coventry University Group; tautan Notion rekrutmen saat ini belum membuka lowongan."
+      }
+    },
+    {
+      "name": "Automattic",
+      "region": "Worldwide",
+      "hiringRegions": ["Worldwide"],
+      "openToIndonesia": true,
+      "website": "https://automattic.com/",
+      "careersUrl": "https://automattic.com/jobs/",
+      "openRolesCount": 5,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "marketing"],
+      "roleGroups": {
+        "en": ["Engineering — Experienced Software Engineer, 3 openings (1)", "Infrastructure — Senior Systems Engineer (1)", "Marketing / Sales — Pressable BDR (1)", "Legal Counsel — US / Europe (2)"],
+        "id": ["Engineering — Experienced Software Engineer, 3 kuota (1)", "Infrastruktur — Senior Systems Engineer (1)", "Marketing / Sales — BDR Pressable (1)", "Legal Counsel — AS / Eropa (2)"]
+      },
+      "workPolicy": {
+        "en": "100% globally distributed worldwide (70+ countries, no offices; legal roles require US/Europe law qualification)",
+        "id": "100% terdistribusi global di seluruh dunia (70+ negara tanpa kantor fisik; posisi Legal khusus kualifikasi hukum AS/Eropa)"
+      },
+      "techAndDomain": ["WordPress.com", "WooCommerce", "PHP / JavaScript", "Global Cloud Infrastructure"],
+      "salaryInfo": {
+        "en": "$70,000–$170,000+ USD (Experienced SWE), $120,000–$180,000+ USD (Sr Systems Eng), $60,000–$75,000 USD (BDR), $180k–$300k USD (Legal)",
+        "id": "$70.000–$170.000+ USD (Experienced SWE), $120.000–$180.000+ USD (Sr Systems Eng), $60.000–$75.000 USD (BDR), $180rb–$300rb USD (Legal)"
+      },
+      "notes": {
+        "en": "Official /jobs/ board lists 5 roles (7 openings total) globally, including global pay in local currency.",
+        "id": "Papan resmi /jobs/ memuat 5 posisi (total 7 kuota) secara global, termasuk sistem gaji global dalam mata uang lokal."
+      }
+    },
+    {
+      "name": "Axelerant",
+      "region": "Worldwide (Remote), India, LATAM, USA, UK",
+      "hiringRegions": ["Worldwide", "Asia", "India", "LATAM", "North America", "USA", "Europe", "UK"],
+      "openToIndonesia": true,
+      "website": "https://www.axelerant.com/",
+      "careersUrl": "https://www.axelerant.com/careers",
+      "openRolesCount": 12,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-pm", "design", "marketing"],
+      "roleGroups": {
+        "en": ["Engineering / SRE — India & LATAM only (3)", "Product / UXPO (1)", "Marketing & RevOps (3)", "Sales & Digital Strategy / Engagement (5)"],
+        "id": ["Engineering / SRE — khusus India & LATAM (3)", "Produk / UXPO (1)", "Marketing & RevOps (3)", "Sales & Strategi Digital / Engagement (5)"]
+      },
+      "workPolicy": {
+        "en": "Remote agency; Engineering restricted to India & LATAM while UXPO/Marketing/Strategy roles are open Remote",
+        "id": "Agensi remote; Engineering terbatas di India & LATAM sementara posisi UXPO/Marketing/Strategi terbuka Remote"
+      },
+      "techAndDomain": ["Drupal / PHP", "Python", "Digital Experience Consulting"],
+      "salaryInfo": {
+        "en": "Not listed",
+        "id": "Tidak dicantumkan"
+      },
+      "notes": {
+        "en": "Lists 12 roles: Drupal Dev (LATAM), Python Backend & SRE (India), and globally remote product/marketing/strategy positions.",
+        "id": "Memuat 12 posisi: Drupal Dev (LATAM), Backend Python & SRE (India), serta posisi produk/marketing/strategi berlabel Remote."
+      }
+    },
+    {
+      "name": "Axios",
+      "region": "USA",
+      "hiringRegions": ["North America", "USA"],
+      "openToIndonesia": false,
+      "website": "https://www.axios.com/",
+      "careersUrl": "https://boards.greenhouse.io/axios",
+      "openRolesCount": 28,
+      "hasDevRoles": true,
+      "roleCategories": ["it-eng", "it-pm", "design", "marketing"],
+      "roleGroups": {
+        "en": ["Client Partnerships (9)", "Editorial (6)", "General & Admin (3)", "Product, Design & Tech (3)", "Client Success (2)", "Events (2)", "IT Security (1)", "Marketing & Growth (1)", "Studio (1)"],
+        "id": ["Kemitraan Klien (9)", "Editorial (6)", "Umum & Admin (3)", "Produk, Desain & Teknologi (3)", "Client Success (2)", "Acara (2)", "Keamanan IT (1)", "Marketing & Pertumbuhan (1)", "Studio (1)"]
+      },
+      "workPolicy": {
+        "en": "US-based hybrid/remote across DC, New York, and US states",
+        "id": "Hybrid/remote khusus berbasis AS di Washington DC, New York, dan negara bagian AS"
+      },
+      "techAndDomain": ["Digital News Media", "Publishing Tech", "Cloud & AI Security"],
+      "salaryInfo": {
+        "en": "Not listed in Greenhouse summary",
+        "id": "Tidak dicantumkan di ringkasan Greenhouse"
+      },
+      "notes": {
+        "en": "Greenhouse ATS hosts 28 openings across editorial, partnerships, security engineering, and product management in the US.",
+        "id": "Papan Greenhouse memuat 28 lowongan editorial, kemitraan, keamanan sistem, dan manajemen produk di AS."
+      }
     }
   ]
 }
