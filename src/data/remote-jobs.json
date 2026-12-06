@@ -172,34 +172,6 @@
       }
     },
     {
-      "name": "Abstract API",
-      "region": "Worldwide",
-      "hiringRegions": ["Worldwide"],
-      "openToIndonesia": true,
-      "website": "https://www.abstractapi.com",
-      "careersUrl": "https://www.abstractapi.com",
-      "openRolesCount": 0,
-      "hasDevRoles": false,
-      "roleCategories": [],
-      "roleGroups": {
-        "en": [],
-        "id": []
-      },
-      "workPolicy": {
-        "en": "Fully remote global team",
-        "id": "Tim inti kecil fully-remote global"
-      },
-      "techAndDomain": ["Developer APIs / SaaS"],
-      "salaryInfo": {
-        "en": "Not listed",
-        "id": "Tidak dicantumkan"
-      },
-      "notes": {
-        "en": "Website active; no public /careers page or open job listings found.",
-        "id": "Situs aktif; belum ditemukan halaman /careers khusus maupun lowongan terbuka."
-      }
-    },
-    {
       "name": "ACCT (Quality Digital)",
       "region": "Brazil",
       "hiringRegions": ["LATAM", "Brazil"],
@@ -508,34 +480,6 @@
       }
     },
     {
-      "name": "Aim India",
-      "region": "India",
-      "hiringRegions": ["Asia", "India"],
-      "openToIndonesia": false,
-      "website": "https://www.aimincorp.com/",
-      "careersUrl": "https://www.aimincorp.com/careers",
-      "openRolesCount": 0,
-      "hasDevRoles": false,
-      "roleCategories": [],
-      "roleGroups": {
-        "en": [],
-        "id": []
-      },
-      "workPolicy": {
-        "en": "India (New Delhi & Kolkata offices)",
-        "id": "India (kantor New Delhi & Kolkata)"
-      },
-      "techAndDomain": ["Wealth Management", "Financial Advisory"],
-      "salaryInfo": {
-        "en": "Not listed",
-        "id": "Tidak dicantumkan"
-      },
-      "notes": {
-        "en": "Financial advisory firm (non-IT); career portal returned HTTP 502 during automated check.",
-        "id": "Firma konsultan keuangan (non-IT); halaman karier mengembalikan HTTP 502 saat pengecekan otomatis."
-      }
-    },
-    {
       "name": "Airbyte",
       "region": "USA, Canada",
       "hiringRegions": ["North America", "USA", "Canada"],
@@ -589,62 +533,6 @@
       "notes": {
         "en": "Hosted on Ashby ATS; currently hiring Operations, Sales, Finance, and Performance Marketing.",
         "id": "Menggunakan Ashby ATS; saat ini membuka posisi Operasional, Sales, Keuangan, dan Marketing."
-      }
-    },
-    {
-      "name": "AirTreks",
-      "region": "Worldwide",
-      "hiringRegions": ["Worldwide"],
-      "openToIndonesia": true,
-      "website": "https://airtreks.com/",
-      "careersUrl": "https://airtreks.com/about#team",
-      "openRolesCount": 0,
-      "hasDevRoles": false,
-      "roleCategories": [],
-      "roleGroups": {
-        "en": [],
-        "id": []
-      },
-      "workPolicy": {
-        "en": "Fully remote globally distributed team",
-        "id": "Tim fully-remote terdistribusi secara global"
-      },
-      "techAndDomain": ["Travel Tech / Multi-Stop Ticketing"],
-      "salaryInfo": {
-        "en": "Not listed",
-        "id": "Tidak dicantumkan"
-      },
-      "notes": {
-        "en": "Website active; small remote team (~11–50 people) with no public openings listed right now.",
-        "id": "Situs aktif; tim remote kecil (~11–50 orang) tanpa lowongan terbuka saat ini."
-      }
-    },
-    {
-      "name": "Aivitex",
-      "region": "Germany",
-      "hiringRegions": ["Europe", "Germany"],
-      "openToIndonesia": false,
-      "website": "https://aivitex.com/",
-      "careersUrl": "https://aivitex.com/",
-      "openRolesCount": 0,
-      "hasDevRoles": false,
-      "roleCategories": [],
-      "roleGroups": {
-        "en": [],
-        "id": []
-      },
-      "workPolicy": {
-        "en": "Germany (Berlin / Stuttgart micro-enterprise)",
-        "id": "Jerman (perusahaan rintisan kecil di Berlin / Stuttgart)"
-      },
-      "techAndDomain": ["B2B Remote Visual Support SaaS"],
-      "salaryInfo": {
-        "en": "Not listed",
-        "id": "Tidak dicantumkan"
-      },
-      "notes": {
-        "en": "Active B2B software startup in Germany with no continuous public job board; timed out on automated check.",
-        "id": "Startup software B2B aktif di Jerman tanpa papan lowongan rutin; timeout saat dicek otomatis."
       }
     },
     {
@@ -1065,34 +953,6 @@
       "notes": {
         "en": "Rippling ATS shows Head of Search open in US, Lithuania, and Brazil, plus RevOps Analyst in the US.",
         "id": "Rippling ATS membuka posisi Head of Search di AS, Lituania, dan Brasil serta RevOps Analyst di AS."
-      }
-    },
-    {
-      "name": "ARK",
-      "region": "Worldwide",
-      "hiringRegions": ["Worldwide"],
-      "openToIndonesia": true,
-      "website": "https://www.ark.io/",
-      "careersUrl": "https://www.ark.io/",
-      "openRolesCount": 0,
-      "hasDevRoles": false,
-      "roleCategories": [],
-      "roleGroups": {
-        "en": [],
-        "id": []
-      },
-      "workPolicy": {
-        "en": "Distributed open-source blockchain project (currently 0 open roles)",
-        "id": "Proyek blockchain open-source terdistribusi (saat ini 0 lowongan)"
-      },
-      "techAndDomain": ["Blockchain Ecosystem", "Web3 Wallets & Core"],
-      "salaryInfo": {
-        "en": "Not listed",
-        "id": "Tidak dicantumkan"
-      },
-      "notes": {
-        "en": "Previous /careers path returns 404 and the current site/sitemap has no active public job board.",
-        "id": "Tautan /careers lama mengembalikan 404 dan situs/sitemap saat ini tidak memiliki papan lowongan publik aktif."
       }
     },
     {
