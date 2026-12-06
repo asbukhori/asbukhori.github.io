@@ -9,7 +9,7 @@ import {
   setStoredLocale
 } from './utils/locale'
 
-const BOOKMARK_STORAGE_KEY = 'remote_directory_saved_v1'
+const BOOKMARK_STORAGE_KEY = 'remote_directory_saved_v2'
 
 const UI_COPY = {
   en: {
@@ -317,6 +317,10 @@ function updateStats() {
   el.statSaved.textContent = String(state.saved.size)
 }
 
+function getCompanyKey(company) {
+  return String(company?.website || company?.name || '').trim().toLowerCase()
+}
+
 function getFilteredCompanies() {
   const q = state.search.trim().toLowerCase()
   return companies.filter((c) => {
@@ -327,7 +331,7 @@ function getFilteredCompanies() {
     }
     if (state.status === 'OPEN' && !(c.openRolesCount > 0)) return false
     if (state.status === 'NONE' && c.openRolesCount > 0) return false
-    if (state.status === 'SAVED' && !state.saved.has(c.no)) return false
+    if (state.status === 'SAVED' && !state.saved.has(getCompanyKey(c))) return false
 
     if (!q) return true
     const haystack = [
@@ -373,11 +377,12 @@ function renderLinksHtml(company, copy) {
 }
 
 function renderBookmarkBtn(company, copy) {
-  const saved = state.saved.has(company.no)
+  const key = getCompanyKey(company)
+  const saved = state.saved.has(key)
   const activeClass = saved
     ? 'border-chelsea-gold/60 bg-chelsea-gold/20 text-chelsea-gold'
     : 'border-slate-700 bg-chelsea-950/80 text-slate-400 hover:border-chelsea-gold/50 hover:text-chelsea-gold'
-  return `<button type="button" data-bookmark="${company.no}" aria-pressed="${saved}" title="${escapeHtml(copy.saveTitle)}" class="inline-flex items-center rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${activeClass}">${escapeHtml(saved ? copy.savedBtn : copy.saveBtn)}</button>`
+  return `<button type="button" data-bookmark="${escapeHtml(key)}" aria-pressed="${saved}" title="${escapeHtml(copy.saveTitle)}" class="inline-flex items-center rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${activeClass}">${escapeHtml(saved ? copy.savedBtn : copy.saveBtn)}</button>`
 }
 
 function render() {
@@ -396,7 +401,8 @@ function render() {
   el.emptyState.classList.add('hidden')
 
   el.tableBody.innerHTML = list
-    .map((c) => {
+    .map((c, idx) => {
+      const rowNum = idx + 1
       const workPolicy = pickText(c.workPolicy, state.lang)
       const salaryInfo = pickText(c.salaryInfo, state.lang)
       const notes = pickText(c.notes, state.lang)
@@ -415,7 +421,7 @@ function render() {
 
       return `
         <tr class="align-top transition hover:bg-chelsea-800/35">
-          <td class="px-4 py-4 font-mono text-xs text-slate-400">#${escapeHtml(c.no)}</td>
+          <td class="px-4 py-4 font-mono text-xs text-slate-400">#${rowNum}</td>
           <td class="px-4 py-4 min-w-[180px]">
             <div class="font-display font-bold text-white">${escapeHtml(c.name)}</div>
             <div class="mt-1">${getStatusBadge(c, copy)}</div>
@@ -443,7 +449,8 @@ function render() {
     .join('')
 
   el.mobileContainer.innerHTML = list
-    .map((c) => {
+    .map((c, idx) => {
+      const rowNum = idx + 1
       const workPolicy = pickText(c.workPolicy, state.lang)
       const salaryInfo = pickText(c.salaryInfo, state.lang)
       const notes = pickText(c.notes, state.lang)
@@ -465,7 +472,7 @@ function render() {
           <div class="space-y-3">
             <div class="flex items-start justify-between gap-3">
               <div>
-                <p class="font-mono text-[11px] text-slate-400">#${escapeHtml(c.no)} · ${escapeHtml(c.region)}</p>
+                <p class="font-mono text-[11px] text-slate-400">#${rowNum} · ${escapeHtml(c.region)}</p>
                 <h2 class="mt-0.5 font-display text-base font-bold text-white">${escapeHtml(c.name)}</h2>
               </div>
               ${getStatusBadge(c, copy)}
@@ -502,11 +509,12 @@ function setLang(nextLang) {
 function handleBookmarkClick(event) {
   const btn = event.target.closest('[data-bookmark]')
   if (!btn) return
-  const id = Number(btn.getAttribute('data-bookmark'))
-  if (state.saved.has(id)) {
-    state.saved.delete(id)
+  const key = btn.getAttribute('data-bookmark')
+  if (!key) return
+  if (state.saved.has(key)) {
+    state.saved.delete(key)
   } else {
-    state.saved.add(id)
+    state.saved.add(key)
   }
   persistSavedIds()
   render()
