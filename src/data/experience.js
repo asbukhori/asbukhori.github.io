@@ -7,7 +7,7 @@ export const experienceList = [
     bullets: [
       {
         prefix: 'Outsourced to Valenture Institute / Apex Education (Feb 2025 – Nov 2025):',
-        text: 'Developed custom Moodle plugins for Apex Schools (supported by the Michael & Susan Dell Foundation) on AWS without modifying core code—delivering a learner performance reporting plugin with data visualization and multi-level drill-down analytics (subject, chapter, assessment, and answer levels), a real-time seat-mapped student raise-hand alert with dismiss controls, a last-opened section tracker, and initiating an event-driven Course Version Control plugin to sync master updates across school Moodle LMS instances.'
+        text: 'Developed custom Moodle plugins for Apex Schools (supported by the Michael & Susan Dell Foundation), delivering a learner performance reporting plugin with data visualization and multi-level drill-down analytics (subject, chapter, assessment, and answer levels), a real-time seat-mapped student raise-hand alert with dismiss controls, a last-opened section tracker, and initiating an event-driven Course Version Control plugin to sync master updates across school Moodle LMS instances.'
       },
       {
         text: 'Received 2nd Employee Recognition in October 2024 and 3rd Employee Recognition in February and May 2023.'
@@ -64,7 +64,7 @@ export const experienceList = [
     period: 'August 2018 – April 2021',
     isCurrent: false,
     role: 'IT Manager',
-    company: 'Kelola.net',
+    company: 'Kelola.net (PT. Alfath Teknologi Kreatif)',
     bullets: [
       {
         text: 'Built a full-stack SaaS platform to manage hundreds of thousands of records.'

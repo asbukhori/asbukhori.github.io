@@ -4,9 +4,9 @@ export const profileData = {
   role: 'Full Stack Developer',
   heroImage: '/img/profile.png',
   heroMobileImage: '/img/profile-mobile.png',
-  cvUrl: '/cv-asbukhori-fullstack-software-engineer.pdf',
+  cvUrl: '/cv-asbukhori-fullstack-developer.pdf',
   summary:
-    'Full Stack Developer with 9+ years of experience building web and mobile applications, delivering 30+ successful projects across Hospitality, Healthcare, E-Commerce, Online Shop, Company Profile, Games, E-Vote, Personal Blog, and Fintech. Strong critical thinker focused on solving technical problems effectively and efficiently.',
+    'Full Stack Developer with 9+ years of experience building 30+ web, SaaS, and mobile applications across EdTech, Fintech, Healthcare, Hospitality, and E-Commerce. Adaptable across modern tech stacks throughout the full delivery lifecycle, with experience working in international remote teams. Also experienced in leading small cross-functional teams and coordinating with external vendors, management, business teams, and clients.',
   yearsStart: 2017,
   yearsStartMonth: 10, // October 2017
   personalInfo: [
