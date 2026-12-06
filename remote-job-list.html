@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#034694" />
+    <meta
+      name="description"
+      content="Curated directory of remote-friendly tech companies, career portals, open role groups, and work policies."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Remote Companies Directory</title>
+  </head>
+  <body class="min-h-screen bg-chelsea-950 text-slate-100 antialiased selection:bg-chelsea-blue selection:text-white">
+    <main class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 space-y-6">
+      <!-- Header -->
+      <header class="flex flex-col gap-4 rounded-2xl border border-chelsea-blue/30 bg-chelsea-900/75 p-5 sm:flex-row sm:items-end sm:justify-between sm:p-6">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-chelsea-sky">Directory Portal</p>
+          <h1 class="mt-1 font-display text-2xl font-extrabold text-white sm:text-3xl">
+            Remote <span class="text-chelsea-sky">Companies</span> List
+          </h1>
+          <p id="meta-subtitle" class="mt-1.5 text-sm text-slate-300">
+            Loading directory data...
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-slate-300">
+          <span
+            id="progress-badge"
+            class="inline-flex items-center rounded-full border border-chelsea-blue/40 bg-chelsea-950/80 px-3 py-1.5 font-semibold text-chelsea-sky"
+          >
+            Batch 1 (1–10)
+          </span>
+          <span
+            id="updated-badge"
+            class="inline-flex items-center rounded-full border border-slate-700 bg-chelsea-950/80 px-3 py-1.5 font-medium text-slate-300"
+          >
+            Updated: -
+          </span>
+        </div>
+      </header>
+
+      <!-- Stats -->
+      <section aria-label="Directory summary" class="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        <div class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4">
+          <p class="text-xs font-medium uppercase tracking-wider text-slate-400">Active Listed</p>
+          <p id="stat-total" class="mt-1 font-display text-2xl font-extrabold text-white">0</p>
+        </div>
+        <div class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4">
+          <p class="text-xs font-medium uppercase tracking-wider text-slate-400">Open Roles</p>
+          <p id="stat-open" class="mt-1 font-display text-2xl font-extrabold text-emerald-400">0</p>
+        </div>
+        <div class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4">
+          <p class="text-xs font-medium uppercase tracking-wider text-slate-400">With Dev Roles</p>
+          <p id="stat-dev" class="mt-1 font-display text-2xl font-extrabold text-chelsea-sky">0</p>
+        </div>
+        <div class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4">
+          <p class="text-xs font-medium uppercase tracking-wider text-slate-400">Saved (Local)</p>
+          <p id="stat-saved" class="mt-1 font-display text-2xl font-extrabold text-chelsea-gold">0</p>
+        </div>
+      </section>
+
+      <!-- Filters & Search -->
+      <section aria-label="Search and filters" class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4 sm:p-5 space-y-4">
+        <div class="grid grid-cols-1 gap-3 md:grid-cols-12">
+          <div class="md:col-span-6">
+            <label for="search-input" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              Search
+            </label>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Company, role group, stack, work policy, salary..."
+              class="mt-1.5 w-full rounded-xl border border-chelsea-blue/35 bg-chelsea-950/90 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-chelsea-bright focus:outline-none focus:ring-2 focus:ring-chelsea-bright/40"
+            />
+          </div>
+          <div class="md:col-span-3">
+            <label for="region-filter" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              Region
+            </label>
+            <select
+              id="region-filter"
+              class="mt-1.5 w-full rounded-xl border border-chelsea-blue/35 bg-chelsea-950/90 px-3.5 py-2.5 text-sm text-white focus:border-chelsea-bright focus:outline-none focus:ring-2 focus:ring-chelsea-bright/40"
+            >
+              <option value="ALL">All Regions</option>
+            </select>
+          </div>
+          <div class="md:col-span-3">
+            <label for="status-filter" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              Status
+            </label>
+            <select
+              id="status-filter"
+              class="mt-1.5 w-full rounded-xl border border-chelsea-blue/35 bg-chelsea-950/90 px-3.5 py-2.5 text-sm text-white focus:border-chelsea-bright focus:outline-none focus:ring-2 focus:ring-chelsea-bright/40"
+            >
+              <option value="ALL">All Statuses</option>
+              <option value="OPEN">Open Roles Only</option>
+              <option value="DEV">Has Engineering Roles</option>
+              <option value="NONE">No Open Roles</option>
+              <option value="SAVED">Saved Only</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
+          <p id="result-count">Showing 0 companies</p>
+          <button
+            id="reset-filters-btn"
+            type="button"
+            class="rounded-lg border border-chelsea-blue/35 bg-chelsea-950/80 px-3 py-1.5 font-semibold text-slate-200 transition hover:border-chelsea-bright hover:text-white"
+          >
+            Reset Filters
+          </button>
+        </div>
+      </section>
+
+      <!-- Desktop Table -->
+      <section aria-label="Companies table" class="hidden overflow-hidden rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/75 lg:block">
+        <div class="overflow-x-auto">
+          <table class="w-full border-collapse text-left text-sm">
+            <thead>
+              <tr class="border-b border-chelsea-blue/30 bg-chelsea-950/90 text-xs font-bold uppercase tracking-wider text-slate-300">
+                <th class="px-4 py-3.5 w-14">No</th>
+                <th class="px-4 py-3.5">Company</th>
+                <th class="px-4 py-3.5">Region</th>
+                <th class="px-4 py-3.5">Open Roles &amp; Groups</th>
+                <th class="px-4 py-3.5">Work Policy &amp; Stack</th>
+                <th class="px-4 py-3.5">Salary</th>
+                <th class="px-4 py-3.5 text-right">Links</th>
+              </tr>
+            </thead>
+            <tbody id="desktop-table-body" class="divide-y divide-chelsea-blue/15"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Mobile / Tablet Cards -->
+      <section id="mobile-cards-container" aria-label="Companies list" class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:hidden"></section>
+
+      <!-- Empty State -->
+      <div
+        id="empty-state"
+        class="hidden rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-8 text-center text-sm text-slate-300"
+      >
+        No companies match the current filters.
+      </div>
+    </main>
+
+    <script type="module" src="/src/remote-jobs.js"></script>
+  </body>
+</html>
