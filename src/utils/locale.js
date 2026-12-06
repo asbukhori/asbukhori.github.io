@@ -1,5 +1,14 @@
 export const LOCALE_STORAGE_KEY = 'site_lang_v1'
+export const COUNTRY_SESSION_KEY = 'visitor_country_v1'
 export const SUPPORTED_LOCALES = ['id', 'en']
+
+const INDONESIAN_TIMEZONES = new Set([
+  'Asia/Jakarta',
+  'Asia/Pontianak',
+  'Asia/Makassar',
+  'Asia/Ujung_Pandang',
+  'Asia/Jayapura'
+])
 
 export function normalizeLocale(val) {
   return val === 'id' ? 'id' : 'en'
@@ -31,20 +40,55 @@ export function applyDocumentLang(lang) {
   }
 }
 
+function getCachedCountry() {
+  try {
+    const raw = window.sessionStorage.getItem(COUNTRY_SESSION_KEY)
+    return typeof raw === 'string' && /^[A-Z]{2}$/.test(raw) ? raw : null
+  } catch {
+    return null
+  }
+}
+
+function setCachedCountry(code) {
+  if (typeof code !== 'string' || !/^[A-Z]{2}$/.test(code)) return
+  try {
+    window.sessionStorage.setItem(COUNTRY_SESSION_KEY, code)
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+export function getQuickCountryFallback() {
+  const cached = getCachedCountry()
+  if (cached) return cached
+
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone
+    if (tz && INDONESIAN_TIMEZONES.has(tz)) return 'ID'
+  } catch {
+    // Ignore Intl errors
+  }
+
+  if (typeof navigator !== 'undefined' && typeof navigator.language === 'string') {
+    if (navigator.language.toLowerCase().startsWith('id')) return 'ID'
+  }
+
+  return 'INTL'
+}
+
 export function getQuickFallbackLocale() {
   const stored = getStoredLocale()
   if (stored) return stored
-  if (typeof navigator !== 'undefined' && typeof navigator.language === 'string') {
-    if (navigator.language.toLowerCase().startsWith('id')) return 'id'
-  }
-  return 'en'
+  return getQuickCountryFallback() === 'ID' ? 'id' : 'en'
 }
 
-export async function detectCountryLocale({ timeoutMs = 1800 } = {}) {
+export async function detectVisitorProfile({ timeoutMs = 1800 } = {}) {
   const stored = getStoredLocale()
-  if (stored) {
-    applyDocumentLang(stored)
-    return stored
+  const cachedCountry = getCachedCountry()
+  if (cachedCountry) {
+    const finalLang = stored || (cachedCountry === 'ID' ? 'id' : 'en')
+    applyDocumentLang(finalLang)
+    return { country: cachedCountry, lang: finalLang }
   }
 
   const controller = typeof AbortController !== 'undefined' ? new AbortController() : null
@@ -57,19 +101,30 @@ export async function detectCountryLocale({ timeoutMs = 1800 } = {}) {
     })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     const data = await res.json()
-    const detected = String(data?.country || '').toUpperCase() === 'ID' ? 'id' : 'en'
-    // Respect manual choice if user clicked while request was in flight
+    const code = String(data?.country || '').toUpperCase()
+    const country = /^[A-Z]{2}$/.test(code) ? code : getQuickCountryFallback()
+    if (/^[A-Z]{2}$/.test(code)) {
+      setCachedCountry(code)
+    }
+
     const manualNow = getStoredLocale()
-    const finalLang = manualNow || detected
+    const finalLang = manualNow || (country === 'ID' ? 'id' : 'en')
     applyDocumentLang(finalLang)
-    return finalLang
+    return { country, lang: finalLang }
   } catch {
-    const fallback = getQuickFallbackLocale()
-    applyDocumentLang(fallback)
-    return fallback
+    const fallbackCountry = getQuickCountryFallback()
+    const manualNow = getStoredLocale()
+    const finalLang = manualNow || (fallbackCountry === 'ID' ? 'id' : 'en')
+    applyDocumentLang(finalLang)
+    return { country: fallbackCountry, lang: finalLang }
   } finally {
     if (timer) clearTimeout(timer)
   }
+}
+
+export async function detectCountryLocale(options = {}) {
+  const profile = await detectVisitorProfile(options)
+  return profile.lang
 }
 
 export function pickText(value, lang = 'en') {

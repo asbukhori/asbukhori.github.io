@@ -2,14 +2,28 @@ import './style.css'
 import directoryData from './data/remote-jobs.json'
 import {
   applyDocumentLang,
-  detectCountryLocale,
+  detectVisitorProfile,
   getFlagSvg,
+  getQuickCountryFallback,
   getQuickFallbackLocale,
   pickText,
   setStoredLocale
 } from './utils/locale'
 
 const BOOKMARK_STORAGE_KEY = 'remote_directory_saved_v2'
+
+const MACRO_REGIONS = [
+  { value: 'Worldwide', en: 'Worldwide (Global)', id: 'Worldwide (Seluruh Dunia)' },
+  { value: 'APAC', en: 'APAC (Asia-Pacific)', id: 'APAC (Asia-Pasifik)' },
+  { value: 'Asia', en: 'Asia', id: 'Asia' },
+  { value: 'Southeast Asia', en: 'Southeast Asia', id: 'Asia Tenggara' },
+  { value: 'EMEA', en: 'EMEA (Europe, Middle East & Africa)', id: 'EMEA (Eropa, Timur Tengah & Afrika)' },
+  { value: 'Europe', en: 'Europe', id: 'Eropa' },
+  { value: 'North America', en: 'North America', id: 'Amerika Utara' },
+  { value: 'LATAM', en: 'LATAM (Latin America)', id: 'LATAM (Amerika Latin)' }
+]
+
+const MACRO_REGION_SET = new Set(MACRO_REGIONS.map((r) => r.value))
 
 const UI_COPY = {
   en: {
@@ -19,7 +33,7 @@ const UI_COPY = {
     heroEyebrow: 'Public Directory',
     heroTitle: 'Remote <span class="text-chelsea-sky">Companies</span> List',
     subtitle:
-      'Curated directory of active remote companies, career portals, and open role groups. Updated at least once a week.',
+      'Curated directory of active remote companies, career portals, actual hiring regions, and open role groups. Updated at least once a week.',
     weeklyBadge: 'Updated min. 1x / week',
     updatedLabel: 'Last updated:',
     statTotal: 'Companies Listed',
@@ -27,9 +41,13 @@ const UI_COPY = {
     statDev: 'IT / Eng Open',
     statSaved: 'Saved (Local)',
     searchLabel: 'Search',
-    searchPlaceholder: 'Company, role group, stack, work policy, salary...',
-    regionLabel: 'Region',
+    searchPlaceholder: 'Company, role group, stack, hiring region, salary...',
+    regionLabel: 'Hiring Region',
     allRegions: 'All Regions',
+    regionGroupMacro: 'Global & Regional',
+    regionGroupCountries: 'Countries',
+    indonesiaOnlyLabel: 'Open to Indonesia applicants',
+    indonesiaBadge: 'Open to Indonesia',
     roleGroupLabel: 'Role Group',
     roleGroupAll: 'All Role Groups',
     roleGroups: {
@@ -47,7 +65,7 @@ const UI_COPY = {
     resetFilters: 'Reset Filters',
     thNo: 'No',
     thCompany: 'Company',
-    thRegion: 'Region',
+    thRegion: 'Hiring Region',
     thRoles: 'Open Roles & Groups',
     thPolicy: 'Work Policy & Stack',
     thSalary: 'Salary',
@@ -74,7 +92,7 @@ const UI_COPY = {
     heroEyebrow: 'Direktori Publik',
     heroTitle: 'Daftar <span class="text-chelsea-sky">Perusahaan</span> Remote',
     subtitle:
-      'Direktori perusahaan remote aktif beserta tautan karier, kelompok peran yang dibuka, dan kebijakan kerja. Diperbarui minimal 1 minggu sekali.',
+      'Direktori perusahaan remote aktif beserta tautan karier, wilayah penerimaan aktual rekruter, dan kelompok peran yang dibuka. Diperbarui minimal 1 minggu sekali.',
     weeklyBadge: 'Update min. 1x / minggu',
     updatedLabel: 'Diperbarui:',
     statTotal: 'Perusahaan Terdaftar',
@@ -82,9 +100,13 @@ const UI_COPY = {
     statDev: 'Lowongan IT / Eng',
     statSaved: 'Tersimpan (Lokal)',
     searchLabel: 'Pencarian',
-    searchPlaceholder: 'Nama perusahaan, peran, teknologi, lokasi/kebijakan, gaji...',
-    regionLabel: 'Wilayah',
+    searchPlaceholder: 'Nama perusahaan, peran, teknologi, negara/wilayah, gaji...',
+    regionLabel: 'Wilayah Penerimaan',
     allRegions: 'Semua Wilayah',
+    regionGroupMacro: 'Global & Kawasan',
+    regionGroupCountries: 'Negara',
+    indonesiaOnlyLabel: 'Bisa dilamar dari Indonesia',
+    indonesiaBadge: 'Terbuka untuk Indonesia',
     roleGroupLabel: 'Kelompok Peran',
     roleGroupAll: 'Semua Divisi',
     roleGroups: {
@@ -102,7 +124,7 @@ const UI_COPY = {
     resetFilters: 'Reset Filter',
     thNo: 'No',
     thCompany: 'Perusahaan',
-    thRegion: 'Wilayah',
+    thRegion: 'Wilayah Penerimaan',
     thRoles: 'Lowongan & Divisi',
     thPolicy: 'Kebijakan Kerja & Stack',
     thSalary: 'Gaji',
@@ -129,8 +151,10 @@ const meta = directoryData?.meta || {}
 
 const state = {
   lang: getQuickFallbackLocale(),
+  visitorCountry: getQuickCountryFallback(),
   search: '',
   region: 'ALL',
+  indonesiaOnly: false,
   roleGroup: 'ALL',
   status: 'ALL',
   saved: loadSavedIds()
@@ -159,6 +183,9 @@ const el = {
   searchInput: document.getElementById('search-input'),
   labelRegion: document.getElementById('label-region'),
   regionFilter: document.getElementById('region-filter'),
+  indonesiaFilterWrap: document.getElementById('indonesia-filter-wrap'),
+  indonesiaOnlyCheckbox: document.getElementById('indonesia-only-checkbox'),
+  labelIndonesiaOnly: document.getElementById('label-indonesia-only'),
   labelRoleGroup: document.getElementById('label-role-group'),
   roleGroupFilter: document.getElementById('role-group-filter'),
   labelStatus: document.getElementById('label-status'),
@@ -210,6 +237,10 @@ function safeUrl(url) {
   return /^https?:\/\//i.test(trimmed) ? trimmed : ''
 }
 
+function getCompanyKey(company) {
+  return String(company?.website || company?.name || '').trim().toLowerCase()
+}
+
 function getRoleGroups(company, lang) {
   const rg = company.roleGroups
   if (Array.isArray(rg)) return rg
@@ -244,6 +275,66 @@ function renderLangSwitcher() {
     mkBtn('id', 'ID', 'Bahasa Indonesia', flagIdSvg) + mkBtn('en', 'EN', 'English', flagEnSvg)
 }
 
+function syncIndonesiaControlVisibility() {
+  const isIdVisitor = state.visitorCountry === 'ID'
+  if (isIdVisitor) {
+    el.indonesiaFilterWrap.classList.remove('hidden')
+    el.indonesiaFilterWrap.classList.add('inline-flex')
+  } else {
+    el.indonesiaFilterWrap.classList.add('hidden')
+    el.indonesiaFilterWrap.classList.remove('inline-flex')
+    state.indonesiaOnly = false
+    el.indonesiaOnlyCheckbox.checked = false
+  }
+}
+
+function populateRegionDropdown() {
+  const copy = UI_COPY[state.lang] || UI_COPY.en
+  const prevValue = state.region
+  const presentTags = new Set()
+  companies.forEach((c) => {
+    ;(c.hiringRegions || []).forEach((tag) => presentTags.add(tag))
+  })
+
+  el.regionFilter.innerHTML = ''
+  const allOpt = document.createElement('option')
+  allOpt.value = 'ALL'
+  allOpt.textContent = copy.allRegions
+  el.regionFilter.appendChild(allOpt)
+
+  const activeMacro = MACRO_REGIONS.filter((r) => presentTags.has(r.value))
+  if (activeMacro.length) {
+    const macroGroup = document.createElement('optgroup')
+    macroGroup.label = copy.regionGroupMacro
+    activeMacro.forEach((r) => {
+      const opt = document.createElement('option')
+      opt.value = r.value
+      opt.textContent = r[state.lang] || r.en
+      macroGroup.appendChild(opt)
+    })
+    el.regionFilter.appendChild(macroGroup)
+  }
+
+  const countries = Array.from(presentTags)
+    .filter((tag) => !MACRO_REGION_SET.has(tag))
+    .sort((a, b) => a.localeCompare(b))
+  if (countries.length) {
+    const countryGroup = document.createElement('optgroup')
+    countryGroup.label = copy.regionGroupCountries
+    countries.forEach((country) => {
+      const opt = document.createElement('option')
+      opt.value = country
+      opt.textContent = country
+      countryGroup.appendChild(opt)
+    })
+    el.regionFilter.appendChild(countryGroup)
+  }
+
+  el.regionFilter.value =
+    prevValue === 'ALL' || presentTags.has(prevValue) ? prevValue : 'ALL'
+  state.region = el.regionFilter.value
+}
+
 function applyStaticCopy() {
   const c = UI_COPY[state.lang] || UI_COPY.en
   document.title = c.pageTitle
@@ -263,13 +354,13 @@ function applyStaticCopy() {
   el.labelSearch.textContent = c.searchLabel
   el.searchInput.placeholder = c.searchPlaceholder
   el.labelRegion.textContent = c.regionLabel
+  el.labelIndonesiaOnly.textContent = c.indonesiaOnlyLabel
   el.labelRoleGroup.textContent = c.roleGroupLabel
   el.labelStatus.textContent = c.statusLabel
   el.resetBtn.textContent = c.resetFilters
   el.emptyState.textContent = c.emptyState
 
-  const allRegionOpt = el.regionFilter.querySelector('option[value="ALL"]')
-  if (allRegionOpt) allRegionOpt.textContent = c.allRegions
+  populateRegionDropdown()
 
   const allRoleOpt = el.roleGroupFilter.querySelector('option[value="ALL"]')
   if (allRoleOpt) allRoleOpt.textContent = c.roleGroupAll
@@ -298,18 +389,6 @@ function applyStaticCopy() {
   el.thLinks.textContent = c.thLinks
 }
 
-function populateRegions() {
-  const regions = Array.from(new Set(companies.map((c) => c.region).filter(Boolean))).sort((a, b) =>
-    a.localeCompare(b)
-  )
-  regions.forEach((region) => {
-    const opt = document.createElement('option')
-    opt.value = region
-    opt.textContent = region
-    el.regionFilter.appendChild(opt)
-  })
-}
-
 function updateStats() {
   el.statTotal.textContent = String(companies.length)
   el.statOpen.textContent = String(companies.filter((c) => c.openRolesCount > 0).length)
@@ -317,14 +396,16 @@ function updateStats() {
   el.statSaved.textContent = String(state.saved.size)
 }
 
-function getCompanyKey(company) {
-  return String(company?.website || company?.name || '').trim().toLowerCase()
-}
-
 function getFilteredCompanies() {
   const q = state.search.trim().toLowerCase()
   return companies.filter((c) => {
-    if (state.region !== 'ALL' && c.region !== state.region) return false
+    if (state.visitorCountry === 'ID' && state.indonesiaOnly && !c.openToIndonesia) {
+      return false
+    }
+    if (state.region !== 'ALL') {
+      const regions = Array.isArray(c.hiringRegions) ? c.hiringRegions : []
+      if (!regions.includes(state.region)) return false
+    }
     if (state.roleGroup !== 'ALL') {
       const cats = Array.isArray(c.roleCategories) ? c.roleCategories : []
       if (!cats.includes(state.roleGroup)) return false
@@ -337,6 +418,7 @@ function getFilteredCompanies() {
     const haystack = [
       c.name,
       c.region,
+      ...(c.hiringRegions || []),
       pickText(c.workPolicy, 'en'),
       pickText(c.workPolicy, 'id'),
       pickText(c.salaryInfo, 'en'),
@@ -357,6 +439,11 @@ function getStatusBadge(company, copy) {
     return `<span class="inline-flex items-center rounded-full border border-emerald-500/40 bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-300">${escapeHtml(copy.badgeOpen)}</span>`
   }
   return `<span class="inline-flex items-center rounded-full border border-slate-600/60 bg-slate-800/70 px-2.5 py-0.5 text-[11px] font-medium text-slate-300">${escapeHtml(copy.badgeNone)}</span>`
+}
+
+function renderIndonesiaBadge(company, copy) {
+  if (state.visitorCountry !== 'ID' || !company.openToIndonesia) return ''
+  return `<span class="mt-1.5 inline-flex items-center rounded-full border border-emerald-500/40 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-semibold text-emerald-300">${escapeHtml(copy.indonesiaBadge)}</span>`
 }
 
 function renderLinksHtml(company, copy) {
@@ -427,7 +514,10 @@ function render() {
             <div class="mt-1">${getStatusBadge(c, copy)}</div>
             ${notes ? `<p class="mt-2 text-xs leading-relaxed text-slate-400">${escapeHtml(notes)}</p>` : ''}
           </td>
-          <td class="px-4 py-4 text-xs font-medium text-chelsea-sky min-w-[130px]">${escapeHtml(c.region)}</td>
+          <td class="px-4 py-4 text-xs font-medium text-chelsea-sky min-w-[140px]">
+            <div>${escapeHtml(c.region)}</div>
+            ${renderIndonesiaBadge(c, copy)}
+          </td>
           <td class="px-4 py-4 min-w-[210px]">
             <div class="text-xs font-semibold text-white">${escapeHtml(copy.totalLabel)} ${escapeHtml(c.openRolesCount)} ${escapeHtml(copy.rolesUnit)}</div>
             <div class="mt-1.5 flex flex-wrap gap-1">${roleBadges || '<span class="text-xs text-slate-500">-</span>'}</div>
@@ -474,6 +564,7 @@ function render() {
               <div>
                 <p class="font-mono text-[11px] text-slate-400">#${rowNum} · ${escapeHtml(c.region)}</p>
                 <h2 class="mt-0.5 font-display text-base font-bold text-white">${escapeHtml(c.name)}</h2>
+                ${renderIndonesiaBadge(c, copy)}
               </div>
               ${getStatusBadge(c, copy)}
             </div>
@@ -536,6 +627,11 @@ el.regionFilter.addEventListener('change', (e) => {
   render()
 })
 
+el.indonesiaOnlyCheckbox.addEventListener('change', (e) => {
+  state.indonesiaOnly = Boolean(e.target.checked)
+  render()
+})
+
 el.roleGroupFilter.addEventListener('change', (e) => {
   state.roleGroup = e.target.value
   render()
@@ -549,10 +645,12 @@ el.statusFilter.addEventListener('change', (e) => {
 el.resetBtn.addEventListener('click', () => {
   state.search = ''
   state.region = 'ALL'
+  state.indonesiaOnly = false
   state.roleGroup = 'ALL'
   state.status = 'ALL'
   el.searchInput.value = ''
   el.regionFilter.value = 'ALL'
+  el.indonesiaOnlyCheckbox.checked = false
   el.roleGroupFilter.value = 'ALL'
   el.statusFilter.value = 'ALL'
   render()
@@ -561,14 +659,18 @@ el.resetBtn.addEventListener('click', () => {
 el.tableBody.addEventListener('click', handleBookmarkClick)
 el.mobileContainer.addEventListener('click', handleBookmarkClick)
 
-populateRegions()
+syncIndonesiaControlVisibility()
 renderLangSwitcher()
 applyStaticCopy()
 render()
 
-detectCountryLocale().then((resolved) => {
-  if (resolved !== state.lang) {
-    state.lang = resolved
+detectVisitorProfile().then(({ country, lang }) => {
+  const countryChanged = country !== state.visitorCountry
+  const langChanged = lang !== state.lang
+  state.visitorCountry = country
+  state.lang = lang
+  syncIndonesiaControlVisibility()
+  if (langChanged || countryChanged) {
     renderLangSwitcher()
     applyStaticCopy()
     render()

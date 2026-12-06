@@ -5,42 +5,23 @@
   "companies": [
     {
       "name": "10up (Fueled)",
-      "region": "Worldwide",
+      "region": "USA, LATAM, EMEA",
+      "hiringRegions": ["North America", "LATAM", "EMEA", "USA"],
+      "openToIndonesia": false,
       "website": "https://10up.com/",
       "careersUrl": "https://fueled.com/careers/",
       "openRolesCount": 9,
       "hasDevRoles": true,
-      "roleCategories": [
-        "it-eng",
-        "it-pm",
-        "design",
-        "marketing"
-      ],
+      "roleCategories": ["it-eng", "it-pm", "design", "marketing"],
       "roleGroups": {
-        "en": [
-          "Engineering (2)",
-          "Design / UX (4)",
-          "Growth / Strategy (2)",
-          "Project Management (1)"
-        ],
-        "id": [
-          "Engineering (2)",
-          "Desain / UX (4)",
-          "Growth / Strategi (2)",
-          "Manajemen Proyek (1)"
-        ]
+        "en": ["Engineering (2)", "Design / UX (4)", "Growth / Strategy (2)", "Project Management (1)"],
+        "id": ["Engineering (2)", "Desain / UX (4)", "Growth / Strategi (2)", "Manajemen Proyek (1)"]
       },
       "workPolicy": {
-        "en": "Remote-first (selected roles specify LATAM, EMEA, or US timezones)",
-        "id": "Remote-first (beberapa posisi mensyaratkan zona waktu LATAM, EMEA, atau AS)"
+        "en": "Remote — US, Americas, LATAM, or EMEA depending on role",
+        "id": "Remote — AS, Amerika, LATAM, atau EMEA sesuai posisi"
       },
-      "techAndDomain": [
-        "Enterprise WordPress",
-        "PHP",
-        "React.js",
-        "AWS / Azure",
-        "DevOps"
-      ],
+      "techAndDomain": ["Enterprise WordPress", "PHP", "React.js", "AWS / Azure", "DevOps"],
       "salaryInfo": {
         "en": "Paid in USD (contractor; range not listed)",
         "id": "Dibayar dalam USD (kontraktor; nominal tidak dicantumkan)"
@@ -52,40 +33,23 @@
     },
     {
       "name": "15Five",
-      "region": "Europe, Americas",
+      "region": "USA",
+      "hiringRegions": ["North America", "USA"],
+      "openToIndonesia": false,
       "website": "https://www.15five.com",
       "careersUrl": "https://jobs.lever.co/15five",
       "openRolesCount": 5,
       "hasDevRoles": true,
-      "roleCategories": [
-        "it-eng",
-        "it-data-qa",
-        "marketing"
-      ],
+      "roleCategories": ["it-eng", "it-data-qa", "marketing"],
       "roleGroups": {
-        "en": [
-          "Engineering (2)",
-          "Data Science (1)",
-          "Customer Support (1)",
-          "Marketing (1)"
-        ],
-        "id": [
-          "Engineering (2)",
-          "Data Science (1)",
-          "Dukungan Pelanggan (1)",
-          "Pemasaran (1)"
-        ]
+        "en": ["Engineering (2)", "Data Science (1)", "Customer Support (1)", "Marketing (1)"],
+        "id": ["Engineering (2)", "Data Science (1)", "Dukungan Pelanggan (1)", "Pemasaran (1)"]
       },
       "workPolicy": {
         "en": "US Remote (Full-Time Exempt)",
         "id": "Khusus Remote AS (Full-Time)"
       },
-      "techAndDomain": [
-        "HR Tech / Performance SaaS",
-        "AI Platform",
-        "DevOps",
-        "Python"
-      ],
+      "techAndDomain": ["HR Tech / Performance SaaS", "AI Platform", "DevOps", "Python"],
       "salaryInfo": {
         "en": "$98,000 – $195,000 USD/year",
         "id": "$98.000 – $195.000 USD/tahun"
@@ -97,7 +61,9 @@
     },
     {
       "name": "17hats",
-      "region": "Worldwide",
+      "region": "USA",
+      "hiringRegions": ["North America", "USA"],
+      "openToIndonesia": false,
       "website": "https://www.17hats.com/",
       "careersUrl": "https://wellfound.com/company/17hats",
       "openRolesCount": 0,
@@ -111,9 +77,7 @@
         "en": "Small US-based remote team",
         "id": "Tim remote kecil berbasis di AS"
       },
-      "techAndDomain": [
-        "CRM / Small Business SaaS"
-      ],
+      "techAndDomain": ["CRM / Small Business SaaS"],
       "salaryInfo": {
         "en": "Not listed",
         "id": "Tidak dicantumkan"
@@ -126,6 +90,8 @@
     {
       "name": "42 Technologies",
       "region": "Worldwide",
+      "hiringRegions": ["Worldwide"],
+      "openToIndonesia": true,
       "website": "https://www.42technologies.com/",
       "careersUrl": "https://wellfound.com/company/42",
       "openRolesCount": 0,
@@ -136,13 +102,10 @@
         "id": []
       },
       "workPolicy": {
-        "en": "Remote-first (YC-backed distributed team)",
-        "id": "Remote-first (tim terdistribusi, dukungan Y Combinator)"
+        "en": "Remote-first (YC-backed globally distributed team)",
+        "id": "Remote-first (tim terdistribusi global, dukungan Y Combinator)"
       },
-      "techAndDomain": [
-        "Retail Analytics",
-        "Data / BI SaaS"
-      ],
+      "techAndDomain": ["Retail Analytics", "Data / BI SaaS"],
       "salaryInfo": {
         "en": "Not listed",
         "id": "Tidak dicantumkan"
@@ -155,26 +118,22 @@
     {
       "name": "abiturma",
       "region": "Germany",
+      "hiringRegions": ["Europe", "Germany"],
+      "openToIndonesia": false,
       "website": "https://abiturma.de/",
       "careersUrl": "https://abiturma.de/jobs/kursleiterin",
       "openRolesCount": 1,
       "hasDevRoles": false,
       "roleCategories": [],
       "roleGroups": {
-        "en": [
-          "Teaching / Math Coaching (1)"
-        ],
-        "id": [
-          "Pengajar / Tutor Matematika (1)"
-        ]
+        "en": ["Teaching / Math Coaching (1)"],
+        "id": ["Pengajar / Tutor Matematika (1)"]
       },
       "workPolicy": {
         "en": "Germany (German-language instruction)",
         "id": "Jerman (pengajaran berbahasa Jerman)"
       },
-      "techAndDomain": [
-        "EdTech / Exam Prep"
-      ],
+      "techAndDomain": ["EdTech / Exam Prep"],
       "salaryInfo": {
         "en": "Not listed",
         "id": "Tidak dicantumkan"
@@ -186,34 +145,23 @@
     },
     {
       "name": "Ably",
-      "region": "Europe",
+      "region": "UK & Europe",
+      "hiringRegions": ["Europe", "UK"],
+      "openToIndonesia": false,
       "website": "https://ably.com/",
       "careersUrl": "https://job-boards.eu.greenhouse.io/ably30",
       "openRolesCount": 3,
       "hasDevRoles": true,
-      "roleCategories": [
-        "it-eng"
-      ],
+      "roleCategories": ["it-eng"],
       "roleGroups": {
-        "en": [
-          "Engineering (2)",
-          "Developer Experience (1)"
-        ],
-        "id": [
-          "Engineering (2)",
-          "Developer Experience (1)"
-        ]
+        "en": ["Engineering (2)", "Developer Experience (1)"],
+        "id": ["Engineering (2)", "Developer Experience (1)"]
       },
       "workPolicy": {
         "en": "London, UK (Remote) — hires across UK & Europe (2x/yr in-person meetups)",
         "id": "London, UK (Remote) — merekrut di wilayah Inggris & Eropa (pertemuan langsung 2x/tahun)"
       },
-      "techAndDomain": [
-        "Realtime Infrastructure",
-        "Distributed Systems",
-        "Pub/Sub",
-        "Go / Node.js / Ruby on Rails"
-      ],
+      "techAndDomain": ["Realtime Infrastructure", "Distributed Systems", "Pub/Sub", "Go / Node.js / Ruby on Rails"],
       "salaryInfo": {
         "en": "Not listed (EMI equity + GBP workstation/L&D perks)",
         "id": "Tidak dicantumkan (opsi saham EMI + tunjangan perangkat & belajar GBP)"
@@ -226,6 +174,8 @@
     {
       "name": "Abstract API",
       "region": "Worldwide",
+      "hiringRegions": ["Worldwide"],
+      "openToIndonesia": true,
       "website": "https://www.abstractapi.com",
       "careersUrl": "https://www.abstractapi.com",
       "openRolesCount": 0,
@@ -236,12 +186,10 @@
         "id": []
       },
       "workPolicy": {
-        "en": "Fully remote small team",
-        "id": "Tim inti kecil fully-remote"
+        "en": "Fully remote global team",
+        "id": "Tim inti kecil fully-remote global"
       },
-      "techAndDomain": [
-        "Developer APIs / SaaS"
-      ],
+      "techAndDomain": ["Developer APIs / SaaS"],
       "salaryInfo": {
         "en": "Not listed",
         "id": "Tidak dicantumkan"
@@ -253,47 +201,23 @@
     },
     {
       "name": "ACCT (Quality Digital)",
-      "region": "Worldwide",
+      "region": "Brazil",
+      "hiringRegions": ["LATAM", "Brazil"],
+      "openToIndonesia": false,
       "website": "https://qualitydigital.global/",
       "careersUrl": "https://qualitydigital.gupy.io/",
       "openRolesCount": 38,
       "hasDevRoles": true,
-      "roleCategories": [
-        "it-eng",
-        "it-data-qa",
-        "it-pm"
-      ],
+      "roleCategories": ["it-eng", "it-data-qa", "it-pm"],
       "roleGroups": {
-        "en": [
-          "Support & Infra (17)",
-          "Engineering (6)",
-          "Operations / PM (5)",
-          "Talent Pool (3)",
-          "Product (2)",
-          "HR / Apprentice (2)",
-          "QA / Data / Commercial (3)"
-        ],
-        "id": [
-          "Dukungan & Infra (17)",
-          "Engineering (6)",
-          "Operasional / PM (5)",
-          "Talent Pool (3)",
-          "Produk (2)",
-          "HR / Magang (2)",
-          "QA / Data / Komersial (3)"
-        ]
+        "en": ["Support & Infra (17)", "Engineering (6)", "Operations / PM (5)", "Talent Pool (3)", "Product (2)", "HR / Apprentice (2)", "QA / Data / Commercial (3)"],
+        "id": ["Dukungan & Infra (17)", "Engineering (6)", "Operasional / PM (5)", "Talent Pool (3)", "Produk (2)", "HR / Magang (2)", "QA / Data / Komersial (3)"]
       },
       "workPolicy": {
         "en": "Brazil (Remote within Brazil, Hybrid & On-site in Brazilian cities; Portuguese)",
         "id": "Brasil (Remote khusus Brasil, Hybrid & On-site di kota-kota Brasil; berbahasa Portugis)"
       },
-      "techAndDomain": [
-        "E-Commerce Consulting",
-        "VTEX",
-        "Python (FastAPI)",
-        "Golang",
-        "Node.js"
-      ],
+      "techAndDomain": ["E-Commerce Consulting", "VTEX", "Python (FastAPI)", "Golang", "Node.js"],
       "salaryInfo": {
         "en": "Not listed",
         "id": "Tidak dicantumkan"
@@ -305,33 +229,23 @@
     },
     {
       "name": "Acquia",
-      "region": "Worldwide",
+      "region": "USA, Japan",
+      "hiringRegions": ["North America", "Asia", "APAC", "USA", "Japan"],
+      "openToIndonesia": false,
       "website": "https://www.acquia.com/",
       "careersUrl": "https://job-boards.greenhouse.io/acquia",
       "openRolesCount": 3,
       "hasDevRoles": false,
-      "roleCategories": [
-        "it-eng"
-      ],
+      "roleCategories": ["it-eng"],
       "roleGroups": {
-        "en": [
-          "Solutions Engineering (1)",
-          "Sales / Account Management (2)"
-        ],
-        "id": [
-          "Solutions Engineering (1)",
-          "Penjualan / Account Management (2)"
-        ]
+        "en": ["Solutions Engineering (1)", "Sales / Account Management (2)"],
+        "id": ["Solutions Engineering (1)", "Penjualan / Account Management (2)"]
       },
       "workPolicy": {
         "en": "Remote — United States (Sales) & Japan (Solutions Engineering)",
         "id": "Remote — Amerika Serikat (Penjualan) & Jepang (Solutions Engineering)"
       },
-      "techAndDomain": [
-        "Digital Experience Platform",
-        "Drupal",
-        "Cloud SaaS"
-      ],
+      "techAndDomain": ["Digital Experience Platform", "Drupal", "Cloud SaaS"],
       "salaryInfo": {
         "en": "Not listed",
         "id": "Tidak dicantumkan"
@@ -343,38 +257,23 @@
     },
     {
       "name": "ActiveCampaign",
-      "region": "Dublin, Ireland; USA",
+      "region": "USA, Poland, Costa Rica, Brazil, Australia, Ireland, Mexico",
+      "hiringRegions": ["North America", "LATAM", "Europe", "APAC", "USA", "Poland", "Costa Rica", "Brazil", "Australia", "Ireland", "Mexico"],
+      "openToIndonesia": false,
       "website": "https://www.activecampaign.com/",
       "careersUrl": "https://jobs.lever.co/activecampaign",
       "openRolesCount": 8,
       "hasDevRoles": true,
-      "roleCategories": [
-        "it-eng",
-        "it-data-qa"
-      ],
+      "roleCategories": ["it-eng", "it-data-qa"],
       "roleGroups": {
-        "en": [
-          "Engineering & Tech Management (2)",
-          "Data Engineering (2)",
-          "Sales & Partner (3)",
-          "General Talent Pool (1)"
-        ],
-        "id": [
-          "Engineering & Manajemen Teknis (2)",
-          "Data Engineering (2)",
-          "Penjualan & Kemitraan (3)",
-          "Talent Pool Umum (1)"
-        ]
+        "en": ["Engineering & Tech Management (2)", "Data Engineering (2)", "Sales & Partner (3)", "General Talent Pool (1)"],
+        "id": ["Engineering & Manajemen Teknis (2)", "Data Engineering (2)", "Penjualan & Kemitraan (3)", "Talent Pool Umum (1)"]
       },
       "workPolicy": {
         "en": "Hub-based (Krakow, Heredia, Chicago, São Paulo, Australia, Ireland, Mexico, US)",
         "id": "Berbasis hub regional (Krakow, Heredia, Chicago, São Paulo, Australia, Irlandia, Meksiko, AS)"
       },
-      "techAndDomain": [
-        "Marketing Automation",
-        "AI Platform",
-        "Data Engineering"
-      ],
+      "techAndDomain": ["Marketing Automation", "AI Platform", "Data Engineering"],
       "salaryInfo": {
         "en": "184,000 – 451,000 PLN/yr (Krakow Eng); $46,808 – $64,361 USD/yr (US Sales)",
         "id": "184.000 – 451.000 PLN/tahun (Eng Krakow); $46.808 – $64.361 USD/tahun (Sales AS)"
@@ -387,41 +286,22 @@
     {
       "name": "Ad Hoc",
       "region": "USA",
+      "hiringRegions": ["North America", "USA"],
+      "openToIndonesia": false,
       "website": "https://adhoc.team/",
       "careersUrl": "https://adhoc.team/careers/jobs/",
       "openRolesCount": 12,
       "hasDevRoles": true,
-      "roleCategories": [
-        "it-eng",
-        "it-data-qa",
-        "it-pm",
-        "marketing"
-      ],
+      "roleCategories": ["it-eng", "it-data-qa", "it-pm", "marketing"],
       "roleGroups": {
-        "en": [
-          "Engineering & Cloud (8)",
-          "Data & AI (1)",
-          "Program Management (2)",
-          "Growth & Strategy (1)"
-        ],
-        "id": [
-          "Engineering & Cloud (8)",
-          "Data & AI (1)",
-          "Manajemen Program (2)",
-          "Growth & Strategi (1)"
-        ]
+        "en": ["Engineering & Cloud (8)", "Data & AI (1)", "Program Management (2)", "Growth & Strategy (1)"],
+        "id": ["Engineering & Cloud (8)", "Data & AI (1)", "Manajemen Program (2)", "Growth & Strategi (1)"]
       },
       "workPolicy": {
         "en": "US Remote (45+ US states & DC; federal digital services)",
         "id": "Khusus Remote AS (45+ negara bagian & DC; layanan digital pemerintah federal AS)"
       },
-      "techAndDomain": [
-        "GovTech",
-        "Java / Spring Boot",
-        "Drupal",
-        "Angular",
-        "AWS / Terraform"
-      ],
+      "techAndDomain": ["GovTech", "Java / Spring Boot", "Drupal", "Angular", "AWS / Terraform"],
       "salaryInfo": {
         "en": "$85,000 – $250,000 USD/year",
         "id": "$85.000 – $250.000 USD/tahun"
@@ -433,7 +313,9 @@
     },
     {
       "name": "Adaface",
-      "region": "Asia",
+      "region": "Singapore, India",
+      "hiringRegions": ["Asia", "Southeast Asia", "APAC", "Singapore", "India"],
+      "openToIndonesia": false,
       "website": "https://www.adaface.com",
       "careersUrl": "https://wellfound.com/company/adaface",
       "openRolesCount": 0,
@@ -444,12 +326,10 @@
         "id": []
       },
       "workPolicy": {
-        "en": "Asia-based remote team",
-        "id": "Tim remote berbasis di Asia"
+        "en": "Based in Singapore (HQ) & Bengaluru, India",
+        "id": "Berbasis di Singapura (kantor pusat) & Bengaluru, India"
       },
-      "techAndDomain": [
-        "HR Tech / Skills Assessment"
-      ],
+      "techAndDomain": ["HR Tech / Skills Assessment"],
       "salaryInfo": {
         "en": "Not listed",
         "id": "Tidak dicantumkan"
@@ -461,39 +341,23 @@
     },
     {
       "name": "AddStructure (Bazaarvoice)",
-      "region": "USA",
+      "region": "UK, India, Lithuania, France, Netherlands, Australia, USA",
+      "hiringRegions": ["Europe", "Asia", "APAC", "North America", "UK", "India", "Lithuania", "France", "Netherlands", "Australia", "USA"],
+      "openToIndonesia": false,
       "website": "https://www.bazaarvoice.com/",
       "careersUrl": "https://jobs.lever.co/bazaarvoice",
       "openRolesCount": 10,
       "hasDevRoles": true,
-      "roleCategories": [
-        "it-eng",
-        "it-data-qa"
-      ],
+      "roleCategories": ["it-eng", "it-data-qa"],
       "roleGroups": {
-        "en": [
-          "Engineering / DevOps / Security (3)",
-          "Client Services & Data (3)",
-          "Sales (3)",
-          "Finance (1)"
-        ],
-        "id": [
-          "Engineering / DevOps / Security (3)",
-          "Layanan Klien & Data (3)",
-          "Penjualan (3)",
-          "Keuangan (1)"
-        ]
+        "en": ["Engineering / DevOps / Security (3)", "Client Services & Data (3)", "Sales (3)", "Finance (1)"],
+        "id": ["Engineering / DevOps / Security (3)", "Layanan Klien & Data (3)", "Penjualan (3)", "Keuangan (1)"]
       },
       "workPolicy": {
         "en": "Hub-based (Belfast, Bengaluru, Vilnius, Austin / US Remote, Paris, Amsterdam, Sydney)",
         "id": "Berbasis hub kota (Belfast, Bengaluru, Vilnius, Austin / Remote AS, Paris, Amsterdam, Sydney)"
       },
-      "techAndDomain": [
-        "E-Commerce / UGC Platform",
-        "TypeScript",
-        "Python / Django",
-        "AWS / Terraform"
-      ],
+      "techAndDomain": ["E-Commerce / UGC Platform", "TypeScript", "Python / Django", "AWS / Terraform"],
       "salaryInfo": {
         "en": "Not listed",
         "id": "Tidak dicantumkan"
@@ -505,37 +369,23 @@
     },
     {
       "name": "AE Studio",
-      "region": "USA, BR",
+      "region": "USA, Brazil, UAE",
+      "hiringRegions": ["North America", "LATAM", "EMEA", "USA", "Brazil", "UAE"],
+      "openToIndonesia": false,
       "website": "https://ae.studio/",
       "careersUrl": "https://boards.greenhouse.io/aestudio",
       "openRolesCount": 8,
       "hasDevRoles": true,
-      "roleCategories": [
-        "it-eng",
-        "it-data-qa"
-      ],
+      "roleCategories": ["it-eng", "it-data-qa"],
       "roleGroups": {
-        "en": [
-          "AI / Data Science (4)",
-          "Engineering (2)",
-          "Legal & Ops (2)"
-        ],
-        "id": [
-          "AI / Data Science (4)",
-          "Engineering (2)",
-          "Legal & Operasional (2)"
-        ]
+        "en": ["AI / Data Science (4)", "Engineering (2)", "Legal & Ops (2)"],
+        "id": ["AI / Data Science (4)", "Engineering (2)", "Legal & Operasional (2)"]
       },
       "workPolicy": {
         "en": "US Remote / Los Angeles, Brazil Remote (Florianopolis), & UAE On-site (Curveglass)",
         "id": "Remote AS / Los Angeles, Remote Brasil (Florianopolis), & On-site UEA (Curveglass)"
       },
-      "techAndDomain": [
-        "AI Safety",
-        "Data Science",
-        "Full Stack (React / Next.js / TS)",
-        "Aviation SaaS"
-      ],
+      "techAndDomain": ["AI Safety", "Data Science", "Full Stack (React / Next.js / TS)", "Aviation SaaS"],
       "salaryInfo": {
         "en": "$75,000 – $300,000 USD/year",
         "id": "$75.000 – $300.000 USD/tahun"
@@ -547,39 +397,23 @@
     },
     {
       "name": "Aerolab",
-      "region": "Latin America",
+      "region": "Argentina",
+      "hiringRegions": ["LATAM", "Argentina"],
+      "openToIndonesia": false,
       "website": "https://aerolab.co/",
       "careersUrl": "https://aerolab.recruitee.com/",
       "openRolesCount": 3,
       "hasDevRoles": true,
-      "roleCategories": [
-        "it-eng",
-        "it-pm",
-        "design"
-      ],
+      "roleCategories": ["it-eng", "it-pm", "design"],
       "roleGroups": {
-        "en": [
-          "Engineering (1)",
-          "Design / UX (1)",
-          "Project Management (1)"
-        ],
-        "id": [
-          "Engineering (1)",
-          "Desain / UX (1)",
-          "Manajemen Proyek (1)"
-        ]
+        "en": ["Engineering (1)", "Design / UX (1)", "Project Management (1)"],
+        "id": ["Engineering (1)", "Desain / UX (1)", "Manajemen Proyek (1)"]
       },
       "workPolicy": {
         "en": "Remote from Argentina (Buenos Aires)",
         "id": "Remote dari Argentina (Buenos Aires)"
       },
-      "techAndDomain": [
-        "Digital Product Agency",
-        "TypeScript",
-        "React / Next.js",
-        "React Native",
-        "Node.js"
-      ],
+      "techAndDomain": ["Digital Product Agency", "TypeScript", "React / Next.js", "React Native", "Node.js"],
       "salaryInfo": {
         "en": "Not listed",
         "id": "Tidak dicantumkan"
@@ -592,30 +426,22 @@
     {
       "name": "Aerostrat",
       "region": "USA",
+      "hiringRegions": ["North America", "USA"],
+      "openToIndonesia": false,
       "website": "https://aerostratsoftware.com/",
       "careersUrl": "https://jobs.lever.co/aerostrat",
       "openRolesCount": 2,
       "hasDevRoles": true,
-      "roleCategories": [
-        "it-eng"
-      ],
+      "roleCategories": ["it-eng"],
       "roleGroups": {
-        "en": [
-          "Software Engineering (2)"
-        ],
-        "id": [
-          "Software Engineering (2)"
-        ]
+        "en": ["Software Engineering (2)"],
+        "id": ["Software Engineering (2)"]
       },
       "workPolicy": {
         "en": "Seattle, USA (Full-Time)",
         "id": "Seattle, AS (Full-Time)"
       },
-      "techAndDomain": [
-        "Aviation SaaS",
-        "C# / .NET",
-        "Go"
-      ],
+      "techAndDomain": ["Aviation SaaS", "C# / .NET", "Go"],
       "salaryInfo": {
         "en": "$140,000 – $200,000 USD/year",
         "id": "$140.000 – $200.000 USD/tahun"
@@ -627,7 +453,9 @@
     },
     {
       "name": "AgFlow",
-      "region": "Europe",
+      "region": "Switzerland",
+      "hiringRegions": ["Europe", "Switzerland"],
+      "openToIndonesia": false,
       "website": "https://www.agflowintelligence.com/",
       "careersUrl": "https://www.agflowintelligence.com/careers",
       "openRolesCount": 0,
@@ -641,10 +469,7 @@
         "en": "Geneva, Switzerland (selective inquiries)",
         "id": "Jenewa, Swiss (rekrutmen selektif)"
       },
-      "techAndDomain": [
-        "AgTech / Commodity Market Intelligence",
-        "Quantitative & Risk Data"
-      ],
+      "techAndDomain": ["AgTech / Commodity Market Intelligence", "Quantitative & Risk Data"],
       "salaryInfo": {
         "en": "Not listed",
         "id": "Tidak dicantumkan"
