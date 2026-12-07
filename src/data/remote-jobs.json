@@ -4041,19 +4041,24 @@
     {
       "name": "Chess",
       "region": "Worldwide",
-      "hiringRegions": "United States, Spain, Remote (USA, Canada, UK, Spain preferred)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Canada",
+        "Spain"
+      ],
       "openToIndonesia": false,
       "website": "https://www.chess.com/",
       "careersUrl": "https://www.chess.com/jobs",
       "openRolesCount": 9,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Data & Analytics",
-        "Design",
-        "Marketing & Growth",
-        "Product",
-        "Content & Media"
+        "it-eng",
+        "it-data-qa",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -4090,17 +4095,19 @@
     {
       "name": "Chroma (Chromatic)",
       "region": "Worldwide",
-      "hiringRegions": "North America, Europe",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "North America",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.chromatic.com/",
       "careersUrl": "https://jobs.ashbyhq.com/chromatic",
       "openRolesCount": 5,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Developer Experience",
-        "DevOps",
-        "Commercial"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -4134,17 +4141,24 @@
     {
       "name": "CircleCI",
       "region": "Worldwide",
-      "hiringRegions": "United States, Canada, United Kingdom, Mexico City, Japan",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Canada",
+        "Japan",
+        "Mexico"
+      ],
       "openToIndonesia": false,
       "website": "https://circleci.com/",
       "careersUrl": "https://job-boards.greenhouse.io/circleci",
       "openRolesCount": 14,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Support",
-        "Product & Design",
-        "GTM & Executive"
+        "it-eng",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -4180,16 +4194,19 @@
     {
       "name": "Circonus (Apica)",
       "region": "USA",
-      "hiringRegions": "India (Bangalore), United States, Sweden, UK",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Sweden",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://www.apica.io/",
       "careersUrl": "https://www.apica.io/careers/",
       "openRolesCount": 5,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Sales",
-        "Finance"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -4225,14 +4242,17 @@
     {
       "name": "CivicActions",
       "region": "Worldwide",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://civicactions.com/",
       "careersUrl": "https://job-boards.greenhouse.io/civicactions",
       "openRolesCount": 1,
       "hasDevRoles": false,
       "roleCategories": [
-        "Business Development"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -4264,19 +4284,19 @@
     {
       "name": "Civo",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (GLOBAL for 7 roles), India (1 role)",
+      "hiringRegions": [
+        "Worldwide",
+        "India"
+      ],
       "openToIndonesia": true,
       "website": "https://www.civo.com",
       "careersUrl": "https://careers.civo.com/jobs",
       "openRolesCount": 8,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "AI / ML",
-        "Infrastructure",
-        "Solutions Engineering",
-        "Product Management",
-        "Sales"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -4313,18 +4333,18 @@
     {
       "name": "Clevertech (Lumenalta)",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (work from anywhere)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://lumenalta.com/",
       "careersUrl": "https://lumenalta.com/remote-jobs",
       "openRolesCount": 9,
       "hasDevRoles": true,
       "roleCategories": [
-        "AI / ML",
-        "Data Engineering",
-        "QA",
-        "Security",
-        "Product Delivery"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -4361,18 +4381,27 @@
     {
       "name": "ClickUp",
       "region": "Worldwide",
-      "hiringRegions": "United States, Ireland, Poland, Australia, Philippines, UK, Czechia, Canada",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Canada",
+        "Poland",
+        "Ireland",
+        "Czechia",
+        "Australia",
+        "Philippines"
+      ],
       "openToIndonesia": false,
       "website": "https://clickup.com/",
       "careersUrl": "https://jobs.ashbyhq.com/clickup",
       "openRolesCount": 51,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "AI / ML",
-        "Product Management",
-        "Customer Success",
-        "Sales & Marketing"
+        "it-eng",
+        "it-data-qa",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -4407,7 +4436,9 @@
     {
       "name": "Clootrack",
       "region": "India",
-      "hiringRegions": "India, Remote",
+      "hiringRegions": [
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://www.clootrack.com/",
       "careersUrl": "https://www.clootrack.com/careers",
@@ -4439,15 +4470,19 @@
     {
       "name": "Close",
       "region": "Worldwide",
-      "hiringRegions": "USA Only (100% Remote)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://close.com",
       "careersUrl": "https://jobs.ashbyhq.com/close",
       "openRolesCount": 3,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Data & Analytics"
+        "it-eng",
+        "it-data-qa",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -4481,7 +4516,10 @@
     {
       "name": "CloudApp (Zight)",
       "region": "North America",
-      "hiringRegions": "United States / North America",
+      "hiringRegions": [
+        "North America",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://zight.com/",
       "careersUrl": "https://www.linkedin.com/company/zightapp/jobs",
@@ -4513,17 +4551,18 @@
     {
       "name": "Coalition Technologies",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://coalitiontechnologies.com/",
       "careersUrl": "https://coalitiontechnologies.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Marketing & SEO",
-        "Design",
-        "Operations"
+        "it-eng",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -4558,16 +4597,19 @@
     {
       "name": "Codea IT",
       "region": "Worldwide",
-      "hiringRegions": "LATAM (Latin America)",
+      "hiringRegions": [
+        "Worldwide",
+        "LATAM",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.codeait.com",
       "careersUrl": "https://www.codeait.com/sitemap.xml",
       "openRolesCount": 7,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Data & Analytics",
-        "Sales"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -4603,7 +4645,10 @@
     {
       "name": "CodePen",
       "region": "Worldwide",
-      "hiringRegions": "United States / Remote",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://codepen.io",
       "careersUrl": "https://codepen.io/jobs",
@@ -4635,18 +4680,23 @@
     {
       "name": "CodeSandbox (Together AI)",
       "region": "Worldwide",
-      "hiringRegions": "United States (SF/NYC), Netherlands (Amsterdam), UK (London), India, Singapore",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Netherlands",
+        "India",
+        "Singapore"
+      ],
       "openToIndonesia": false,
       "website": "https://codesandbox.io",
       "careersUrl": "https://job-boards.greenhouse.io/togetherai",
       "openRolesCount": 82,
       "hasDevRoles": true,
       "roleCategories": [
-        "AI Infrastructure",
-        "Engineering",
-        "Product Management",
-        "Operations",
-        "Support"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -4680,17 +4730,21 @@
     {
       "name": "Codeship (CloudBees)",
       "region": "Worldwide",
-      "hiringRegions": "United States, United Kingdom, India (Chennai), Singapore",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "India",
+        "Singapore"
+      ],
       "openToIndonesia": false,
       "website": "https://www.cloudbees.com/",
       "careersUrl": "https://jobs.ashbyhq.com/cloudbees",
       "openRolesCount": 23,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Product",
-        "Sales",
-        "Customer Success"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -4722,15 +4776,16 @@
     {
       "name": "Cofense",
       "region": "USA",
-      "hiringRegions": "United States (Remote), United Kingdom (Remote)",
+      "hiringRegions": [
+        "USA",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://cofense.com",
       "careersUrl": "https://recruiting.ultipro.com/PHI1008PMINC/JobBoard/2bfae9ff-dc34-4867-b871-a579eae69b54/?q=&o=postedDateDesc",
       "openRolesCount": 3,
       "hasDevRoles": false,
-      "roleCategories": [
-        "Sales"
-      ],
+      "roleCategories": [],
       "roleGroups": {
         "en": [
           "Sales (3: Account Executive Americas [Remote US] x2, Account Executive EMEA [UK Remote])"
@@ -4759,18 +4814,19 @@
     {
       "name": "Coingape",
       "region": "India",
-      "hiringRegions": "India (Hybrid Preferred)",
+      "hiringRegions": [
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://coingape.com/",
       "careersUrl": "https://coingape.com/careers/",
       "openRolesCount": 34,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Product & Design",
-        "Editorial & Content",
-        "Sales & Marketing",
-        "Video"
+        "it-eng",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -4805,15 +4861,16 @@
     {
       "name": "Collabora",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (Remote / Anywhere)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.collabora.com/",
       "careersUrl": "https://jobs.lever.co/collabora",
       "openRolesCount": 2,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Embedded Systems"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -4846,7 +4903,10 @@
     {
       "name": "Compucorp (Compuco)",
       "region": "Worldwide",
-      "hiringRegions": "UK / Distributed",
+      "hiringRegions": [
+        "Worldwide",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://www.compuco.io/",
       "careersUrl": "https://apply.workable.com/compuco/",
@@ -4879,15 +4939,17 @@
     {
       "name": "Connexa",
       "region": "Worldwide",
-      "hiringRegions": "United States (Comfort, Texas)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.connexa.com/",
       "careersUrl": "https://www.connexa.com/apply",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Operations",
-        "Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -4918,18 +4980,24 @@
     {
       "name": "ConsenSys",
       "region": "Worldwide",
-      "hiringRegions": "United States, Europe / EMEA, LATAM, Canada, APAC (limited)",
+      "hiringRegions": [
+        "Worldwide",
+        "APAC",
+        "EMEA",
+        "Europe",
+        "LATAM",
+        "USA",
+        "Canada"
+      ],
       "openToIndonesia": false,
       "website": "https://consensys.com/",
       "careersUrl": "https://consensys.com/careers",
       "openRolesCount": 14,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Security",
-        "Product & Design",
-        "Risk & Compliance",
-        "Client Relations"
+        "it-eng",
+        "it-pm",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -4963,7 +5031,9 @@
     {
       "name": "Consumer Financial Protection Bureau",
       "region": "USA",
-      "hiringRegions": "United States (U.S. Citizens Only)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.consumerfinance.gov",
       "careersUrl": "https://www.consumerfinance.gov/about-us/careers/",
@@ -4994,15 +5064,16 @@
     {
       "name": "Continu",
       "region": "USA",
-      "hiringRegions": "New York City, USA (Hybrid)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.continu.com/",
       "careersUrl": "https://careers.continu.com/",
       "openRolesCount": 3,
       "hasDevRoles": false,
       "roleCategories": [
-        "Customer Success",
-        "Sales"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -5034,7 +5105,9 @@
     {
       "name": "Convert",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (15+ countries, Holacracy)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.convert.com",
       "careersUrl": "https://convert.recruit.charliehr.com/careers",
@@ -5067,7 +5140,9 @@
     {
       "name": "Coodesh",
       "region": "Brazil",
-      "hiringRegions": "Brazil",
+      "hiringRegions": [
+        "Brazil"
+      ],
       "openToIndonesia": false,
       "website": "https://coodesh.com/",
       "careersUrl": "https://coodesh.com/jobs",
@@ -5098,18 +5173,20 @@
     {
       "name": "Core-Apps (Momentive Software)",
       "region": "USA",
-      "hiringRegions": "United States (Remote US Only), India (Pune), Philippines (Cebu)",
+      "hiringRegions": [
+        "USA",
+        "India",
+        "Philippines"
+      ],
       "openToIndonesia": false,
       "website": "https://momentivesoftware.com/products/core-apps/",
       "careersUrl": "https://communitybrands.wd1.myworkdayjobs.com/Momentive_External_Careers",
       "openRolesCount": 28,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Data & Analytics",
-        "Support",
-        "Product Management",
-        "Customer Success"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -5143,14 +5220,16 @@
     {
       "name": "Corgibytes",
       "region": "USA East Coast",
-      "hiringRegions": "United States (W2, Eastern Time Zone)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://corgibytes.com",
       "careersUrl": "https://corgibytes.com/careers/",
       "openRolesCount": 1,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -5185,18 +5264,27 @@
     {
       "name": "Coursera",
       "region": "USA, Canada",
-      "hiringRegions": "United States, Canada, Ireland, UK, Singapore, India, Brazil, Mexico, UAE, Korea, Japan",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Canada",
+        "Ireland",
+        "India",
+        "Singapore",
+        "Japan",
+        "South Korea",
+        "Brazil",
+        "Mexico",
+        "UAE"
+      ],
       "openToIndonesia": false,
       "website": "https://www.coursera.org/",
       "careersUrl": "https://job-boards.greenhouse.io/coursera",
       "openRolesCount": 32,
       "hasDevRoles": true,
       "roleCategories": [
-        "Sales & Account Management",
-        "Customer Success",
-        "Content",
-        "Operations",
-        "Legal"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -5227,18 +5315,21 @@
     {
       "name": "Customer.io",
       "region": "Worldwide",
-      "hiringRegions": "Americas Remote, EMEA Remote",
+      "hiringRegions": [
+        "Worldwide",
+        "EMEA",
+        "North America"
+      ],
       "openToIndonesia": false,
       "website": "https://customer.io/",
       "careersUrl": "https://job-boards.greenhouse.io/customerio",
       "openRolesCount": 20,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Product Management",
-        "Design",
-        "Sales & Account Management",
-        "Finance"
+        "it-eng",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -5271,17 +5362,15 @@
     {
       "name": "CVS Health",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.cvshealth.com/",
       "careersUrl": "https://jobs.cvshealth.com/us/en/home",
       "openRolesCount": 0,
       "hasDevRoles": false,
-      "roleCategories": [
-        "Healthcare",
-        "Technology",
-        "Retail Operations"
-      ],
+      "roleCategories": [],
       "roleGroups": {
         "en": [
           "US Corporate, Pharmacy, and Health Technology Roles (Phenom dynamic portal)"
@@ -5311,18 +5400,28 @@
     {
       "name": "CWT (Amex GBT)",
       "region": "Worldwide",
-      "hiringRegions": "United States, India, UK, Canada, Mexico, Philippines, Europe, LATAM, Australia, Singapore, Hong Kong",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "LATAM",
+        "USA",
+        "UK",
+        "Canada",
+        "Australia",
+        "India",
+        "Singapore",
+        "Philippines",
+        "Hong Kong",
+        "Mexico"
+      ],
       "openToIndonesia": false,
       "website": "https://www.mycwt.com/",
       "careersUrl": "https://travelhrportal.wd1.myworkdayjobs.com/Jobs",
       "openRolesCount": 224,
       "hasDevRoles": true,
       "roleCategories": [
-        "Travel Operations",
-        "Engineering",
-        "Finance",
-        "Sales & Marketing",
-        "HR"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -5353,7 +5452,9 @@
     {
       "name": "DappRadar",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide / Distributed",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": false,
       "website": "https://dappradar.com/",
       "careersUrl": "https://dappradar.com/careers",
@@ -5385,18 +5486,21 @@
     {
       "name": "Dashlane",
       "region": "Worldwide",
-      "hiringRegions": "United States (New York), France (Paris), Portugal (Lisbon)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "France",
+        "Portugal"
+      ],
       "openToIndonesia": false,
       "website": "https://www.dashlane.com/",
       "careersUrl": "https://job-boards.greenhouse.io/dashlane",
       "openRolesCount": 16,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Security",
-        "Design",
-        "Sales & Customer Success",
-        "Finance"
+        "it-eng",
+        "it-pm",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -5429,15 +5533,17 @@
     {
       "name": "Data Science Dojo",
       "region": "Worldwide",
-      "hiringRegions": "Pakistan (Remote - Pacific Time)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": false,
       "website": "https://datasciencedojo.com/",
       "careersUrl": "https://datasciencedojo.com/about/careers/",
       "openRolesCount": 2,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Marketing"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -5470,18 +5576,24 @@
     {
       "name": "DataCamp",
       "region": "Europe or comparable timezone",
-      "hiringRegions": "Belgium, Portugal, United Kingdom, United States, Dubai",
+      "hiringRegions": [
+        "Europe",
+        "USA",
+        "UK",
+        "Portugal",
+        "Belgium",
+        "UAE"
+      ],
       "openToIndonesia": false,
       "website": "https://www.datacamp.com/",
       "careersUrl": "https://job-boards.greenhouse.io/datacamp",
       "openRolesCount": 40,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "AI / ML",
-        "Curriculum & Content",
-        "Sales & Customer Success",
-        "Legal"
+        "it-eng",
+        "it-data-qa",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -5515,7 +5627,11 @@
     {
       "name": "DealDash",
       "region": "Worldwide",
-      "hiringRegions": "USA / Europe",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.dealdash.com/",
       "careersUrl": "https://www.dealdash.com/careers",
@@ -5546,17 +5662,24 @@
     {
       "name": "Delighted (Qualtrics)",
       "region": "Worldwide",
-      "hiringRegions": "United States, Australia, Singapore, Europe (UK/Ireland/Poland)",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "USA",
+        "UK",
+        "Poland",
+        "Ireland",
+        "Australia",
+        "Singapore"
+      ],
       "openToIndonesia": false,
       "website": "https://www.qualtrics.com/delighted/",
       "careersUrl": "https://www.qualtrics.com/careers/us/en",
       "openRolesCount": 199,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Product",
-        "Sales",
-        "Customer Success"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -5587,7 +5710,10 @@
     {
       "name": "Deskpass",
       "region": "Worldwide",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.deskpass.com",
       "careersUrl": "https://jobs.deskpass.com/",
@@ -5619,17 +5745,18 @@
     {
       "name": "Dgraph (Istari Digital)",
       "region": "Americas",
-      "hiringRegions": "United States (Anywhere - US, Dayton OH, DMV)",
+      "hiringRegions": [
+        "Worldwide",
+        "North America",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.hypermode.com/",
       "careersUrl": "https://www.istaridigital.com/careers",
       "openRolesCount": 6,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Security",
-        "Sales",
-        "Partnerships"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -5663,18 +5790,21 @@
     {
       "name": "DigitalOcean",
       "region": "Worldwide",
-      "hiringRegions": "United States, India (Bengaluru/Hyderabad), Pakistan (Karachi), Mexico City",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "India",
+        "Mexico"
+      ],
       "openToIndonesia": false,
       "website": "https://www.digitalocean.com/",
       "careersUrl": "https://job-boards.greenhouse.io/digitalocean98",
       "openRolesCount": 114,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Cloud Infrastructure",
-        "Product Management",
-        "Sales & Marketing",
-        "Support"
+        "it-eng",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -5706,18 +5836,19 @@
     {
       "name": "Discord",
       "region": "USA",
-      "hiringRegions": "United States (SF Bay Area / US Remote), Portugal (Lisbon)",
+      "hiringRegions": [
+        "USA",
+        "Portugal"
+      ],
       "openToIndonesia": false,
       "website": "https://discord.com/",
       "careersUrl": "https://job-boards.greenhouse.io/discord",
       "openRolesCount": 32,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Data & Analytics",
-        "Design",
-        "Legal & Policy",
-        "Sales"
+        "it-eng",
+        "it-data-qa",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -5750,7 +5881,9 @@
     {
       "name": "Discourse",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.discourse.org/",
       "careersUrl": "https://www.discourse.org/jobs",
@@ -5783,7 +5916,9 @@
     {
       "name": "DNSimple",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://dnsimple.com/",
       "careersUrl": "https://apply.workable.com/dnsimple/",
@@ -5815,18 +5950,21 @@
     {
       "name": "Docker",
       "region": "USA",
-      "hiringRegions": "United States, Canada, United Kingdom, Australia",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Canada",
+        "Australia"
+      ],
       "openToIndonesia": false,
       "website": "https://www.docker.com",
       "careersUrl": "https://jobs.ashbyhq.com/docker",
       "openRolesCount": 45,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Security",
-        "Developer Experience",
-        "Product & Solutions",
-        "Sales"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -5861,14 +5999,16 @@
     {
       "name": "Doist (Todoist)",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (100% Remote Async)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://doist.com",
       "careersUrl": "https://www.todoist.com/careers",
       "openRolesCount": 1,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -5900,17 +6040,24 @@
     {
       "name": "DroneDeploy (Procore)",
       "region": "Worldwide",
-      "hiringRegions": "United States, Canada, UK / Ireland, Australia, UAE (Dubai), India",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Canada",
+        "Ireland",
+        "Australia",
+        "India",
+        "UAE"
+      ],
       "openToIndonesia": false,
       "website": "https://www.dronedeploy.com/",
       "careersUrl": "https://careers.procore.com/jobs/search",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Engineering",
-        "Product",
-        "Sales",
-        "Customer Success"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -5942,18 +6089,26 @@
     {
       "name": "Dropbox",
       "region": "Worldwide",
-      "hiringRegions": "United States, Canada, Mexico, Poland, Australia, Singapore, Ireland",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "Canada",
+        "Poland",
+        "Ireland",
+        "Australia",
+        "Singapore",
+        "Mexico"
+      ],
       "openToIndonesia": false,
       "website": "https://www.dropbox.com/",
       "careersUrl": "https://boards.greenhouse.io/dropbox",
       "openRolesCount": 78,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Security",
-        "Product & Design",
-        "Marketing",
-        "Customer Success"
+        "it-eng",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -5986,7 +6141,9 @@
     {
       "name": "EatStreet",
       "region": "USA",
-      "hiringRegions": "United States (Wisconsin)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://eatstreet.com/",
       "careersUrl": "https://eatstreet.com/careers",
@@ -6017,17 +6174,18 @@
     {
       "name": "EBSCO Information Services",
       "region": "USA",
-      "hiringRegions": "United States, United Kingdom (Didcot)",
+      "hiringRegions": [
+        "USA",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://www.ebsco.com",
       "careersUrl": "https://careers-ebscoind.icims.com/jobs/search",
       "openRolesCount": 9,
       "hasDevRoles": false,
       "roleCategories": [
-        "Marketing & Content",
-        "Sales Support",
-        "Library Operations",
-        "Administration"
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -6060,7 +6218,11 @@
     {
       "name": "Edgar (MeetEdgar)",
       "region": "USA, Canada",
-      "hiringRegions": "Worldwide (SureSwift Capital)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "Canada"
+      ],
       "openToIndonesia": true,
       "website": "https://meetedgar.com/",
       "careersUrl": "https://meetedgar.com/careers",
@@ -6091,7 +6253,11 @@
     {
       "name": "Edify",
       "region": "Worldwide",
-      "hiringRegions": "Costa Rica / Remote Americas",
+      "hiringRegions": [
+        "Worldwide",
+        "North America",
+        "Costa Rica"
+      ],
       "openToIndonesia": false,
       "website": "https://edify.cr/",
       "careersUrl": "https://edify.cr/careers/open-positions/",
@@ -6124,7 +6290,9 @@
     {
       "name": "Emsisoft",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (location-independent)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.emsisoft.com/en/",
       "careersUrl": "https://www.emsisoft.com/en/careers/",
@@ -6156,7 +6324,9 @@
     {
       "name": "Enjoei",
       "region": "Brazil",
-      "hiringRegions": "Brazil",
+      "hiringRegions": [
+        "Brazil"
+      ],
       "openToIndonesia": false,
       "website": "https://www.enjoei.com.br/",
       "careersUrl": "https://enjoei.gupy.io/",
@@ -6188,17 +6358,22 @@
     {
       "name": "Envato",
       "region": "Worldwide",
-      "hiringRegions": "Australia & New Zealand, Mexico",
+      "hiringRegions": [
+        "Worldwide",
+        "Australia",
+        "New Zealand",
+        "Mexico"
+      ],
       "openToIndonesia": false,
       "website": "https://elements.envato.com/",
       "careersUrl": "https://jobs.lever.co/envato-2/",
       "openRolesCount": 8,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Product Management",
-        "Design",
-        "Content & Marketing"
+        "it-eng",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -6231,18 +6406,22 @@
     {
       "name": "Envoy",
       "region": "USA, Canada, Colombia",
-      "hiringRegions": "United States (San Francisco, Denver, Austin), United Kingdom (London)",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Canada",
+        "Colombia"
+      ],
       "openToIndonesia": false,
       "website": "https://envoy.com/",
       "careersUrl": "https://jobs.ashbyhq.com/envoy",
       "openRolesCount": 21,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Security",
-        "Product Management",
-        "Design",
-        "Sales & Customer Success"
+        "it-eng",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -6275,18 +6454,22 @@
     {
       "name": "Epic Games",
       "region": "Worldwide",
-      "hiringRegions": "United States, Canada, Brazil (Porto Alegre), United Kingdom (London)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Canada",
+        "Brazil"
+      ],
       "openToIndonesia": false,
       "website": "https://www.epicgames.com/",
       "careersUrl": "https://job-boards.greenhouse.io/epicgames",
       "openRolesCount": 119,
       "hasDevRoles": true,
       "roleCategories": [
-        "Game Engineering",
-        "Graphics & Engine",
-        "Art & Design",
-        "Production",
-        "Operations"
+        "it-eng",
+        "it-pm",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -6318,16 +6501,17 @@
     {
       "name": "Episource (Optum)",
       "region": "USA",
-      "hiringRegions": "United States, India",
+      "hiringRegions": [
+        "USA",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://business.optum.com/en/operations-technology/risk-adjustment.html",
       "careersUrl": "https://www.optum.com/en/careers.html",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Healthcare Technology",
-        "Clinical Operations",
-        "Data & Analytics"
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -6358,18 +6542,21 @@
     {
       "name": "Equal Experts Portugal",
       "region": "Europe",
-      "hiringRegions": "South Africa, India, Australia",
+      "hiringRegions": [
+        "Europe",
+        "Australia",
+        "India",
+        "South Africa"
+      ],
       "openToIndonesia": false,
       "website": "https://www.equalexperts.com/",
       "careersUrl": "https://job-boards.greenhouse.io/equalexperts",
       "openRolesCount": 17,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Data & AI",
-        "DevOps",
-        "QA",
-        "Product & Delivery"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -6404,15 +6591,15 @@
     {
       "name": "Ergeon",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.ergeon.com/",
       "careersUrl": "https://job-boards.greenhouse.io/ergeon",
       "openRolesCount": 1,
       "hasDevRoles": false,
-      "roleCategories": [
-        "Account Management"
-      ],
+      "roleCategories": [],
       "roleGroups": {
         "en": [
           "Operations / Client Services (1: Account Manager [Remote Worldwide])"
@@ -6441,7 +6628,10 @@
     {
       "name": "Etch",
       "region": "UK, Europe",
-      "hiringRegions": "United Kingdom (Remote UK)",
+      "hiringRegions": [
+        "Europe",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://etch.co",
       "careersUrl": "https://etch.co/jobs",
@@ -6474,18 +6664,24 @@
     {
       "name": "Etsy",
       "region": "Worldwide",
-      "hiringRegions": "United States (Brooklyn), United Kingdom, Ireland (Dublin), Canada (Toronto), Mexico, India",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Canada",
+        "Ireland",
+        "India",
+        "Mexico"
+      ],
       "openToIndonesia": false,
       "website": "https://www.etsy.com/",
       "careersUrl": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers",
       "openRolesCount": 61,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Product Management",
-        "Design",
-        "Trust & Safety",
-        "Legal & HR"
+        "it-eng",
+        "it-pm",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -6516,7 +6712,9 @@
     {
       "name": "EVELO",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://evelo.com",
       "careersUrl": "https://evelo.com/careers",
@@ -6547,7 +6745,10 @@
     {
       "name": "Evil Martians",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (requires 3h daily US Pacific overlap)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": true,
       "website": "https://evilmartians.com/",
       "careersUrl": "https://evilmartians.com/careers",
@@ -6580,7 +6781,9 @@
     {
       "name": "Evrone",
       "region": "Worldwide",
-      "hiringRegions": "Russia / Distributed",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": false,
       "website": "https://evrone.com/",
       "careersUrl": "https://jobs.evrone.com/",
@@ -6614,14 +6817,18 @@
     {
       "name": "Eyeo (Adblock Plus)",
       "region": "Worldwide",
-      "hiringRegions": "Hong Kong / Taiwan",
+      "hiringRegions": [
+        "Worldwide",
+        "Taiwan",
+        "Hong Kong"
+      ],
       "openToIndonesia": false,
       "website": "https://eyeo.com/",
       "careersUrl": "https://job-boards.greenhouse.io/eyeo",
       "openRolesCount": 1,
       "hasDevRoles": false,
       "roleCategories": [
-        "Customer Support"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -6651,17 +6858,19 @@
     {
       "name": "FactorialHR",
       "region": "Worldwide",
-      "hiringRegions": "Spain (Barcelona), Europe, Americas",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "North America",
+        "Spain"
+      ],
       "openToIndonesia": false,
       "website": "https://factorial.com/",
       "careersUrl": "https://careers.factorial.com/",
       "openRolesCount": 13,
       "hasDevRoles": false,
       "roleCategories": [
-        "Sales",
-        "Account Management",
-        "Marketing & SEO",
-        "Customer Experience"
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -6692,15 +6901,17 @@
     {
       "name": "Fairwinds",
       "region": "North America",
-      "hiringRegions": "North America / United States",
+      "hiringRegions": [
+        "North America",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.fairwinds.com",
       "careersUrl": "https://www.fairwinds.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Kubernetes Engineering",
-        "Cloud Infrastructure"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [],
@@ -6727,7 +6938,10 @@
     {
       "name": "Faithlife (Logos)",
       "region": "USA, Mexico",
-      "hiringRegions": "United States, Mexico",
+      "hiringRegions": [
+        "USA",
+        "Mexico"
+      ],
       "openToIndonesia": false,
       "website": "https://www.logos.com/",
       "careersUrl": "https://www.logos.com/careers",
@@ -6759,17 +6973,22 @@
     {
       "name": "Fastly",
       "region": "Worldwide",
-      "hiringRegions": "United States, United Kingdom, Singapore, France, Australia",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "France",
+        "Australia",
+        "Singapore"
+      ],
       "openToIndonesia": false,
       "website": "https://www.fastly.com/",
       "careersUrl": "https://job-boards.greenhouse.io/fastly",
       "openRolesCount": 49,
       "hasDevRoles": true,
       "roleCategories": [
-        "Edge Cloud Engineering",
-        "Security",
-        "Product Management",
-        "Sales"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -6803,7 +7022,9 @@
     {
       "name": "Fetlife",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://fetlife.com/",
       "careersUrl": "https://fetlife.com/jobs",
@@ -6836,18 +7057,24 @@
     {
       "name": "FFW Agency (JAKALA)",
       "region": "Worldwide",
-      "hiringRegions": "Europe (Spain, Germany, Latvia, UK, Bulgaria, Denmark), USA",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "USA",
+        "UK",
+        "Germany",
+        "Spain",
+        "Denmark"
+      ],
       "openToIndonesia": false,
       "website": "https://www.jakala.com/",
       "careersUrl": "https://careers.jakala.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "IT & Information Systems",
-        "Design",
-        "Cyber Security",
-        "Data & Analytics",
-        "Consulting"
+        "it-eng",
+        "it-data-qa",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -6879,17 +7106,19 @@
     {
       "name": "Findify (Maropost)",
       "region": "UTC+2 +- 2",
-      "hiringRegions": "India (Mohali), Canada, Australia",
+      "hiringRegions": [
+        "Canada",
+        "Australia",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://maropost.com/products/merchandising-cloud",
       "careersUrl": "https://www.maropost.com/careers/positions",
       "openRolesCount": 10,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Sales",
-        "Customer Success",
-        "Finance"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -6924,18 +7153,22 @@
     {
       "name": "FingerprintJS (Fingerprint)",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (all-remote from almost any country; Design Engineer: US/EMEA preferred but not required)",
+      "hiringRegions": [
+        "Worldwide",
+        "EMEA",
+        "USA"
+      ],
       "openToIndonesia": true,
       "website": "https://fingerprint.com/",
       "careersUrl": "https://fingerprint.com/careers/jobs/",
       "openRolesCount": 17,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Design Engineering",
-        "Infrastructure / SRE",
-        "Data & Analytics",
-        "Product & GTM"
+        "it-eng",
+        "it-data-qa",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -6971,17 +7204,18 @@
     {
       "name": "Fire Engine Red (Carnegie)",
       "region": "Worldwide",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.carnegiehighered.com/",
       "careersUrl": "https://www.carnegiehighered.com/about/careers/",
       "openRolesCount": 8,
       "hasDevRoles": false,
       "roleCategories": [
-        "Digital Strategy",
-        "Marketing & SEO",
-        "CRM Consulting",
-        "Project Management"
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -7012,16 +7246,16 @@
     {
       "name": "FivexL",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (requires B2+ English)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://fivexl.io",
       "careersUrl": "https://fivexl.io/career/",
       "openRolesCount": 1,
       "hasDevRoles": true,
       "roleCategories": [
-        "Cloud Infrastructure",
-        "DevOps",
-        "AWS Solutions Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -7054,17 +7288,20 @@
     {
       "name": "Flexera",
       "region": "USA",
-      "hiringRegions": "United States, United Kingdom, Europe, India (Bengaluru)",
+      "hiringRegions": [
+        "Europe",
+        "USA",
+        "UK",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://www.flexera.com/",
       "careersUrl": "https://flexerasoftware.wd1.myworkdayjobs.com/FlexeraSoftware",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Enterprise IT Engineering",
-        "Product Management",
-        "Sales",
-        "Customer Success"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -7095,16 +7332,18 @@
     {
       "name": "Flip",
       "region": "Indonesia",
-      "hiringRegions": "Indonesia",
+      "hiringRegions": [
+        "Indonesia"
+      ],
       "openToIndonesia": true,
       "website": "https://flip.id",
       "careersUrl": "https://career.flip.id/jobs",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Backend Engineering",
-        "Mobile Engineering",
-        "Product & Data"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -7135,16 +7374,16 @@
     {
       "name": "Flowing (Claranet Italy)",
       "region": "Italy",
-      "hiringRegions": "Italy",
+      "hiringRegions": [
+        "Italy"
+      ],
       "openToIndonesia": false,
       "website": "https://www.claranet.com/it/",
       "careersUrl": "https://www.claranet.com/it/lavora-con-noi/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Software Engineering",
-        "Cloud Operations",
-        "Consulting"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -7175,16 +7414,17 @@
     {
       "name": "Fly.io",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://fly.io",
       "careersUrl": "https://fly.io/jobs/",
       "openRolesCount": 3,
       "hasDevRoles": true,
       "roleCategories": [
-        "Platform Security",
-        "Systems & Networking Engineering",
-        "Cloud Infrastructure"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -7217,16 +7457,17 @@
     {
       "name": "FMX",
       "region": "USA",
-      "hiringRegions": "United States (Columbus OH / US Remote)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.gofmx.com/",
       "careersUrl": "https://www.gofmx.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "SaaS Engineering",
-        "Product",
-        "Sales & Support"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -7257,15 +7498,17 @@
     {
       "name": "fohandboh",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://fohandboh.com/",
       "careersUrl": "https://fohandboh.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Hospitality Marketplace",
-        "Product"
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -7295,17 +7538,24 @@
     {
       "name": "Formidable (Nearform)",
       "region": "Worldwide",
-      "hiringRegions": "Italy, United States, United Kingdom, Poland, India",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Poland",
+        "Italy",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://nearform.com/",
       "careersUrl": "https://job-boards.greenhouse.io/nearform",
       "openRolesCount": 23,
       "hasDevRoles": true,
       "roleCategories": [
-        "Software Engineering",
-        "AI / Data",
-        "Design",
-        "Delivery"
+        "it-eng",
+        "it-data-qa",
+        "it-pm",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -7337,17 +7587,19 @@
     {
       "name": "Formstack (Intellistack)",
       "region": "Worldwide",
-      "hiringRegions": "United States, Canada, Poland (Denver CO, Toronto, Krakow, Santa Barbara)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "Canada",
+        "Poland"
+      ],
       "openToIndonesia": false,
       "website": "https://www.formstack.com/",
       "careersUrl": "https://jobs.ashbyhq.com/Intellistack",
       "openRolesCount": 14,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering",
-        "Sales",
-        "Operations",
-        "Customer Success"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -7378,16 +7630,21 @@
     {
       "name": "Four Kitchens",
       "region": "Worldwide",
-      "hiringRegions": "North America & Latin America (Costa Rica)",
+      "hiringRegions": [
+        "Worldwide",
+        "North America",
+        "LATAM",
+        "USA",
+        "Costa Rica"
+      ],
       "openToIndonesia": false,
       "website": "https://www.fourkitchens.com/",
       "careersUrl": "https://fourkitchens.bamboohr.com/careers/",
       "openRolesCount": 2,
       "hasDevRoles": true,
       "roleCategories": [
-        "Drupal / PHP Engineering",
-        "Web Strategy",
-        "Design"
+        "it-eng",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -7419,16 +7676,17 @@
     {
       "name": "Freeagent",
       "region": "UK",
-      "hiringRegions": "United Kingdom (Edinburgh)",
+      "hiringRegions": [
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://www.freeagent.com/",
       "careersUrl": "https://careers.freeagent.com/",
       "openRolesCount": 3,
       "hasDevRoles": false,
       "roleCategories": [
-        "Finance",
-        "Customer Support",
-        "Communications"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -7459,17 +7717,20 @@
     {
       "name": "Freeletics",
       "region": "Germany",
-      "hiringRegions": "Germany, Poland, Portugal",
+      "hiringRegions": [
+        "Germany",
+        "Poland",
+        "Portugal"
+      ],
       "openToIndonesia": false,
       "website": "https://www.freeletics.com/en/",
       "careersUrl": "https://freeletics.jobs.personio.com/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Mobile Engineering",
-        "Backend",
-        "AI Coaching",
-        "Product"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -7500,16 +7761,19 @@
     {
       "name": "Fuel Made",
       "region": "North America",
-      "hiringRegions": "Western North America (US & Canada)",
+      "hiringRegions": [
+        "North America",
+        "USA",
+        "Canada"
+      ],
       "openToIndonesia": false,
       "website": "https://fuelmade.com/",
       "careersUrl": "https://apply.workable.com/fuelmade/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Shopify Plus Development",
-        "E-Commerce Design",
-        "Klaviyo Retention"
+        "it-eng",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -7540,16 +7804,19 @@
     {
       "name": "FullFabric",
       "region": "Europe",
-      "hiringRegions": "Europe (UK / Portugal / EU)",
+      "hiringRegions": [
+        "Europe",
+        "UK",
+        "Portugal"
+      ],
       "openToIndonesia": false,
       "website": "https://www.fullfabric.com/",
       "careersUrl": "https://www.fullfabric.com/company/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Software Engineering",
-        "Product",
-        "Customer Success"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -7580,16 +7847,18 @@
     {
       "name": "Functionize",
       "region": "Worldwide",
-      "hiringRegions": "United States / Global",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": true,
       "website": "https://www.functionize.com/",
       "careersUrl": "https://www.functionize.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "AI Testing Engineering",
-        "Cloud QA",
-        "Enterprise Sales"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -7620,16 +7889,17 @@
     {
       "name": "Gaggle",
       "region": "USA",
-      "hiringRegions": "United States only (US Citizen / LPR required)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.gaggle.net/",
       "careersUrl": "https://www.gaggle.net/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Engineering",
-        "Student Safety Ops",
-        "Product"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -7660,16 +7930,18 @@
     {
       "name": "Geckoboard",
       "region": "UK",
-      "hiringRegions": "United Kingdom / Europe",
+      "hiringRegions": [
+        "Europe",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://www.geckoboard.com",
       "careersUrl": "https://www.geckoboard.com/about/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Product Engineering",
-        "Frontend / React",
-        "Customer Support"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -7700,18 +7972,18 @@
     {
       "name": "General Assembly",
       "region": "Worldwide",
-      "hiringRegions": "Singapore, Bahrain, United States, Jordan, United Kingdom",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Singapore"
+      ],
       "openToIndonesia": false,
       "website": "https://www.generalassemb.ly/",
       "careersUrl": "https://job-boards.greenhouse.io/generalassembly",
       "openRolesCount": 22,
       "hasDevRoles": false,
-      "roleCategories": [
-        "Instruction / Teaching",
-        "Enterprise Training",
-        "Student Outcomes",
-        "Sales"
-      ],
+      "roleCategories": [],
       "roleGroups": {
         "en": [
           "Instruction & Operations (22: Singapore [9], Bahrain [7], US Remote [3], Jordan [1], UK Remote [1], Remote UXDI Lead [1])"
@@ -7741,16 +8013,16 @@
     {
       "name": "Gerencianet (Efi Bank)",
       "region": "Brazil",
-      "hiringRegions": "Brazil",
+      "hiringRegions": [
+        "Brazil"
+      ],
       "openToIndonesia": false,
       "website": "https://sejaefi.com.br/",
       "careersUrl": "https://sejaefi.gupy.io/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Fintech Engineering",
-        "Payment APIs",
-        "Operations"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -7781,16 +8053,30 @@
     {
       "name": "GFT",
       "region": "Worldwide",
-      "hiringRegions": "Belgium, Brazil, Canada, Chile, China, Colombia, Costa Rica, India, Mexico, Panama, Peru, Poland, Singapore, Switzerland, Thailand, Vietnam",
+      "hiringRegions": [
+        "Worldwide",
+        "Canada",
+        "Poland",
+        "Switzerland",
+        "Belgium",
+        "India",
+        "Singapore",
+        "Vietnam",
+        "Thailand",
+        "Brazil",
+        "Mexico",
+        "Colombia",
+        "Chile",
+        "Peru",
+        "Costa Rica"
+      ],
       "openToIndonesia": false,
       "website": "https://www.gft.com/int/en",
       "careersUrl": "https://jobs.gft.com/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Enterprise IT Consulting",
-        "Cloud Engineering",
-        "Financial Services Tech"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -7821,17 +8107,18 @@
     {
       "name": "Ghost Foundation",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://ghost.org/",
       "careersUrl": "https://careers.ghost.org/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Product Engineering",
-        "Node.js / Ember",
-        "Design",
-        "Support"
+        "it-eng",
+        "it-pm",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -7863,16 +8150,17 @@
     {
       "name": "Giant Swarm",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide / Europe",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe"
+      ],
       "openToIndonesia": true,
       "website": "https://www.giantswarm.io/",
       "careersUrl": "https://www.giantswarm.io/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Kubernetes Engineering",
-        "Platform SRE",
-        "Solutions Architecture"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -7904,16 +8192,17 @@
     {
       "name": "Gitbook",
       "region": "Worldwide",
-      "hiringRegions": "Europe (+/- 3 hours)",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe"
+      ],
       "openToIndonesia": false,
       "website": "https://www.gitbook.com/",
       "careersUrl": "https://jobs.ashbyhq.com/GitBook",
       "openRolesCount": 3,
       "hasDevRoles": false,
       "roleCategories": [
-        "Marketing",
-        "Technical Support",
-        "Enterprise Sales"
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -7944,16 +8233,16 @@
     {
       "name": "Gluware",
       "region": "USA, UK",
-      "hiringRegions": "United States, United Kingdom",
+      "hiringRegions": [
+        "USA",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://gluware.com/",
       "careersUrl": "https://gluware.com/jobs/",
       "openRolesCount": 1,
       "hasDevRoles": false,
-      "roleCategories": [
-        "Enterprise Sales",
-        "Network Automation"
-      ],
+      "roleCategories": [],
       "roleGroups": {
         "en": [
           "Sales (1: Regional Sales Director - NYC - 2026 via BambooHR)"
@@ -7983,16 +8272,17 @@
     {
       "name": "GoHiring",
       "region": "Worldwide",
-      "hiringRegions": "Remote (Europe / Global)",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe"
+      ],
       "openToIndonesia": true,
       "website": "https://gohiring.com/",
       "careersUrl": "https://gohiring.com/jobs/",
       "openRolesCount": 3,
       "hasDevRoles": false,
       "roleCategories": [
-        "Customer Success",
-        "Partnerships",
-        "Account Management"
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -8023,17 +8313,16 @@
     {
       "name": "Gorman Health Group (Convey Health)",
       "region": "USA",
-      "hiringRegions": "United States, Philippines",
+      "hiringRegions": [
+        "USA",
+        "Philippines"
+      ],
       "openToIndonesia": false,
       "website": "https://conveyhealthsolutions.com/",
       "careersUrl": "https://conveyhealthsolutions.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
-      "roleCategories": [
-        "Healthcare Technology",
-        "Advisory Services",
-        "Operations"
-      ],
+      "roleCategories": [],
       "roleGroups": {
         "en": [
           "ADP Portal (`conveyhsjobs` across United States and Philippines hubs)"
@@ -8063,16 +8352,16 @@
     {
       "name": "GotSoccer (GotSport)",
       "region": "USA",
-      "hiringRegions": "United States (Jacksonville Beach, FL)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://home.gotsport.com/",
       "careersUrl": "https://home.gotsport.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Sports Tech Software",
-        "Support",
-        "Account Management"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -8102,17 +8391,27 @@
     {
       "name": "Grafana Labs",
       "region": "USA, EMEA/EST",
-      "hiringRegions": "United States, United Kingdom, Canada, Germany, France, India, Spain, Netherlands, Ireland, Japan, Sweden",
+      "hiringRegions": [
+        "EMEA",
+        "USA",
+        "UK",
+        "Canada",
+        "Germany",
+        "France",
+        "Netherlands",
+        "Spain",
+        "Ireland",
+        "Sweden",
+        "India",
+        "Japan"
+      ],
       "openToIndonesia": false,
       "website": "https://grafana.com/",
       "careersUrl": "https://boards.greenhouse.io/grafanalabs",
       "openRolesCount": 136,
       "hasDevRoles": true,
       "roleCategories": [
-        "Observability Engineering",
-        "Cloud Infrastructure",
-        "Solutions Engineering",
-        "GTM"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -8144,16 +8443,20 @@
     {
       "name": "Granicus",
       "region": "USA, UK, AU, India",
-      "hiringRegions": "United States, United Kingdom, Australia, India",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Australia",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://granicus.com/",
       "careersUrl": "https://careers-granicus.icims.com",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "GovTech Engineering",
-        "Consulting",
-        "Product & Delivery"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -8184,16 +8487,19 @@
     {
       "name": "Graylog",
       "region": "Worldwide",
-      "hiringRegions": "United States, Germany, United Kingdom",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Germany"
+      ],
       "openToIndonesia": false,
       "website": "https://www.graylog.org/",
       "careersUrl": "https://graylog.org/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "SIEM Engineering",
-        "Security",
-        "GTM"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -8224,16 +8530,17 @@
     {
       "name": "Gremlin",
       "region": "USA",
-      "hiringRegions": "United States (Remote US)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.gremlin.com/",
       "careersUrl": "https://boards.greenhouse.io/gremlin",
       "openRolesCount": 3,
       "hasDevRoles": true,
       "roleCategories": [
-        "Backend Engineering",
-        "AI/ML Data Science",
-        "Solutions Architecture"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -8264,16 +8571,17 @@
     {
       "name": "Gridium",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://gridium.com",
       "careersUrl": "https://apply.workable.com/gridium/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "SaaS Engineering",
-        "Energy Data Analytics",
-        "Sales"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -8304,17 +8612,20 @@
     {
       "name": "Groove (Helply)",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://helply.com/",
       "careersUrl": "https://helply.com/careers",
       "openRolesCount": 6,
       "hasDevRoles": true,
       "roleCategories": [
-        "Full Stack Engineering",
-        "AI Operations",
-        "Product Design",
-        "Sales & CS"
+        "it-eng",
+        "it-data-qa",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -8348,16 +8659,16 @@
     {
       "name": "Gruntwork",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.gruntwork.io/",
       "careersUrl": "https://jobs.ashbyhq.com/Gruntwork",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "DevOps Engineering",
-        "Infrastructure-as-Code",
-        "Go"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -8388,16 +8699,19 @@
     {
       "name": "GuideSmiths (One Beyond)",
       "region": "Europe",
-      "hiringRegions": "United Kingdom, Europe",
+      "hiringRegions": [
+        "Europe",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://one-beyond.com/",
       "careersUrl": "https://onebeyond.bamboohr.com/careers/",
       "openRolesCount": 4,
       "hasDevRoles": false,
       "roleCategories": [
-        "Sales",
-        "Product Ownership",
-        "Marketing"
+        "it-eng",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -8428,16 +8742,16 @@
     {
       "name": "Hack Reactor Remote (Galvanize)",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.galvanize.com/",
       "careersUrl": "https://www.galvanize.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Technical Instruction",
-        "Curriculum Design",
-        "Enterprise Training"
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -8468,16 +8782,18 @@
     {
       "name": "Hanzo",
       "region": "USA, UK, Europe",
-      "hiringRegions": "United States, United Kingdom",
+      "hiringRegions": [
+        "Europe",
+        "USA",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://hanzo.co",
       "careersUrl": "https://hanzo.co/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "eDiscovery Engineering",
-        "Compliance",
-        "Sales"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -8508,16 +8824,17 @@
     {
       "name": "Happy Cog",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.happycog.com/",
       "careersUrl": "https://happycog.hire.trakstar.com/",
       "openRolesCount": 3,
       "hasDevRoles": true,
       "roleCategories": [
-        "CMS Engineering",
-        "Full Stack Web/Mobile",
-        "Creative Direction"
+        "it-eng",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -8548,17 +8865,25 @@
     {
       "name": "Harvest (Bending Spoons)",
       "region": "Worldwide",
-      "hiringRegions": "Italy (Milan), United Kingdom, Spain, Poland, United States",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Spain",
+        "Poland",
+        "Italy"
+      ],
       "openToIndonesia": false,
       "website": "https://www.getharvest.com/",
       "careersUrl": "https://jobs.bendingspoons.com/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Product Engineering",
-        "Data Science",
-        "Design",
-        "Marketing"
+        "it-eng",
+        "it-data-qa",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -8589,16 +8914,19 @@
     {
       "name": "Hashex",
       "region": "US, Asia, Europe",
-      "hiringRegions": "United States, Asia, Europe",
+      "hiringRegions": [
+        "Asia",
+        "Europe",
+        "USA",
+        "Indonesia"
+      ],
       "openToIndonesia": true,
       "website": "https://hashex.org/",
       "careersUrl": "https://hashex.org/company/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Smart Contract Auditing",
-        "Blockchain Security",
-        "Web3 Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -8629,16 +8957,19 @@
     {
       "name": "HE:labs (Impulso)",
       "region": "Worldwide",
-      "hiringRegions": "Brazil / Global Talent Network",
+      "hiringRegions": [
+        "Worldwide",
+        "Brazil"
+      ],
       "openToIndonesia": false,
       "website": "https://impulso.team/en/",
       "careersUrl": "https://impulso.team/en/for-professionals/opportunities/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Software & AI Delivery",
-        "Data Engineering",
-        "Talent Community"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -8669,17 +9000,18 @@
     {
       "name": "Headway",
       "region": "USA",
-      "hiringRegions": "United States (100% Remote US)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.headway.io/",
       "careersUrl": "https://www.headway.io/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Product Design",
-        "Ruby on Rails",
-        "React / React Native",
-        "Mobile"
+        "it-eng",
+        "it-pm",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -8711,16 +9043,19 @@
     {
       "name": "Healthfinch (Health Catalyst)",
       "region": "USA",
-      "hiringRegions": "United States, Singapore, India",
+      "hiringRegions": [
+        "USA",
+        "India",
+        "Singapore"
+      ],
       "openToIndonesia": false,
       "website": "https://www.healthcatalyst.com/",
       "careersUrl": "https://healthcatalyst.wd5.myworkdayjobs.com/healthcatalystcareers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Healthcare Data Engineering",
-        "Analytics",
-        "Clinical IT"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -8751,17 +9086,18 @@
     {
       "name": "Heetch",
       "region": "CET (+/- 1h)",
-      "hiringRegions": "France (Paris), Spain (Barcelona), Côte d'Ivoire (Abidjan), Algeria (Algiers)",
+      "hiringRegions": [
+        "Europe",
+        "France",
+        "Spain"
+      ],
       "openToIndonesia": false,
       "website": "https://www.heetch.com/",
       "careersUrl": "https://jobs.lever.co/heetch",
       "openRolesCount": 30,
       "hasDevRoles": false,
       "roleCategories": [
-        "Ride-Hailing Operations",
-        "Fleet & Mechanics",
-        "CRM / Marketing",
-        "Internships"
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -8792,17 +9128,19 @@
     {
       "name": "Help Scout",
       "region": "Worldwide",
-      "hiringRegions": "United States & Remote (non-dev only currently open)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": true,
       "website": "https://www.helpscout.com/",
       "careersUrl": "https://jobs.ashbyhq.com/helpscout",
       "openRolesCount": 7,
       "hasDevRoles": false,
       "roleCategories": [
-        "Product Leadership",
-        "Product Design",
-        "Sales",
-        "Marketing & People"
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -8833,17 +9171,17 @@
     {
       "name": "Hireology",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.hireology.com",
       "careersUrl": "https://www.hireology.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "HR Tech Engineering",
-        "Product",
-        "Sales",
-        "Customer Success"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -8874,16 +9212,17 @@
     {
       "name": "HomeValet",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.homevalet.co/",
       "careersUrl": "https://www.homevalet.co/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "IoT Software Engineering",
-        "Hardware Operations",
-        "Product"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -8914,16 +9253,16 @@
     {
       "name": "Honeybadger",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.honeybadger.io/",
       "careersUrl": "https://www.honeybadger.io/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Full Stack Engineering",
-        "Infrastructure",
-        "Developer Tools"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -8955,17 +9294,24 @@
     {
       "name": "Hopper",
       "region": "USA, CA, UK, BG, PH, CO",
-      "hiringRegions": "United States, Canada, United Kingdom, Ireland, Spain, Brazil, Mexico",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Canada",
+        "Spain",
+        "Ireland",
+        "Brazil",
+        "Mexico"
+      ],
       "openToIndonesia": false,
       "website": "https://www.hopper.com/",
       "careersUrl": "https://hopper.com/careers",
       "openRolesCount": 36,
       "hasDevRoles": true,
       "roleCategories": [
-        "Software Engineering",
-        "Data Science",
-        "Product Management",
-        "Travel Tech"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -8996,17 +9342,21 @@
     {
       "name": "Hudl",
       "region": "USA, UK",
-      "hiringRegions": "United States, United Kingdom, Spain, Netherlands, Australia, South Korea",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Netherlands",
+        "Spain",
+        "Australia",
+        "South Korea"
+      ],
       "openToIndonesia": false,
       "website": "https://www.hudl.com/",
       "careersUrl": "https://boards.greenhouse.io/hudl",
       "openRolesCount": 36,
       "hasDevRoles": true,
       "roleCategories": [
-        "Sports Video Engineering",
-        "Mobile / Web",
-        "Sales",
-        "Customer Success"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -9037,16 +9387,20 @@
     {
       "name": "Hugo",
       "region": "Worldwide",
-      "hiringRegions": "Netherlands / Europe Remote",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "Netherlands"
+      ],
       "openToIndonesia": false,
       "website": "https://hugo.events/en",
       "careersUrl": "https://hugo.events/en/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Event Tech Engineering",
-        "Product",
-        "Marketing"
+        "it-eng",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -9076,16 +9430,19 @@
     {
       "name": "Human Made",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide & APAC (explicitly includes Indonesia)",
+      "hiringRegions": [
+        "Worldwide",
+        "APAC",
+        "Indonesia"
+      ],
       "openToIndonesia": true,
       "website": "https://humanmade.com/",
       "careersUrl": "https://humanmade.com/careers/",
       "openRolesCount": 14,
       "hasDevRoles": true,
       "roleCategories": [
-        "Engineering Management",
-        "WordPress / PHP Engineering",
-        "Scrum / Delivery"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -9119,16 +9476,19 @@
     {
       "name": "HUSL Digital",
       "region": "USA",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": true,
       "website": "https://husldigital.com",
       "careersUrl": "https://husldigital.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Web Engineering",
-        "Digital Marketing",
-        "Design"
+        "it-eng",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -9159,16 +9519,17 @@
     {
       "name": "Hypergiant (Lyntris)",
       "region": "USA",
-      "hiringRegions": "United States (San Diego / Defense)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.lyntris.com/",
       "careersUrl": "https://www.lyntris.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Defense Software Systems",
-        "Sensor Engineering",
-        "Testing"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -9199,17 +9560,18 @@
     {
       "name": "Hyperion (HyperionDev)",
       "region": "South Africa",
-      "hiringRegions": "South Africa (Cape Town, Durban, Johannesburg), Brazil (São Paulo, Manaus)",
+      "hiringRegions": [
+        "Brazil",
+        "South Africa"
+      ],
       "openToIndonesia": false,
       "website": "https://www.hyperiondev.com/",
       "careersUrl": "https://www.hyperiondev.com/jobs/",
       "openRolesCount": 26,
       "hasDevRoles": false,
       "roleCategories": [
-        "Coding Instruction",
-        "Admissions",
-        "Marketing",
-        "Sales"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -9240,16 +9602,16 @@
     {
       "name": "Hypothesis",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://web.hypothes.is/",
       "careersUrl": "https://web.hypothes.is/jobs/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Full Stack Engineering",
-        "Python / JavaScript",
-        "Open Source EdTech"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -9280,16 +9642,17 @@
     {
       "name": "iClinic (Afya)",
       "region": "Brazil",
-      "hiringRegions": "Brazil",
+      "hiringRegions": [
+        "Brazil"
+      ],
       "openToIndonesia": false,
       "website": "https://iclinic.com.br/",
       "careersUrl": "https://afya.gupy.io/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Healthcare Software Engineering",
-        "Product",
-        "Support"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -9320,16 +9683,22 @@
     {
       "name": "iFit",
       "region": "USA",
-      "hiringRegions": "United States (Logan UT / Remote US), United Kingdom, Germany, Spain, Australia, Taiwan",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Germany",
+        "Spain",
+        "Australia",
+        "Taiwan"
+      ],
       "openToIndonesia": false,
       "website": "https://www.ifit.com/",
       "careersUrl": "https://boards.greenhouse.io/ifit",
       "openRolesCount": 22,
       "hasDevRoles": true,
       "roleCategories": [
-        "Connected Fitness Engineering",
-        "Mobile / Embedded",
-        "Marketing & Ops"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -9360,16 +9729,17 @@
     {
       "name": "Igalia",
       "region": "Europe",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe"
+      ],
       "openToIndonesia": true,
       "website": "https://www.igalia.com/",
       "careersUrl": "https://www.igalia.com/jobs/open/",
       "openRolesCount": 7,
       "hasDevRoles": true,
       "roleCategories": [
-        "Browser Engines",
-        "Linux Kernel / Graphics",
-        "Compilers & Web Platform"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -9401,16 +9771,16 @@
     {
       "name": "Imagine Learning",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.imaginelearning.com",
       "careersUrl": "https://jobs.jobvite.com/imagine-learning",
       "openRolesCount": 29,
       "hasDevRoles": true,
       "roleCategories": [
-        "EdTech Engineering",
-        "Curriculum & Instructional",
-        "Sales & Support"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -9441,16 +9811,19 @@
     {
       "name": "Impala",
       "region": "Europe",
-      "hiringRegions": "United Kingdom / Europe",
+      "hiringRegions": [
+        "Europe",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://impala.travel/",
       "careersUrl": "https://impala.travel/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Travel API Engineering",
-        "Hospitality Data",
-        "Product"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -9481,16 +9854,16 @@
     {
       "name": "IOHK (Input Output Global)",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.iog.io/",
       "careersUrl": "https://www.iog.io/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Distributed Systems",
-        "Cryptography Research",
-        "Blockchain Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -9521,15 +9894,16 @@
     {
       "name": "IOpipe",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.iopipe.com",
       "careersUrl": "https://www.iopipe.com/jobs/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Serverless Observability",
-        "Site Reliability Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -9560,17 +9934,18 @@
     {
       "name": "IPInfo",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (\"open to applicants from any country\")",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://ipinfo.io/",
       "careersUrl": "https://ipinfo.io/jobs",
       "openRolesCount": 7,
       "hasDevRoles": true,
       "roleCategories": [
-        "Internal Tools / Retool Engineering",
-        "Data Engineering",
-        "Product",
-        "Sales"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -9604,17 +9979,16 @@
     {
       "name": "IPS Group, Inc.",
       "region": "USA",
-      "hiringRegions": "United States (San Diego, CA & US Regional)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.ipsgroupinc.com/",
       "careersUrl": "https://ipsgroup.com/careers/",
       "openRolesCount": 5,
       "hasDevRoles": true,
       "roleCategories": [
-        "Embedded / Parking Software",
-        "Hardware Assembly",
-        "Sales",
-        "Technical Writing"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -9645,16 +10019,17 @@
     {
       "name": "iRonin",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (B2B Contract Remote)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.ironin.it/",
       "careersUrl": "https://www.ironin.it/careers",
       "openRolesCount": 2,
       "hasDevRoles": true,
       "roleCategories": [
-        "Agentic Systems Engineering",
-        "AI Financial Engineering",
-        "B2B Remote Consulting"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -9686,16 +10061,17 @@
     {
       "name": "Jackson River (Togetherwork)",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.jacksonriver.com/",
       "careersUrl": "https://boards.greenhouse.io/togetherwork",
       "openRolesCount": 13,
       "hasDevRoles": false,
       "roleCategories": [
-        "Non-Profit SaaS",
-        "Delivery & Product",
-        "Client Operations"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -9726,16 +10102,18 @@
     {
       "name": "JBS Custom Software Solutions (JBS Dev)",
       "region": "USA",
-      "hiringRegions": "United States, Costa Rica",
+      "hiringRegions": [
+        "USA",
+        "Costa Rica"
+      ],
       "openToIndonesia": false,
       "website": "https://jbs.dev/",
       "careersUrl": "https://jobs.ashbyhq.com/jbs-dev",
       "openRolesCount": 2,
       "hasDevRoles": true,
       "roleCategories": [
-        "Python Engineering",
-        "AI / ML Engineering",
-        "Custom Software"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -9766,16 +10144,20 @@
     {
       "name": "Jitera",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide / APAC (UTC+5 to UTC+9, including Indonesia)",
+      "hiringRegions": [
+        "Worldwide",
+        "APAC",
+        "Indonesia"
+      ],
       "openToIndonesia": true,
       "website": "https://jitera.com/",
       "careersUrl": "https://jitera.com/ja/career/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "AI Product Engineering",
-        "Full Stack Engineering",
-        "Forward Deployed Engineering"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -9806,16 +10188,18 @@
     {
       "name": "Jobsity",
       "region": "USA, LATAM",
-      "hiringRegions": "Latin America (Nearshore for US Clients)",
+      "hiringRegions": [
+        "LATAM",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.jobsity.com/",
       "careersUrl": "https://careers.jobsity.com/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Nearshore Software Engineering",
-        "QA",
-        "Bilingual Customer Support"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -9846,16 +10230,17 @@
     {
       "name": "JupiterOne",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.jupiterone.com/",
       "careersUrl": "https://www.jupiterone.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Cyber Asset Security",
-        "Cloud Engineering",
-        "Product"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -9886,16 +10271,16 @@
     {
       "name": "Keen IO (Maxio)",
       "region": "USA",
-      "hiringRegions": "United States (Atlanta / US Remote)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://keen.io/",
       "careersUrl": "https://www.maxio.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "B2B Billing SaaS",
-        "Engineering",
-        "Customer Success"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -9926,17 +10311,26 @@
     {
       "name": "Kentik (Infoblox)",
       "region": "USA, Europe, APAC",
-      "hiringRegions": "United States, United Kingdom, Netherlands, France, Poland, Canada, Mexico, Brazil, India",
+      "hiringRegions": [
+        "APAC",
+        "Europe",
+        "USA",
+        "UK",
+        "Canada",
+        "France",
+        "Netherlands",
+        "Poland",
+        "India",
+        "Brazil",
+        "Mexico"
+      ],
       "openToIndonesia": false,
       "website": "https://www.kentik.com/careers/",
       "careersUrl": "https://efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
       "openRolesCount": 75,
       "hasDevRoles": true,
       "roleCategories": [
-        "Network Observability",
-        "Cloud Engineering",
-        "Security",
-        "Sales"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -9967,17 +10361,20 @@
     {
       "name": "Khan Academy",
       "region": "USA",
-      "hiringRegions": "United States (Continental US + Hawaii) & Canada",
+      "hiringRegions": [
+        "USA",
+        "Canada"
+      ],
       "openToIndonesia": false,
       "website": "https://www.khanacademy.org/",
       "careersUrl": "https://boards.greenhouse.io/khanacademy",
       "openRolesCount": 6,
       "hasDevRoles": true,
       "roleCategories": [
-        "EdTech Engineering",
-        "Product Management",
-        "Research & QA",
-        "Marketing"
+        "it-eng",
+        "it-data-qa",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -10008,17 +10405,15 @@
     {
       "name": "KickBack Rewards Systems (Ignite Retail)",
       "region": "USA",
-      "hiringRegions": "United States (Twin Falls, Idaho / US)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://ignite-retail.com/",
       "careersUrl": "https://ignite-retail.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
-      "roleCategories": [
-        "Retail Loyalty SaaS",
-        "Customer Support",
-        "Account Management"
-      ],
+      "roleCategories": [],
       "roleGroups": {
         "en": [
           "UKG / SaaSHR portal (`ignite-retail.com/careers/` serving US convenience-store loyalty operations)"
@@ -10047,16 +10442,19 @@
     {
       "name": "Kinsta",
       "region": "Worldwide",
-      "hiringRegions": "Currently Manila, London, Mexico City (global remote hosting team)",
+      "hiringRegions": [
+        "Worldwide",
+        "UK",
+        "Philippines",
+        "Mexico"
+      ],
       "openToIndonesia": false,
       "website": "https://kinsta.com",
       "careersUrl": "https://kinsta.com/careers/",
       "openRolesCount": 3,
       "hasDevRoles": false,
       "roleCategories": [
-        "Cloud Support Engineering",
-        "Account Management",
-        "Paid Media"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -10087,16 +10485,17 @@
     {
       "name": "Kiprosh (LawLytics)",
       "region": "USA, India",
-      "hiringRegions": "India, United States",
+      "hiringRegions": [
+        "USA",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://kiprosh.com",
       "careersUrl": "https://kiprosh.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "LegalTech Engineering",
-        "Ruby on Rails",
-        "Web Development"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -10127,17 +10526,24 @@
     {
       "name": "Klaviyo",
       "region": "USA, UK",
-      "hiringRegions": "United States, United Kingdom (London), Ireland (Dublin), Germany (Munich), Singapore, Australia (Sydney)",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Germany",
+        "Ireland",
+        "Australia",
+        "Singapore"
+      ],
       "openToIndonesia": false,
       "website": "https://www.klaviyo.com/",
       "careersUrl": "https://boards.greenhouse.io/klaviyo",
       "openRolesCount": 129,
       "hasDevRoles": true,
       "roleCategories": [
-        "Marketing Automation Engineering",
-        "Data / AI",
-        "Sales",
-        "Product"
+        "it-eng",
+        "it-data-qa",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -10168,15 +10574,16 @@
     {
       "name": "Knack",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.knack.com",
       "careersUrl": "https://job-boards.greenhouse.io/knack",
       "openRolesCount": 1,
       "hasDevRoles": false,
       "roleCategories": [
-        "Sales",
-        "No-Code Platform"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -10206,15 +10613,17 @@
     {
       "name": "Kodify",
       "region": "Worldwide",
-      "hiringRegions": "United States (Los Angeles, CA)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://kodify.io",
       "careersUrl": "https://kodify.recruitee.com/",
       "openRolesCount": 1,
       "hasDevRoles": false,
       "roleCategories": [
-        "Media Production",
-        "Digital Entertainment"
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -10244,17 +10653,23 @@
     {
       "name": "Komoot (Bending Spoons)",
       "region": "Worldwide",
-      "hiringRegions": "Italy (Milan), United Kingdom, Spain, Poland, United States",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Spain",
+        "Poland",
+        "Italy"
+      ],
       "openToIndonesia": false,
       "website": "https://www.komoot.com",
       "careersUrl": "https://jobs.bendingspoons.com/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Mobile Engineering",
-        "Mapping & Navigation",
-        "Product",
-        "Data Science"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -10285,16 +10700,17 @@
     {
       "name": "Kona (15Five)",
       "region": "USA",
-      "hiringRegions": "United States (US Remote)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.15five.com/",
       "careersUrl": "https://jobs.lever.co/15five",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "HR Performance SaaS",
-        "AI Platform Engineering",
-        "Sales & Ops"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -10325,17 +10741,28 @@
     {
       "name": "Kraken",
       "region": "Worldwide",
-      "hiringRegions": "United States, United Kingdom, Canada, Ireland, Spain, Poland, Romania, Brazil, Hong Kong, Japan, Malaysia",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Canada",
+        "Spain",
+        "Poland",
+        "Ireland",
+        "Romania",
+        "Japan",
+        "Malaysia",
+        "Hong Kong",
+        "Brazil"
+      ],
       "openToIndonesia": false,
       "website": "https://kraken.com",
       "careersUrl": "https://jobs.ashbyhq.com/kraken.com",
       "openRolesCount": 46,
       "hasDevRoles": true,
       "roleCategories": [
-        "Crypto Exchange Engineering",
-        "Security",
-        "Product",
-        "Compliance & Ops"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -10366,16 +10793,16 @@
     {
       "name": "Kuali",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.kuali.co/",
       "careersUrl": "https://www.kuali.co/about-us/our-team/positions",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Higher-Ed SaaS",
-        "Workflow Automation",
-        "Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -10406,17 +10833,20 @@
     {
       "name": "Labelbox",
       "region": "Worldwide",
-      "hiringRegions": "United States (SF Bay Area / Remote US), India (Remote India)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://labelbox.com/",
       "careersUrl": "https://boards.greenhouse.io/labelbox",
       "openRolesCount": 14,
       "hasDevRoles": true,
       "roleCategories": [
-        "AI / RL Engineering",
-        "Forward Deployed Engineering",
-        "Security",
-        "Marketing"
+        "it-eng",
+        "it-data-qa",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -10447,17 +10877,15 @@
     {
       "name": "Lambda School (BloomTech)",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.bloomtech.com/",
       "careersUrl": "https://www.bloomtech.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
-      "roleCategories": [
-        "Tech Education",
-        "Instruction",
-        "Operations"
-      ],
+      "roleCategories": [],
       "roleGroups": {
         "en": [
           "Currently 0 active openings listed on `bloomtech.com/careers`"
@@ -10486,16 +10914,16 @@
     {
       "name": "Lambert Labs",
       "region": "UK",
-      "hiringRegions": "United Kingdom (London)",
+      "hiringRegions": [
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://lambertlabs.com/",
       "careersUrl": "https://lambertlabs.com/about-us/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "AWS Cloud Consulting",
-        "Python / Django Engineering",
-        "DevOps"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -10526,16 +10954,20 @@
     {
       "name": "LaterPay (Supertab)",
       "region": "Worldwide",
-      "hiringRegions": "Europe, United States",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://supertab.co/",
       "careersUrl": "https://laterpay.jobs.personio.de/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Micropayments",
-        "AI Content Licensing",
-        "Engineering"
+        "it-eng",
+        "it-data-qa",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -10566,16 +10998,19 @@
     {
       "name": "Leadfeeder (Dealfront)",
       "region": "Europe, North America",
-      "hiringRegions": "Europe, North America",
+      "hiringRegions": [
+        "Europe",
+        "North America",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.leadfeeder.com",
       "careersUrl": "https://www.leadfeeder.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "B2B Go-To-Market SaaS",
-        "Engineering",
-        "Sales"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -10605,16 +11040,19 @@
     {
       "name": "LeadIQ",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (US, Singapore & Remote)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "Singapore"
+      ],
       "openToIndonesia": true,
       "website": "https://leadiq.com/",
       "careersUrl": "https://leadiq.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "B2B Prospecting SaaS",
-        "Engineering",
-        "Sales & Product"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -10645,16 +11083,17 @@
     {
       "name": "Let's Encrypt",
       "region": "USA, Canada",
-      "hiringRegions": "United States, Canada",
+      "hiringRegions": [
+        "USA",
+        "Canada"
+      ],
       "openToIndonesia": false,
       "website": "https://letsencrypt.org",
       "careersUrl": "https://www.abetterinternet.org/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "PKI / Security Infrastructure",
-        "Rust / Go Engineering",
-        "Operations"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -10686,16 +11125,20 @@
     {
       "name": "Lifen",
       "region": "France, Germany, UK",
-      "hiringRegions": "France (Paris)",
+      "hiringRegions": [
+        "UK",
+        "Germany",
+        "France"
+      ],
       "openToIndonesia": false,
       "website": "https://www.lifen.health/",
       "careersUrl": "https://jobs.ashbyhq.com/lifen",
       "openRolesCount": 6,
       "hasDevRoles": true,
       "roleCategories": [
-        "AI / NLP Healthtech",
-        "Hospital Implementations",
-        "Customer Success"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -10726,16 +11169,21 @@
     {
       "name": "Lifetime Value Company",
       "region": "Worldwide",
-      "hiringRegions": "United States, Costa Rica",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "Costa Rica"
+      ],
       "openToIndonesia": false,
       "website": "https://www.ltvco.com/",
       "careersUrl": "https://www.ltvco.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Consumer Data Engineering",
-        "Product",
-        "Marketing"
+        "it-eng",
+        "it-data-qa",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -10766,16 +11214,18 @@
     {
       "name": "Lightbend (Akka)",
       "region": "Worldwide",
-      "hiringRegions": "United States (Remote USA), Australia (Remote AUS)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "Australia"
+      ],
       "openToIndonesia": false,
       "website": "https://akka.io/",
       "careersUrl": "https://akka.pinpointhq.com/",
       "openRolesCount": 3,
       "hasDevRoles": true,
       "roleCategories": [
-        "Distributed Systems",
-        "Forward Deployed Engineering",
-        "Site Reliability Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -10806,17 +11256,21 @@
     {
       "name": "Lightspeed",
       "region": "Worldwide",
-      "hiringRegions": "Canada (Montreal), United States, Europe, APAC",
+      "hiringRegions": [
+        "Worldwide",
+        "APAC",
+        "Europe",
+        "USA",
+        "Canada"
+      ],
       "openToIndonesia": false,
       "website": "https://www.lightspeedhq.com/",
       "careersUrl": "https://www.lightspeedhq.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Commerce POS Engineering",
-        "Product",
-        "Sales",
-        "Operations"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -10847,15 +11301,17 @@
     {
       "name": "Linaro",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.linaro.org/",
       "careersUrl": "https://careers.linaro.org/jobs",
       "openRolesCount": 1,
       "hasDevRoles": false,
       "roleCategories": [
-        "Program Management",
-        "ARM Open Source Engineering"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -10886,15 +11342,16 @@
     {
       "name": "Lincoln Loop",
       "region": "USA",
-      "hiringRegions": "United States / Remote",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://lincolnloop.com/",
       "careersUrl": "https://lincolnloop.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Python / Django Engineering",
-        "Web Architecture"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -10925,16 +11382,23 @@
     {
       "name": "LINE Plus Corporation",
       "region": "Republic of Korea",
-      "hiringRegions": "South Korea, Japan, Indonesia (Jakarta), Thailand, Vietnam, Taiwan, China, United States",
+      "hiringRegions": [
+        "USA",
+        "Japan",
+        "South Korea",
+        "Indonesia",
+        "Vietnam",
+        "Thailand",
+        "Taiwan"
+      ],
       "openToIndonesia": true,
       "website": "https://www.linepluscorp.com/",
       "careersUrl": "https://careers.linecorp.com/ko/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Mobile & Messaging Engineering",
-        "Backend / Platform",
-        "Product"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -10965,17 +11429,19 @@
     {
       "name": "Linux Foundation",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide / United States",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": true,
       "website": "https://www.linuxfoundation.org/",
       "careersUrl": "https://careers.linuxfoundation.org/",
       "openRolesCount": 4,
       "hasDevRoles": false,
       "roleCategories": [
-        "Open Source Program Management",
-        "Business Development",
-        "Marketing",
-        "Member Success"
+        "it-eng",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11006,16 +11472,17 @@
     {
       "name": "LionSher",
       "region": "Worldwide",
-      "hiringRegions": "India / Remote",
+      "hiringRegions": [
+        "Worldwide",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://lionsher.com/careers/",
       "careersUrl": "https://lionsher.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "EdTech / LMS SaaS",
-        "Engineering",
-        "Customer Success"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -11046,16 +11513,22 @@
     {
       "name": "Litmus (Validity)",
       "region": "Worldwide",
-      "hiringRegions": "United States (Boston), United Kingdom (London), Brazil (São Paulo), Australia (Sydney)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Australia",
+        "Brazil"
+      ],
       "openToIndonesia": false,
       "website": "https://www.litmus.com/",
       "careersUrl": "https://www.validity.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Email Marketing SaaS",
-        "Data Quality",
-        "Engineering & Sales"
+        "it-eng",
+        "it-data-qa",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11086,16 +11559,19 @@
     {
       "name": "Localistico",
       "region": "Worldwide",
-      "hiringRegions": "Europe / United Kingdom",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://localistico.com",
       "careersUrl": "https://angel.co/localistico/jobs",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Location Marketing SaaS",
-        "Engineering",
-        "Sales"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11125,16 +11601,18 @@
     {
       "name": "Lullabot",
       "region": "Worldwide",
-      "hiringRegions": "United States / Remote",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": true,
       "website": "https://www.lullabot.com/",
       "careersUrl": "https://www.lullabot.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Drupal / PHP Engineering",
-        "UX Design",
-        "Digital Strategy"
+        "it-eng",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -11166,16 +11644,17 @@
     {
       "name": "madewithlove",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (International Subcontractors outside Belgium)",
+      "hiringRegions": [
+        "Worldwide",
+        "Belgium"
+      ],
       "openToIndonesia": true,
       "website": "https://madewithlove.com",
       "careersUrl": "https://madewithlove.com/about/careers/",
       "openRolesCount": 3,
       "hasDevRoles": true,
       "roleCategories": [
-        "Full Stack Engineering (PHP/Laravel)",
-        "Python / JS Engineering",
-        "Forward Deployed Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -11209,16 +11688,17 @@
     {
       "name": "Madisoft",
       "region": "Italy",
-      "hiringRegions": "Italy (100% Remote Italy, Italian-speaking)",
+      "hiringRegions": [
+        "Italy"
+      ],
       "openToIndonesia": false,
       "website": "https://labs.madisoft.it/",
       "careersUrl": "https://labs.madisoft.it/entra-nel-team/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "EdTech SaaS",
-        "Software Engineering",
-        "Product"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -11249,16 +11729,17 @@
     {
       "name": "MailerLite",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.mailerlite.com",
       "careersUrl": "https://www.mailerlite.com/jobs",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Full Stack Engineering",
-        "Email Marketing SaaS",
-        "Customer Support"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11289,16 +11770,19 @@
     {
       "name": "Mapbox",
       "region": "Worldwide",
-      "hiringRegions": "United States, Europe, Japan",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "USA",
+        "Japan"
+      ],
       "openToIndonesia": false,
       "website": "https://www.mapbox.com/",
       "careersUrl": "https://www.mapbox.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Mapping & GIS Engineering",
-        "Navigation SDKs",
-        "Cloud Services"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -11329,16 +11813,18 @@
     {
       "name": "Marco Polo",
       "region": "North America",
-      "hiringRegions": "North America",
+      "hiringRegions": [
+        "North America",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.marcopolo.me/",
       "careersUrl": "https://jobs.lever.co/marcopolo",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Mobile Engineering",
-        "Consumer Video",
-        "Product"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -11369,16 +11855,18 @@
     {
       "name": "Marketade",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.marketade.com",
       "careersUrl": "https://www.marketade.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "UX Research",
-        "Usability Testing",
-        "Strategy"
+        "it-data-qa",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11408,17 +11896,18 @@
     {
       "name": "MeridianLink",
       "region": "USA",
-      "hiringRegions": "United States (US Remote)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.meridianlink.com/",
       "careersUrl": "https://jobs.ashbyhq.com/meridianlink",
       "openRolesCount": 31,
       "hasDevRoles": true,
       "roleCategories": [
-        "FinTech Software Engineering",
-        "SRE / AWS",
-        "AI Engineering",
-        "Marketing Ops"
+        "it-eng",
+        "it-data-qa",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11449,15 +11938,18 @@
     {
       "name": "MetaLab",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (Remote)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.metalab.com/",
       "careersUrl": "https://job-boards.greenhouse.io/metalab",
       "openRolesCount": 3,
       "hasDevRoles": false,
       "roleCategories": [
-        "Product Design Leadership",
-        "Brand Design"
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11488,16 +11980,22 @@
     {
       "name": "MetaMask (Consensys)",
       "region": "Worldwide",
-      "hiringRegions": "United States, EMEA, Canada, LATAM, APAC",
+      "hiringRegions": [
+        "Worldwide",
+        "APAC",
+        "EMEA",
+        "LATAM",
+        "USA",
+        "Canada"
+      ],
       "openToIndonesia": true,
       "website": "https://metamask.com/",
       "careersUrl": "https://boards.greenhouse.io/consensys",
       "openRolesCount": 10,
       "hasDevRoles": false,
       "roleCategories": [
-        "Web3 Product",
-        "Application Security",
-        "Relationships & Risk"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -11528,16 +12026,19 @@
     {
       "name": "Mixcloud",
       "region": "Europe",
-      "hiringRegions": "United Kingdom / Europe",
+      "hiringRegions": [
+        "Europe",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://www.mixcloud.com/",
       "careersUrl": "https://apply.workable.com/mixcloud/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Audio Streaming Engineering",
-        "Product",
-        "Creator Growth"
+        "it-eng",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11568,16 +12069,17 @@
     {
       "name": "Mixmax",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide / United States",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": true,
       "website": "https://www.mixmax.com/",
       "careersUrl": "https://www.mixmax.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Sales Engagement SaaS",
-        "Full Stack Engineering",
-        "GTM"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -11608,16 +12110,17 @@
     {
       "name": "MixRank",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (23+ countries, 100% remote)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://mixrank.com",
       "careersUrl": "https://app.dover.com/jobs/mixrank",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Data Engineering",
-        "Python / Scraping",
-        "B2B Intelligence"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -11648,16 +12151,18 @@
     {
       "name": "Modern Health",
       "region": "USA",
-      "hiringRegions": "United States (Remote US)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.modernhealth.com/",
       "careersUrl": "https://boards.greenhouse.io/modernhealth",
       "openRolesCount": 6,
       "hasDevRoles": false,
       "roleCategories": [
-        "Mental Health SaaS",
-        "Provider Operations",
-        "Product Marketing"
+        "it-eng",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11687,16 +12192,18 @@
     {
       "name": "Modern Tribe (Liquid Web)",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide / United States",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": true,
       "website": "https://moderntribeagency.com/",
       "careersUrl": "https://jobs.jobvite.com/liquidweb/jobs",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "WordPress / PHP Engineering",
-        "Digital Strategy",
-        "Design"
+        "it-eng",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -11727,16 +12234,21 @@
     {
       "name": "Monthly (Studio.com)",
       "region": "North America",
-      "hiringRegions": "North America / Remote",
+      "hiringRegions": [
+        "North America",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://studio.com/",
       "careersUrl": "https://studio.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "AI Creator Platform",
-        "Product Engineering",
-        "Design"
+        "it-eng",
+        "it-data-qa",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11766,17 +12278,29 @@
     {
       "name": "Mozilla",
       "region": "North America",
-      "hiringRegions": "United States, Canada, United Kingdom, Germany, France, Belgium, Denmark, Finland, Netherlands, Poland, Japan",
+      "hiringRegions": [
+        "North America",
+        "USA",
+        "UK",
+        "Canada",
+        "Germany",
+        "France",
+        "Netherlands",
+        "Poland",
+        "Denmark",
+        "Finland",
+        "Belgium",
+        "Japan"
+      ],
       "openToIndonesia": false,
       "website": "https://www.mozilla.org/",
       "careersUrl": "https://boards.greenhouse.io/mozilla",
       "openRolesCount": 168,
       "hasDevRoles": true,
       "roleCategories": [
-        "Browser & AI Engineering",
-        "Security",
-        "Policy",
-        "Marketing"
+        "it-eng",
+        "it-data-qa",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11807,16 +12331,19 @@
     {
       "name": "mtc.",
       "region": "UK, Europe",
-      "hiringRegions": "United Kingdom, Europe",
+      "hiringRegions": [
+        "Europe",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://www.mtc.co.uk/",
       "careersUrl": "https://www.mtc.co.uk/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "E-Commerce Development",
-        "Web Design",
-        "Digital Marketing"
+        "it-eng",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11847,16 +12374,18 @@
     {
       "name": "Muck Rack",
       "region": "Worldwide",
-      "hiringRegions": "United States (Remote US)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://muckrack.com",
       "careersUrl": "https://boards.greenhouse.io/muckrack",
       "openRolesCount": 4,
       "hasDevRoles": false,
       "roleCategories": [
-        "Sales",
-        "Growth Marketing",
-        "Social Media"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -11886,15 +12415,17 @@
     {
       "name": "Mux",
       "region": "Worldwide",
-      "hiringRegions": "United States (Remote US)",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.mux.com/",
       "careersUrl": "https://jobs.ashbyhq.com/mux",
       "openRolesCount": 1,
       "hasDevRoles": true,
       "roleCategories": [
-        "Full Stack Engineering",
-        "Video Streaming APIs"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -11925,16 +12456,26 @@
     {
       "name": "Nagarro",
       "region": "Worldwide",
-      "hiringRegions": "29 operating countries across Europe, Americas, India, Singapore, Philippines, Thailand, Japan, UAE (Indonesia not listed)",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "North America",
+        "India",
+        "Singapore",
+        "Japan",
+        "Philippines",
+        "Indonesia",
+        "Thailand",
+        "UAE"
+      ],
       "openToIndonesia": false,
       "website": "https://www.nagarro.com/en/",
       "careersUrl": "https://www.nagarro.com/en/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Digital Engineering Consulting",
-        "Cloud / AI",
-        "Enterprise IT"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -11965,17 +12506,15 @@
     {
       "name": "Nationwide",
       "region": "USA",
-      "hiringRegions": "United States (Ohio, Iowa, US Remote)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.nationwide.com/",
       "careersUrl": "https://careers.nationwide.com/",
       "openRolesCount": 0,
       "hasDevRoles": false,
-      "roleCategories": [
-        "Enterprise IT",
-        "Insurance & Actuarial",
-        "Financial Services"
-      ],
+      "roleCategories": [],
       "roleGroups": {
         "en": [
           "Protected US enterprise portal (`careers.nationwide.com` 403 to HTTP bots; US-only hiring)"
@@ -12005,16 +12544,18 @@
     {
       "name": "Netguru",
       "region": "Worldwide",
-      "hiringRegions": "Poland",
+      "hiringRegions": [
+        "Worldwide",
+        "Poland"
+      ],
       "openToIndonesia": false,
       "website": "https://www.netguru.com",
       "careersUrl": "https://apply.workable.com/netguru/",
       "openRolesCount": 19,
       "hasDevRoles": true,
       "roleCategories": [
-        "Backend Engineering",
-        "AI Engineering",
-        "Full Stack Freelance"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -12045,16 +12586,18 @@
     {
       "name": "Netris",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide / United States",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": true,
       "website": "https://netris.io/",
       "careersUrl": "https://netris.io/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "AI Cloud Networking",
-        "Infrastructure Engineering",
-        "DevOps"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -12085,16 +12628,20 @@
     {
       "name": "Netsparker (Invicti)",
       "region": "Worldwide",
-      "hiringRegions": "United States, Europe",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.invicti.com/",
       "careersUrl": "https://www.invicti.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Application Security",
-        "DAST / SAST Engineering",
-        "Enterprise Sales"
+        "it-eng",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -12125,16 +12672,17 @@
     {
       "name": "New Context (Copado)",
       "region": "USA",
-      "hiringRegions": "United States / Global",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.copado.com/",
       "careersUrl": "https://ats.rippling.com/copado/jobs",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "DevSecOps",
-        "Enterprise CI/CD",
-        "Customer Success"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12165,16 +12713,16 @@
     {
       "name": "NEXT",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://nexttrucking.com/",
       "careersUrl": "https://boards.greenhouse.io/nexttrucking",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Freight Tech",
-        "Logistics Engineering",
-        "Operations"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12204,16 +12752,17 @@
     {
       "name": "NoRedInk",
       "region": "UTC-8 to UTC+1",
-      "hiringRegions": "Americas & Western Europe (UTC-8 to UTC+1)",
+      "hiringRegions": [
+        "Europe",
+        "North America"
+      ],
       "openToIndonesia": false,
       "website": "https://www.noredink.com/",
       "careersUrl": "https://www.noredink.com/about/jobs/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "EdTech Engineering",
-        "Elm / Ruby / Python",
-        "Curriculum"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12244,16 +12793,17 @@
     {
       "name": "Nuage",
       "region": "India",
-      "hiringRegions": "India",
+      "hiringRegions": [
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://nuagebiz.tech/",
       "careersUrl": "https://nuagebiz.tech/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Cloud Engineering",
-        "Product Engineering",
-        "Cybersecurity"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -12284,16 +12834,17 @@
     {
       "name": "Nuna",
       "region": "USA",
-      "hiringRegions": "United States (San Francisco, CA / US Remote)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.nuna.com/",
       "careersUrl": "https://jobs.ashbyhq.com/nuna",
       "openRolesCount": 5,
       "hasDevRoles": true,
       "roleCategories": [
-        "Healthcare Software Engineering",
-        "AI Evaluation",
-        "EHR Integrations"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -12324,16 +12875,19 @@
     {
       "name": "O'Reilly Media",
       "region": "USA, UK, JPN, CHN",
-      "hiringRegions": "United States, United Kingdom, Japan, China",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Japan"
+      ],
       "openToIndonesia": false,
       "website": "https://www.oreilly.com/",
       "careersUrl": "https://www.oreilly.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "EdTech Platform",
-        "Technical Publishing",
-        "Engineering & Content"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -12364,16 +12918,19 @@
     {
       "name": "Ocient",
       "region": "USA, Europe, India",
-      "hiringRegions": "United States, Europe, India",
+      "hiringRegions": [
+        "Europe",
+        "USA",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://ocient.com",
       "careersUrl": "https://ocient.com/job-postings/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Database Systems Engineering",
-        "AI Data Platforms",
-        "Sales"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -12404,15 +12961,20 @@
     {
       "name": "Octopus Deploy",
       "region": "Worldwide",
-      "hiringRegions": "Australia / New Zealand, Americas, EMEA",
+      "hiringRegions": [
+        "Worldwide",
+        "EMEA",
+        "North America",
+        "Australia",
+        "New Zealand"
+      ],
       "openToIndonesia": false,
       "website": "https://octopus.com/",
       "careersUrl": "https://boards.greenhouse.io/octopusdeploy",
       "openRolesCount": 5,
       "hasDevRoles": true,
       "roleCategories": [
-        "DevOps Support Engineering",
-        "CI/CD Release Automation"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12443,16 +13005,18 @@
     {
       "name": "Oddball",
       "region": "USA",
-      "hiringRegions": "United States (Washington DC / US Remote)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://oddball.io/",
       "careersUrl": "https://boards.greenhouse.io/oddball",
       "openRolesCount": 20,
       "hasDevRoles": true,
       "roleCategories": [
-        "Federal GovTech Engineering",
-        "Data Engineering",
-        "Delivery Management"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -12483,16 +13047,17 @@
     {
       "name": "Olark",
       "region": "UTC-8 to UTC+1",
-      "hiringRegions": "Americas & Western Europe (UTC-8 to UTC+1)",
+      "hiringRegions": [
+        "Europe",
+        "North America"
+      ],
       "openToIndonesia": false,
       "website": "https://www.olark.com/",
       "careersUrl": "https://apply.workable.com/olark/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Live Chat SaaS",
-        "Full Stack Engineering",
-        "Customer Support"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12522,16 +13087,18 @@
     {
       "name": "Olo",
       "region": "USA",
-      "hiringRegions": "United States (NYC / US Remote), United Kingdom (UK Remote / Belfast)",
+      "hiringRegions": [
+        "USA",
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://www.olo.com/",
       "careersUrl": "https://jobs.lever.co/olo",
       "openRolesCount": 14,
       "hasDevRoles": true,
       "roleCategories": [
-        "Restaurant Commerce Engineering",
-        "Payments",
-        "Product & Sales"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -12562,15 +13129,16 @@
     {
       "name": "OmbuLabs",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (requires 4h/day overlap with UTC-5)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.ombulabs.ai/",
       "careersUrl": "https://www.ombulabs.ai/jobs",
       "openRolesCount": 1,
       "hasDevRoles": true,
       "roleCategories": [
-        "Ruby on Rails Engineering",
-        "Software Upgrades"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12601,16 +13169,18 @@
     {
       "name": "Onna (Reveal)",
       "region": "USA, Europe",
-      "hiringRegions": "United States, Europe",
+      "hiringRegions": [
+        "Europe",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.onna.com/",
       "careersUrl": "https://jobs.jobvite.com/reveal",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "LegalTech AI",
-        "eDiscovery Engineering",
-        "Enterprise Sales"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -12641,15 +13211,18 @@
     {
       "name": "OnTheGoSystems",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://onthegosystems.com/",
       "careersUrl": "https://onthegosystems.com/jobs/",
       "openRolesCount": 1,
       "hasDevRoles": false,
       "roleCategories": [
-        "Content Editing",
-        "WordPress / PHP Products"
+        "it-eng",
+        "it-pm",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -12680,16 +13253,16 @@
     {
       "name": "Opencity Labs",
       "region": "Italy",
-      "hiringRegions": "Italy (Italian-speaking)",
+      "hiringRegions": [
+        "Italy"
+      ],
       "openToIndonesia": false,
       "website": "https://opencitylabs.it/it/",
       "careersUrl": "https://opencitylabs.it/it/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "GovTech SaaS",
-        "Web Engineering",
-        "Public Digital Services"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12720,16 +13293,16 @@
     {
       "name": "OpenCraft",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://opencraft.com/",
       "careersUrl": "https://opencraft.com/jobs/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Open edX Engineering",
-        "Python / Django",
-        "DevOps"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12760,16 +13333,16 @@
     {
       "name": "OpenZeppelin",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (Remote)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.openzeppelin.com/",
       "careersUrl": "https://boards.greenhouse.io/openzeppelin",
       "openRolesCount": 5,
       "hasDevRoles": true,
       "roleCategories": [
-        "Blockchain Security",
-        "Smart Contract Engineering",
-        "Web3 Sales & Support"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12800,16 +13373,19 @@
     {
       "name": "Optoro (Blue Yonder)",
       "region": "Worldwide",
-      "hiringRegions": "United States, Europe, India",
+      "hiringRegions": [
+        "Worldwide",
+        "Europe",
+        "USA",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://blueyonder.com/optoro",
       "careersUrl": "https://careers.blueyonder.com",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Supply Chain SaaS",
-        "Reverse Logistics",
-        "Enterprise Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12840,16 +13416,16 @@
     {
       "name": "Ordermentum",
       "region": "Australia",
-      "hiringRegions": "Australia",
+      "hiringRegions": [
+        "Australia"
+      ],
       "openToIndonesia": false,
       "website": "https://www.ordermentum.com/",
       "careersUrl": "https://www.ordermentum.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "B2B Hospitality SaaS",
-        "Engineering",
-        "Customer Success"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12879,15 +13455,16 @@
     {
       "name": "OutsourcingDev",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.outsourcingdev.com/",
       "careersUrl": "https://www.outsourcingdev.com/careers.html",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Software Outsourcing",
-        "Full Stack Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12917,16 +13494,18 @@
     {
       "name": "Pagepro",
       "region": "UK, PL, Europe",
-      "hiringRegions": "Poland (Białystok), United Kingdom, Europe",
+      "hiringRegions": [
+        "Europe",
+        "UK",
+        "Poland"
+      ],
       "openToIndonesia": false,
       "website": "https://pagepro.co",
       "careersUrl": "https://pagepro.co/career",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Next.js / React Engineering",
-        "Node.js",
-        "Sanity CMS"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -12957,16 +13536,19 @@
     {
       "name": "PagerDuty",
       "region": "USA",
-      "hiringRegions": "United States (Atlanta, SF, NYC, Boston, DC), United Kingdom (London), Portugal (Lisbon)",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Portugal"
+      ],
       "openToIndonesia": false,
       "website": "https://www.pagerduty.com/",
       "careersUrl": "https://boards.greenhouse.io/pagerduty",
       "openRolesCount": 51,
       "hasDevRoles": true,
       "roleCategories": [
-        "Incident Management Engineering",
-        "Cloud Operations",
-        "Sales & Product"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -12997,16 +13579,17 @@
     {
       "name": "Palantir.net",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.palantir.net/",
       "careersUrl": "https://palantir.bamboohr.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Drupal / PHP Engineering",
-        "Digital Strategy",
-        "UX Design"
+        "it-eng",
+        "design"
       ],
       "roleGroups": {
         "en": [
@@ -13037,16 +13620,17 @@
     {
       "name": "Panther Labs",
       "region": "USA, Greece",
-      "hiringRegions": "United States, Greece",
+      "hiringRegions": [
+        "USA",
+        "Greece"
+      ],
       "openToIndonesia": false,
       "website": "https://panther.com/",
       "careersUrl": "https://job-boards.greenhouse.io/pantherlabs",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Cloud SIEM Engineering",
-        "Detection Engineering",
-        "Security"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -13077,16 +13661,18 @@
     {
       "name": "Parsely (Automattic)",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": true,
       "website": "https://www.parse.ly/",
       "careersUrl": "https://www.parse.ly/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Content Analytics SaaS",
-        "WordPress VIP",
-        "Engineering"
+        "it-eng",
+        "it-data-qa",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -13117,16 +13703,16 @@
     {
       "name": "Paylocity",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.paylocity.com/",
       "careersUrl": "https://www.paylocity.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "HR & Payroll SaaS",
-        "Software Engineering",
-        "Sales"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -13157,17 +13743,18 @@
     {
       "name": "Payscale",
       "region": "USA",
-      "hiringRegions": "United States (Remote US), Philippines (Manila Office)",
+      "hiringRegions": [
+        "USA",
+        "Philippines"
+      ],
       "openToIndonesia": false,
       "website": "https://www.payscale.com/",
       "careersUrl": "https://jobs.ashbyhq.com/Payscale",
       "openRolesCount": 13,
       "hasDevRoles": false,
       "roleCategories": [
-        "Compensation SaaS",
-        "Sales",
-        "Marketing",
-        "HR / Talent"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -13197,17 +13784,15 @@
     {
       "name": "Peachworks (Beyond)",
       "region": "USA",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.getbeyond.com/peachworks-restaurant-management-software/",
       "careersUrl": "https://www.getbeyond.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
-      "roleCategories": [
-        "Restaurant POS SaaS",
-        "Merchant Services",
-        "Sales"
-      ],
+      "roleCategories": [],
       "roleGroups": {
         "en": [
           "Parent careers portal (`getbeyond.com/careers/`) serving US restaurant & payments SaaS"
@@ -13236,16 +13821,21 @@
     {
       "name": "Percona",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide (Americas, EMEA, APAC / Malaysia)",
+      "hiringRegions": [
+        "Worldwide",
+        "APAC",
+        "EMEA",
+        "North America",
+        "Malaysia"
+      ],
       "openToIndonesia": true,
       "website": "https://www.percona.com",
       "careersUrl": "https://jobs.ashbyhq.com/percona",
       "openRolesCount": 13,
       "hasDevRoles": true,
       "roleCategories": [
-        "Database Support Engineering",
-        "Cloud / AWS Architecture",
-        "Product Management"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -13276,16 +13866,18 @@
     {
       "name": "Pex",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide / United States",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": true,
       "website": "https://pex.com",
       "careersUrl": "https://pex.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Audio/Video Recognition",
-        "Copyright Attribution SaaS",
-        "Engineering"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -13316,16 +13908,25 @@
     {
       "name": "Platform.sh (Upsun)",
       "region": "Worldwide",
-      "hiringRegions": "United States, Canada, United Kingdom, France, Germany, Spain, Australia, India",
+      "hiringRegions": [
+        "Worldwide",
+        "USA",
+        "UK",
+        "Canada",
+        "Germany",
+        "France",
+        "Spain",
+        "Australia",
+        "India"
+      ],
       "openToIndonesia": false,
       "website": "https://upsun.com/",
       "careersUrl": "https://boards.greenhouse.io/platformsh",
       "openRolesCount": 8,
       "hasDevRoles": true,
       "roleCategories": [
-        "PaaS Cloud Engineering",
-        "Product Management",
-        "Enterprise Sales"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -13356,16 +13957,23 @@
     {
       "name": "Pleo",
       "region": "Europe / UK",
-      "hiringRegions": "Netherlands, Germany, Denmark, Portugal, United Kingdom, Spain",
+      "hiringRegions": [
+        "Europe",
+        "UK",
+        "Germany",
+        "Netherlands",
+        "Spain",
+        "Portugal",
+        "Denmark"
+      ],
       "openToIndonesia": false,
       "website": "https://www.pleo.io/",
       "careersUrl": "https://jobs.ashbyhq.com/pleo",
       "openRolesCount": 22,
       "hasDevRoles": false,
       "roleCategories": [
-        "Risk & Controls",
-        "Revenue Operations",
-        "Sales"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -13401,15 +14009,17 @@
     {
       "name": "Plex",
       "region": "Worldwide",
-      "hiringRegions": "Remote Global (check careers page)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": false,
       "website": "https://www.plex.tv/",
       "careersUrl": "https://www.plex.tv/careers/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Media Engineering",
-        "Product"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -13441,15 +14051,16 @@
     {
       "name": "PNC Financial Services",
       "region": "US",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.pnc.com/",
       "careersUrl": "https://careers.pnc.com/global/en",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "Enterprise Banking Tech",
-        "Operations"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -13480,15 +14091,16 @@
     {
       "name": "Polygon",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide Remote",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": false,
       "website": "https://polygon.technology/",
       "careersUrl": "https://polygon.technology/careers",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "Blockchain Engineering",
-        "Web3 Protocol"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -13520,16 +14132,18 @@
     {
       "name": "PowerSchool",
       "region": "US / North America",
-      "hiringRegions": "United States, Canada",
+      "hiringRegions": [
+        "North America",
+        "USA",
+        "Canada"
+      ],
       "openToIndonesia": false,
       "website": "https://www.powerschool.com/",
       "careersUrl": "https://www.powerschool.com/company/careers/",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "EdTech Engineering",
-        "Customer Success",
-        "Sales"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -13561,15 +14175,16 @@
     {
       "name": "Precision Nutrition",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide Remote (0 openings)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": false,
       "website": "https://www.precisionnutrition.com/",
       "careersUrl": "https://www.precisionnutrition.com/jobs",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Digital Health",
-        "Software Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -13600,15 +14215,16 @@
     {
       "name": "PreviousNext",
       "region": "Australia",
-      "hiringRegions": "Australia",
+      "hiringRegions": [
+        "Australia"
+      ],
       "openToIndonesia": false,
       "website": "https://www.previousnext.com.au/",
       "careersUrl": "https://www.previousnext.com.au/about/careers",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "Drupal Engineering",
-        "Digital Agency"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -13640,16 +14256,19 @@
     {
       "name": "Prezi",
       "region": "Europe / Americas",
-      "hiringRegions": "Europe, United States, LATAM",
+      "hiringRegions": [
+        "Europe",
+        "North America",
+        "LATAM",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://prezi.com/",
       "careersUrl": "https://prezi.com/jobs/",
       "openRolesCount": 3,
       "hasDevRoles": false,
       "roleCategories": [
-        "Market Management",
-        "Client Relations",
-        "Internship"
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -13685,14 +14304,16 @@
     {
       "name": "Prezly",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide Remote",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": false,
       "website": "https://www.prezly.com/",
       "careersUrl": "https://careers.prezly.com/",
       "openRolesCount": 1,
       "hasDevRoles": false,
       "roleCategories": [
-        "Marketing"
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -13724,16 +14345,24 @@
     {
       "name": "Primer",
       "region": "Europe / UK / APAC",
-      "hiringRegions": "United Kingdom, South Africa, Singapore, United States, Austria, Europe",
+      "hiringRegions": [
+        "APAC",
+        "Europe",
+        "USA",
+        "UK",
+        "Austria",
+        "Singapore",
+        "South Africa"
+      ],
       "openToIndonesia": false,
       "website": "https://primer.io/",
       "careersUrl": "https://jobs.ashbyhq.com/primer.io",
       "openRolesCount": 19,
       "hasDevRoles": true,
       "roleCategories": [
-        "Fullstack / Backend / Data Engineering",
-        "Solutions Engineering",
-        "APAC Partnerships & CS"
+        "it-eng",
+        "it-data-qa",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -13769,15 +14398,16 @@
     {
       "name": "Prisma",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide Remote (16+ countries)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": false,
       "website": "https://www.prisma.io/",
       "careersUrl": "https://www.prisma.io/company/careers",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "Developer Tools Engineering",
-        "Database / ORM"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -13809,16 +14439,19 @@
     {
       "name": "Procurify",
       "region": "US / Canada",
-      "hiringRegions": "Canada, United States",
+      "hiringRegions": [
+        "USA",
+        "Canada"
+      ],
       "openToIndonesia": false,
       "website": "https://www.procurify.com/",
       "careersUrl": "https://jobs.ashbyhq.com/procurify",
       "openRolesCount": 10,
       "hasDevRoles": true,
       "roleCategories": [
-        "Full Stack Engineering",
-        "AI Engineering",
-        "Product & Sales"
+        "it-eng",
+        "it-data-qa",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -13854,16 +14487,16 @@
     {
       "name": "Prominent Edge",
       "region": "US",
-      "hiringRegions": "United States (MD / VA)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://prominentedge.com/",
       "careersUrl": "https://jobs.lever.co/prominentedge",
       "openRolesCount": 3,
       "hasDevRoles": true,
       "roleCategories": [
-        "Full Stack Engineering",
-        "Business Support",
-        "IT Support"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -13898,15 +14531,16 @@
     {
       "name": "Quaderno",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide Remote (0 openings)",
+      "hiringRegions": [
+        "Worldwide"
+      ],
       "openToIndonesia": false,
       "website": "https://quaderno.io/",
       "careersUrl": "https://quaderno.io/jobs/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Tax Compliance SaaS",
-        "Engineering"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -13937,15 +14571,18 @@
     {
       "name": "QuestDB",
       "region": "Worldwide",
-      "hiringRegions": "Worldwide Remote, North America",
+      "hiringRegions": [
+        "Worldwide",
+        "North America",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://questdb.com/",
       "careersUrl": "https://questdb.com/careers/",
       "openRolesCount": 3,
       "hasDevRoles": true,
       "roleCategories": [
-        "Core Database Engineering",
-        "Pre-Sales & Sales"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -13981,15 +14618,18 @@
     {
       "name": "Quora",
       "region": "US / Canada / Selected Countries",
-      "hiringRegions": "United States, Canada, Multiple Countries (Senior ML)",
+      "hiringRegions": [
+        "USA",
+        "Canada"
+      ],
       "openToIndonesia": false,
       "website": "https://www.quora.com/",
       "careersUrl": "https://jobs.ashbyhq.com/quora",
       "openRolesCount": 8,
       "hasDevRoles": true,
       "roleCategories": [
-        "Full Stack & Security (US/CA)",
-        "Senior/Staff Machine Learning"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -14025,15 +14665,17 @@
     {
       "name": "Raft",
       "region": "US",
-      "hiringRegions": "United States (US Citizenship required)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://teamraft.com/",
       "careersUrl": "https://teamraft.com/careers/current-opportunities/",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "Defense Mission Software",
-        "AI / Data Platform"
+        "it-eng",
+        "it-data-qa"
       ],
       "roleGroups": {
         "en": [
@@ -14065,16 +14707,20 @@
     {
       "name": "Ramp",
       "region": "US / Canada / UK / Sweden",
-      "hiringRegions": "United States, Canada, United Kingdom, Sweden",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Canada",
+        "Sweden"
+      ],
       "openToIndonesia": false,
       "website": "https://ramp.com/",
       "careersUrl": "https://jobs.ashbyhq.com/ramp",
       "openRolesCount": 185,
       "hasDevRoles": true,
       "roleCategories": [
-        "Cloud / Security / Mobile Engineering",
-        "Product",
-        "Enterprise Sales"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -14111,15 +14757,16 @@
     {
       "name": "ReactiveOps, Inc. (Fairwinds)",
       "region": "US",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://www.fairwinds.com/",
       "careersUrl": "https://www.fairwinds.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "Kubernetes Engineering",
-        "DevOps"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -14151,15 +14798,18 @@
     {
       "name": "real.digital (Kaufland e-commerce)",
       "region": "Germany / Europe",
-      "hiringRegions": "Germany, Europe",
+      "hiringRegions": [
+        "Europe",
+        "Germany"
+      ],
       "openToIndonesia": false,
       "website": "https://kaufland-ecommerce.com/",
       "careersUrl": "https://kaufland-ecommerce.com/en/careers/",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "E-Commerce Engineering",
-        "Marketplace Operations"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -14191,15 +14841,18 @@
     {
       "name": "ReCharge",
       "region": "US / Global",
-      "hiringRegions": "United States, Remote-First",
+      "hiringRegions": [
+        "Worldwide",
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://getrecharge.com/",
       "careersUrl": "https://getrecharge.com/careers/",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "E-Commerce SaaS Engineering",
-        "Product"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -14231,17 +14884,17 @@
     {
       "name": "Recurly",
       "region": "US / Colombia",
-      "hiringRegions": "United States, Colombia",
+      "hiringRegions": [
+        "USA",
+        "Colombia"
+      ],
       "openToIndonesia": false,
       "website": "https://recurly.com/",
       "careersUrl": "https://apply.workable.com/recurly/",
       "openRolesCount": 6,
       "hasDevRoles": false,
       "roleCategories": [
-        "Partner Management",
-        "Product Management",
-        "Revenue Operations",
-        "Finance"
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -14277,16 +14930,23 @@
     {
       "name": "Reddit",
       "region": "US / Europe / CA / AU",
-      "hiringRegions": "United States, United Kingdom, Germany, Netherlands, Canada, Australia",
+      "hiringRegions": [
+        "Europe",
+        "USA",
+        "UK",
+        "Canada",
+        "Germany",
+        "Netherlands",
+        "Australia"
+      ],
       "openToIndonesia": false,
       "website": "https://redditinc.com/",
       "careersUrl": "https://job-boards.greenhouse.io/reddit",
       "openRolesCount": 174,
       "hasDevRoles": true,
       "roleCategories": [
-        "Software Engineering",
-        "Ad Sales & Partnerships",
-        "Operations"
+        "it-eng",
+        "marketing"
       ],
       "roleGroups": {
         "en": [
@@ -14322,15 +14982,16 @@
     {
       "name": "Redox",
       "region": "US",
-      "hiringRegions": "United States",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://redoxengine.com/",
       "careersUrl": "https://redoxengine.com/company/careers/",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "Healthcare API Engineering",
-        "Platform Security"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -14361,15 +15022,16 @@
     {
       "name": "Reducer",
       "region": "UK",
-      "hiringRegions": "United Kingdom",
+      "hiringRegions": [
+        "UK"
+      ],
       "openToIndonesia": false,
       "website": "https://reducer.co.uk/",
       "careersUrl": "https://reducer.co.uk/careers",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "FinTech Engineering",
-        "Operations"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -14400,15 +15062,16 @@
     {
       "name": "reinteractive",
       "region": "Australia",
-      "hiringRegions": "Australia",
+      "hiringRegions": [
+        "Australia"
+      ],
       "openToIndonesia": false,
       "website": "https://reinteractive.com/",
       "careersUrl": "https://reinteractive.com/careers",
       "openRolesCount": 0,
       "hasDevRoles": true,
       "roleCategories": [
-        "Ruby on Rails Engineering",
-        "OpsCare"
+        "it-eng"
       ],
       "roleGroups": {
         "en": [
@@ -14439,16 +15102,15 @@
     {
       "name": "RenoFi",
       "region": "US",
-      "hiringRegions": "United States (manual browser check)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://renofi.com/",
       "careersUrl": "https://www.renofi.com/",
       "openRolesCount": 0,
       "hasDevRoles": false,
-      "roleCategories": [
-        "FinTech",
-        "Lending & Operations"
-      ],
+      "roleCategories": [],
       "roleGroups": {
         "en": [
           "Check official careers portal for current openings"
@@ -14478,16 +15140,19 @@
     {
       "name": "Replit",
       "region": "US / UK / Japan",
-      "hiringRegions": "United States, United Kingdom, Japan",
+      "hiringRegions": [
+        "USA",
+        "UK",
+        "Japan"
+      ],
       "openToIndonesia": false,
       "website": "https://replit.com/",
       "careersUrl": "https://jobs.ashbyhq.com/replit",
       "openRolesCount": 36,
       "hasDevRoles": true,
       "roleCategories": [
-        "Compute / Mobile / Security Engineering",
-        "Product",
-        "Enterprise"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -14523,15 +15188,17 @@
     {
       "name": "Roadtrippers (Roadpass Digital)",
       "region": "US",
-      "hiringRegions": "United States (0 openings)",
+      "hiringRegions": [
+        "USA"
+      ],
       "openToIndonesia": false,
       "website": "https://roadtrippers.com/",
       "careersUrl": "https://apply.workable.com/roadpass-digital-1/",
       "openRolesCount": 0,
       "hasDevRoles": false,
       "roleCategories": [
-        "Travel Platform Engineering",
-        "Product"
+        "it-eng",
+        "it-pm"
       ],
       "roleGroups": {
         "en": [
@@ -14563,18 +15230,20 @@
     {
       "name": "rtCamp",
       "region": "Worldwide / APAC",
-      "hiringRegions": "Worldwide, APAC Remote",
+      "hiringRegions": [
+        "Worldwide",
+        "APAC"
+      ],
       "openToIndonesia": true,
       "website": "https://rtcamp.com/",
       "careersUrl": "https://erp.rtcamp.com/careers",
       "openRolesCount": 12,
       "hasDevRoles": false,
       "roleCategories": [
-        "Project Management (APAC Remote)",
-        "Frappe / ERPNext",
-        "Marketing",
-        "Design",
-        "Sales & HR"
+        "it-eng",
+        "it-pm",
+        "design",
+        "marketing"
       ],
       "roleGroups": {
         "en": [

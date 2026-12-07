@@ -288,12 +288,24 @@ function syncIndonesiaControlVisibility() {
   }
 }
 
+function getHiringRegions(company) {
+  const hr = company?.hiringRegions
+  if (Array.isArray(hr)) return hr.filter((t) => typeof t === 'string' && t.trim())
+  if (typeof hr === 'string' && hr.trim()) {
+    return hr
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean)
+  }
+  return []
+}
+
 function populateRegionDropdown() {
   const copy = UI_COPY[state.lang] || UI_COPY.en
   const prevValue = state.region
   const presentTags = new Set()
   companies.forEach((c) => {
-    ;(c.hiringRegions || []).forEach((tag) => presentTags.add(tag))
+    getHiringRegions(c).forEach((tag) => presentTags.add(tag))
   })
 
   el.regionFilter.innerHTML = ''
@@ -403,7 +415,7 @@ function getFilteredCompanies() {
       return false
     }
     if (state.region !== 'ALL') {
-      const regions = Array.isArray(c.hiringRegions) ? c.hiringRegions : []
+      const regions = getHiringRegions(c)
       if (!regions.includes(state.region)) return false
     }
     if (state.roleGroup !== 'ALL') {
@@ -418,7 +430,7 @@ function getFilteredCompanies() {
     const haystack = [
       c.name,
       c.region,
-      ...(c.hiringRegions || []),
+      ...getHiringRegions(c),
       pickText(c.workPolicy, 'en'),
       pickText(c.workPolicy, 'id'),
       pickText(c.salaryInfo, 'en'),
