@@ -167,6 +167,10 @@ const UI_COPY = {
 const companies = Array.isArray(directoryData?.companies) ? directoryData.companies : []
 const meta = directoryData?.meta || {}
 
+const VALID_ROLE_GROUPS = new Set(['it-eng', 'it-data-qa', 'it-pm', 'design', 'marketing'])
+const VALID_STATUSES = new Set(['OPEN', 'NONE', 'SAVED'])
+const VALID_PER_PAGE = new Set([15, 25, 50, 100])
+
 const state = {
   lang: getQuickFallbackLocale(),
   visitorCountry: getQuickCountryFallback(),
@@ -178,6 +182,64 @@ const state = {
   page: 1,
   perPage: 25,
   saved: loadSavedIds()
+}
+
+function hydrateStateFromUrl() {
+  try {
+    const params = new URLSearchParams(window.location.search)
+    const q = params.get('q')
+    if (q) state.search = q.trim()
+
+    const region = params.get('region')
+    if (region && region !== 'ALL') state.region = region.trim()
+
+    const role = params.get('role')
+    if (role && VALID_ROLE_GROUPS.has(role)) state.roleGroup = role
+
+    const status = params.get('status')
+    if (status && VALID_STATUSES.has(status.toUpperCase())) {
+      state.status = status.toUpperCase()
+    }
+
+    const idFlag = params.get('id')
+    if (idFlag === '1' || idFlag === 'true') state.indonesiaOnly = true
+
+    const perPage = Number(params.get('perPage'))
+    if (VALID_PER_PAGE.has(perPage)) state.perPage = perPage
+
+    const page = Number(params.get('page'))
+    if (Number.isInteger(page) && page >= 1) state.page = page
+
+    const lang = params.get('lang')
+    if (lang === 'en' || lang === 'id') {
+      state.lang = setStoredLocale(lang)
+    }
+  } catch {
+    // Ignore malformed query strings
+  }
+}
+
+function syncUrlFromState() {
+  try {
+    const params = new URLSearchParams()
+    const q = state.search.trim()
+    if (q) params.set('q', q)
+    if (state.region && state.region !== 'ALL') params.set('region', state.region)
+    if (state.roleGroup && state.roleGroup !== 'ALL') params.set('role', state.roleGroup)
+    if (state.status && state.status !== 'ALL') params.set('status', state.status)
+    if (state.indonesiaOnly) params.set('id', '1')
+    if (state.perPage !== 25) params.set('perPage', String(state.perPage))
+    if (state.page > 1) params.set('page', String(state.page))
+
+    const qs = params.toString()
+    const nextUrl = `${window.location.pathname}${qs ? `?${qs}` : ''}${window.location.hash || ''}`
+    const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash || ''}`
+    if (nextUrl !== currentUrl) {
+      window.history.replaceState(null, '', nextUrl)
+    }
+  } catch {
+    // Ignore history API restrictions
+  }
 }
 
 function trackEvent(eventName, payload = {}) {
@@ -312,8 +374,8 @@ function renderLangSwitcher() {
 }
 
 function syncIndonesiaControlVisibility() {
-  const isIdVisitor = state.visitorCountry === 'ID'
-  if (isIdVisitor) {
+  const showControl = state.visitorCountry === 'ID' || state.indonesiaOnly
+  if (showControl) {
     el.indonesiaFilterWrap.classList.remove('hidden')
     el.indonesiaFilterWrap.classList.add('inline-flex')
   } else {
@@ -322,6 +384,15 @@ function syncIndonesiaControlVisibility() {
     state.indonesiaOnly = false
     el.indonesiaOnlyCheckbox.checked = false
   }
+}
+
+function syncControlsFromState() {
+  el.searchInput.value = state.search
+  el.regionFilter.value = state.region
+  el.roleGroupFilter.value = state.roleGroup
+  el.statusFilter.value = state.status
+  el.indonesiaOnlyCheckbox.checked = Boolean(state.indonesiaOnly)
+  if (el.perPageSelect) el.perPageSelect.value = String(state.perPage)
 }
 
 function getHiringRegions(company) {
@@ -448,7 +519,7 @@ function updateStats() {
 function getFilteredCompanies() {
   const q = state.search.trim().toLowerCase()
   return companies.filter((c) => {
-    if (state.visitorCountry === 'ID' && state.indonesiaOnly && !c.openToIndonesia) {
+    if (state.indonesiaOnly && !c.openToIndonesia) {
       return false
     }
     if (state.region !== 'ALL') {
@@ -583,6 +654,8 @@ function render() {
   const startIdx = (state.page - 1) * state.perPage
   const endIdx = Math.min(startIdx + state.perPage, list.length)
   const pageItems = list.slice(startIdx, endIdx)
+
+  syncUrlFromState()
 
   el.resultCount.textContent = copy.showingCount(
     list.length ? startIdx + 1 : 0,
@@ -842,20 +915,26 @@ el.resetBtn.addEventListener('click', () => {
 el.tableBody.addEventListener('click', handleListInteraction)
 el.mobileContainer.addEventListener('click', handleListInteraction)
 
+hydrateStateFromUrl()
+applyDocumentLang(state.lang)
 syncIndonesiaControlVisibility()
 renderLangSwitcher()
 applyStaticCopy()
+syncControlsFromState()
 render()
 
 detectVisitorProfile().then(({ country, lang }) => {
+  const hasUrlLang = new URLSearchParams(window.location.search).has('lang')
+  const nextLang = hasUrlLang ? state.lang : lang
   const countryChanged = country !== state.visitorCountry
-  const langChanged = lang !== state.lang
+  const langChanged = nextLang !== state.lang
   state.visitorCountry = country
-  state.lang = lang
+  state.lang = nextLang
   syncIndonesiaControlVisibility()
   if (langChanged || countryChanged) {
     renderLangSwitcher()
     applyStaticCopy()
+    syncControlsFromState()
     render()
   }
 })
