@@ -101,7 +101,7 @@
       </section>
 
       <!-- Filters & Search -->
-      <section aria-label="Search and filters" class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4 sm:p-5 space-y-4">
+      <section id="results-anchor" aria-label="Search and filters" class="rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4 sm:p-5 space-y-4">
         <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-12">
           <div class="sm:col-span-2 lg:col-span-5">
             <label id="label-search" for="search-input" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
@@ -172,13 +172,27 @@
               <span id="label-indonesia-only">Open to Indonesia applicants</span>
             </label>
           </div>
-          <button
-            id="reset-filters-btn"
-            type="button"
-            class="rounded-lg border border-chelsea-blue/35 bg-chelsea-950/80 px-3 py-1.5 font-semibold text-slate-200 transition hover:border-chelsea-bright hover:text-white"
-          >
-            Reset Filters
-          </button>
+          <div class="flex flex-wrap items-center gap-2">
+            <label for="per-page-select" class="inline-flex items-center gap-1.5 text-xs text-slate-400">
+              <span id="label-per-page">Per page:</span>
+              <select
+                id="per-page-select"
+                class="rounded-lg border border-chelsea-blue/35 bg-chelsea-950/90 px-2.5 py-1.5 text-xs font-semibold text-white focus:border-chelsea-bright focus:outline-none focus:ring-2 focus:ring-chelsea-bright/40"
+              >
+                <option value="15">15</option>
+                <option value="25" selected>25</option>
+                <option value="50">50</option>
+                <option value="100">100</option>
+              </select>
+            </label>
+            <button
+              id="reset-filters-btn"
+              type="button"
+              class="rounded-lg border border-chelsea-blue/35 bg-chelsea-950/80 px-3 py-1.5 font-semibold text-slate-200 transition hover:border-chelsea-bright hover:text-white"
+            >
+              Reset Filters
+            </button>
+          </div>
         </div>
       </section>
 
@@ -212,6 +226,16 @@
       >
         No companies match the current filters.
       </div>
+
+      <!-- Pagination -->
+      <nav
+        id="pagination-bar"
+        aria-label="Pagination"
+        class="hidden flex-col gap-3 rounded-2xl border border-chelsea-blue/25 bg-chelsea-900/70 p-4 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <p id="pagination-info" class="text-xs text-slate-300 text-center sm:text-left"></p>
+        <div id="pagination-controls" class="flex flex-wrap items-center justify-center gap-1.5"></div>
+      </nav>
     </main>
 
     <script type="module" src="/src/remote-jobs.js"></script>

@@ -83,7 +83,16 @@ const UI_COPY = {
     savedBtn: 'Saved',
     saveTitle: 'Save locally in browser',
     emptyState: 'No companies match the current filters.',
-    showingCount: (shown, total) => `Showing ${shown} of ${total} companies`
+    perPageLabel: 'Per page:',
+    prevBtn: 'Prev',
+    nextBtn: 'Next',
+    pageOf: (page, totalPages) => `Page ${page} of ${totalPages}`,
+    showingCount: (start, end, filtered, total) =>
+      filtered === 0
+        ? `Showing 0 of ${total} companies`
+        : filtered === total
+          ? `Showing ${start}–${end} of ${total} companies`
+          : `Showing ${start}–${end} of ${filtered} matched (${total} total)`
   },
   id: {
     pageTitle: 'Direktori Perusahaan Remote',
@@ -142,7 +151,16 @@ const UI_COPY = {
     savedBtn: 'Tersimpan',
     saveTitle: 'Simpan di browser ini',
     emptyState: 'Tidak ada perusahaan yang sesuai dengan filter saat ini.',
-    showingCount: (shown, total) => `Menampilkan ${shown} dari ${total} perusahaan`
+    perPageLabel: 'Per halaman:',
+    prevBtn: 'Sebelumnya',
+    nextBtn: 'Berikutnya',
+    pageOf: (page, totalPages) => `Halaman ${page} dari ${totalPages}`,
+    showingCount: (start, end, filtered, total) =>
+      filtered === 0
+        ? `Menampilkan 0 dari ${total} perusahaan`
+        : filtered === total
+          ? `Menampilkan ${start}–${end} dari ${total} perusahaan`
+          : `Menampilkan ${start}–${end} dari ${filtered} hasil (${total} total)`
   }
 }
 
@@ -157,7 +175,19 @@ const state = {
   indonesiaOnly: false,
   roleGroup: 'ALL',
   status: 'ALL',
+  page: 1,
+  perPage: 25,
   saved: loadSavedIds()
+}
+
+function trackEvent(eventName, payload = {}) {
+  try {
+    if (typeof window !== 'undefined' && typeof window.umami?.track === 'function') {
+      window.umami.track(eventName, payload)
+    }
+  } catch {
+    // Ignore analytics errors if blocked
+  }
 }
 
 applyDocumentLang(state.lang)
@@ -191,6 +221,9 @@ const el = {
   labelStatus: document.getElementById('label-status'),
   statusFilter: document.getElementById('status-filter'),
   resultCount: document.getElementById('result-count'),
+  resultsAnchor: document.getElementById('results-anchor'),
+  labelPerPage: document.getElementById('label-per-page'),
+  perPageSelect: document.getElementById('per-page-select'),
   resetBtn: document.getElementById('reset-filters-btn'),
   thNo: document.getElementById('th-no'),
   thCompany: document.getElementById('th-company'),
@@ -201,7 +234,10 @@ const el = {
   thLinks: document.getElementById('th-links'),
   tableBody: document.getElementById('desktop-table-body'),
   mobileContainer: document.getElementById('mobile-cards-container'),
-  emptyState: document.getElementById('empty-state')
+  emptyState: document.getElementById('empty-state'),
+  paginationBar: document.getElementById('pagination-bar'),
+  paginationInfo: document.getElementById('pagination-info'),
+  paginationControls: document.getElementById('pagination-controls')
 }
 
 function loadSavedIds() {
@@ -369,6 +405,7 @@ function applyStaticCopy() {
   el.labelIndonesiaOnly.textContent = c.indonesiaOnlyLabel
   el.labelRoleGroup.textContent = c.roleGroupLabel
   el.labelStatus.textContent = c.statusLabel
+  if (el.labelPerPage) el.labelPerPage.textContent = c.perPageLabel
   el.resetBtn.textContent = c.resetFilters
   el.emptyState.textContent = c.emptyState
 
@@ -461,15 +498,18 @@ function renderIndonesiaBadge(company, copy) {
 function renderLinksHtml(company, copy) {
   const site = safeUrl(company.website)
   const careers = safeUrl(company.careersUrl)
+  const nameAttr = escapeHtml(company.name || '')
+  const regionAttr = escapeHtml(company.region || '')
+  const idAttr = company.openToIndonesia ? 'true' : 'false'
   const parts = []
   if (site) {
     parts.push(
-      `<a href="${escapeHtml(site)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-lg border border-chelsea-blue/40 bg-chelsea-950/90 px-2.5 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-chelsea-bright hover:text-white">${escapeHtml(copy.websiteBtn)}</a>`
+      `<a href="${escapeHtml(site)}" target="_blank" rel="noopener noreferrer" data-track-link="website" data-company="${nameAttr}" data-region="${regionAttr}" class="inline-flex items-center rounded-lg border border-chelsea-blue/40 bg-chelsea-950/90 px-2.5 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-chelsea-bright hover:text-white">${escapeHtml(copy.websiteBtn)}</a>`
     )
   }
   if (careers && careers !== site) {
     parts.push(
-      `<a href="${escapeHtml(careers)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-lg border border-chelsea-bright/60 bg-chelsea-blue/90 px-2.5 py-1.5 text-xs font-semibold text-white transition hover:bg-chelsea-bright">${escapeHtml(copy.careersBtn)}</a>`
+      `<a href="${escapeHtml(careers)}" target="_blank" rel="noopener noreferrer" data-track-link="careers" data-company="${nameAttr}" data-region="${regionAttr}" data-open-id="${idAttr}" class="inline-flex items-center rounded-lg border border-chelsea-bright/60 bg-chelsea-blue/90 px-2.5 py-1.5 text-xs font-semibold text-white transition hover:bg-chelsea-bright">${escapeHtml(copy.careersBtn)}</a>`
     )
   }
   return parts.join('')
@@ -481,14 +521,77 @@ function renderBookmarkBtn(company, copy) {
   const activeClass = saved
     ? 'border-chelsea-gold/60 bg-chelsea-gold/20 text-chelsea-gold'
     : 'border-slate-700 bg-chelsea-950/80 text-slate-400 hover:border-chelsea-gold/50 hover:text-chelsea-gold'
-  return `<button type="button" data-bookmark="${escapeHtml(key)}" aria-pressed="${saved}" title="${escapeHtml(copy.saveTitle)}" class="inline-flex items-center rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${activeClass}">${escapeHtml(saved ? copy.savedBtn : copy.saveBtn)}</button>`
+  return `<button type="button" data-bookmark="${escapeHtml(key)}" data-company="${escapeHtml(company.name || '')}" aria-pressed="${saved}" title="${escapeHtml(copy.saveTitle)}" class="inline-flex items-center rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${activeClass}">${escapeHtml(saved ? copy.savedBtn : copy.saveBtn)}</button>`
+}
+
+function getPageNumbers(current, total) {
+  if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1)
+  const pages = [1]
+  const start = Math.max(2, current - 1)
+  const end = Math.min(total - 1, current + 1)
+  if (start > 2) pages.push('...')
+  for (let p = start; p <= end; p++) pages.push(p)
+  if (end < total - 1) pages.push('...')
+  pages.push(total)
+  return pages
+}
+
+function renderPagination(totalItems, totalPages, startIdx, endIdx, copy) {
+  if (!el.paginationBar || !el.paginationControls || !el.paginationInfo) return
+  if (totalItems === 0 || totalPages <= 1) {
+    el.paginationBar.classList.add('hidden')
+    el.paginationBar.classList.remove('flex')
+    return
+  }
+  el.paginationBar.classList.remove('hidden')
+  el.paginationBar.classList.add('flex')
+  el.paginationInfo.textContent = `${copy.pageOf(state.page, totalPages)} · ${copy.showingCount(startIdx + 1, endIdx, totalItems, companies.length)}`
+
+  const mkNavBtn = (targetPage, label, disabled) => {
+    const cls = disabled
+      ? 'cursor-not-allowed border-slate-800 bg-chelsea-950/40 text-slate-600'
+      : 'border-chelsea-blue/35 bg-chelsea-950/90 text-slate-200 hover:border-chelsea-bright hover:text-white'
+    return `<button type="button" data-page="${targetPage}" ${disabled ? 'disabled' : ''} class="min-h-[34px] rounded-lg border px-3 py-1.5 text-xs font-semibold transition ${cls}">${escapeHtml(label)}</button>`
+  }
+
+  const pageBtns = getPageNumbers(state.page, totalPages)
+    .map((item) => {
+      if (item === '...') {
+        return '<span class="px-1.5 text-xs text-slate-500">…</span>'
+      }
+      const active = item === state.page
+      const cls = active
+        ? 'border-chelsea-bright bg-chelsea-blue text-white shadow-sm shadow-chelsea-blue/40'
+        : 'border-chelsea-blue/30 bg-chelsea-950/80 text-slate-300 hover:border-chelsea-bright hover:text-white'
+      return `<button type="button" data-page="${item}" aria-current="${active ? 'page' : 'false'}" class="min-h-[34px] min-w-[34px] rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${cls}">${item}</button>`
+    })
+    .join('')
+
+  el.paginationControls.innerHTML =
+    mkNavBtn(state.page - 1, copy.prevBtn, state.page <= 1) +
+    pageBtns +
+    mkNavBtn(state.page + 1, copy.nextBtn, state.page >= totalPages)
 }
 
 function render() {
   const copy = UI_COPY[state.lang] || UI_COPY.en
   const list = getFilteredCompanies()
-  el.resultCount.textContent = copy.showingCount(list.length, companies.length)
+  const totalPages = Math.max(1, Math.ceil(list.length / state.perPage))
+  if (state.page > totalPages) state.page = totalPages
+  if (state.page < 1) state.page = 1
+
+  const startIdx = (state.page - 1) * state.perPage
+  const endIdx = Math.min(startIdx + state.perPage, list.length)
+  const pageItems = list.slice(startIdx, endIdx)
+
+  el.resultCount.textContent = copy.showingCount(
+    list.length ? startIdx + 1 : 0,
+    endIdx,
+    list.length,
+    companies.length
+  )
   updateStats()
+  renderPagination(list.length, totalPages, startIdx, endIdx, copy)
 
   if (!list.length) {
     el.tableBody.innerHTML = ''
@@ -499,9 +602,9 @@ function render() {
 
   el.emptyState.classList.add('hidden')
 
-  el.tableBody.innerHTML = list
+  el.tableBody.innerHTML = pageItems
     .map((c, idx) => {
-      const rowNum = idx + 1
+      const rowNum = startIdx + idx + 1
       const workPolicy = pickText(c.workPolicy, state.lang)
       const salaryInfo = pickText(c.salaryInfo, state.lang)
       const notes = pickText(c.notes, state.lang)
@@ -550,9 +653,9 @@ function render() {
     })
     .join('')
 
-  el.mobileContainer.innerHTML = list
+  el.mobileContainer.innerHTML = pageItems
     .map((c, idx) => {
-      const rowNum = idx + 1
+      const rowNum = startIdx + idx + 1
       const workPolicy = pickText(c.workPolicy, state.lang)
       const salaryInfo = pickText(c.salaryInfo, state.lang)
       const notes = pickText(c.notes, state.lang)
@@ -604,24 +707,48 @@ function render() {
 
 function setLang(nextLang) {
   state.lang = setStoredLocale(nextLang)
+  trackEvent('filter-change', { filter: 'lang', value: state.lang })
   renderLangSwitcher()
   applyStaticCopy()
   render()
 }
 
-function handleBookmarkClick(event) {
+function handleListInteraction(event) {
+  const link = event.target.closest('[data-track-link]')
+  if (link) {
+    const kind = link.getAttribute('data-track-link')
+    const company = link.getAttribute('data-company') || ''
+    const region = link.getAttribute('data-region') || ''
+    if (kind === 'careers') {
+      trackEvent('click-careers', {
+        company,
+        region,
+        openToIndonesia: link.getAttribute('data-open-id') === 'true'
+      })
+    } else if (kind === 'website') {
+      trackEvent('click-website', { company, region })
+    }
+    return
+  }
+
   const btn = event.target.closest('[data-bookmark]')
   if (!btn) return
   const key = btn.getAttribute('data-bookmark')
   if (!key) return
+  const company = btn.getAttribute('data-company') || key
+  let action = 'save'
   if (state.saved.has(key)) {
     state.saved.delete(key)
+    action = 'remove'
   } else {
     state.saved.add(key)
   }
+  trackEvent('toggle-bookmark', { company, action })
   persistSavedIds()
   render()
 }
+
+let searchTrackTimer = null
 
 el.langSwitcher.addEventListener('click', (e) => {
   const btn = e.target.closest('[data-lang]')
@@ -631,28 +758,70 @@ el.langSwitcher.addEventListener('click', (e) => {
 
 el.searchInput.addEventListener('input', (e) => {
   state.search = e.target.value
+  state.page = 1
   render()
+  clearTimeout(searchTrackTimer)
+  const trimmed = state.search.trim()
+  if (trimmed.length >= 2) {
+    searchTrackTimer = setTimeout(() => {
+      trackEvent('search-query', {
+        query: trimmed.slice(0, 60).toLowerCase(),
+        results: getFilteredCompanies().length
+      })
+    }, 1200)
+  }
 })
 
 el.regionFilter.addEventListener('change', (e) => {
   state.region = e.target.value
+  state.page = 1
+  trackEvent('filter-change', { filter: 'region', value: state.region })
   render()
 })
 
 el.indonesiaOnlyCheckbox.addEventListener('change', (e) => {
   state.indonesiaOnly = Boolean(e.target.checked)
+  state.page = 1
+  trackEvent('filter-change', { filter: 'indonesiaOnly', value: String(state.indonesiaOnly) })
   render()
 })
 
 el.roleGroupFilter.addEventListener('change', (e) => {
   state.roleGroup = e.target.value
+  state.page = 1
+  trackEvent('filter-change', { filter: 'roleGroup', value: state.roleGroup })
   render()
 })
 
 el.statusFilter.addEventListener('change', (e) => {
   state.status = e.target.value
+  state.page = 1
+  trackEvent('filter-change', { filter: 'status', value: state.status })
   render()
 })
+
+if (el.perPageSelect) {
+  el.perPageSelect.addEventListener('change', (e) => {
+    const val = Number(e.target.value)
+    state.perPage = Number.isFinite(val) && val > 0 ? val : 25
+    state.page = 1
+    trackEvent('filter-change', { filter: 'perPage', value: String(state.perPage) })
+    render()
+  })
+}
+
+if (el.paginationControls) {
+  el.paginationControls.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-page]')
+    if (!btn || btn.disabled) return
+    const nextPage = Number(btn.getAttribute('data-page'))
+    if (!Number.isFinite(nextPage) || nextPage === state.page) return
+    state.page = nextPage
+    trackEvent('pagination-click', { page: state.page, perPage: state.perPage })
+    render()
+    el.resultsAnchor?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  })
+}
 
 el.resetBtn.addEventListener('click', () => {
   state.search = ''
@@ -660,16 +829,18 @@ el.resetBtn.addEventListener('click', () => {
   state.indonesiaOnly = false
   state.roleGroup = 'ALL'
   state.status = 'ALL'
+  state.page = 1
   el.searchInput.value = ''
   el.regionFilter.value = 'ALL'
   el.indonesiaOnlyCheckbox.checked = false
   el.roleGroupFilter.value = 'ALL'
   el.statusFilter.value = 'ALL'
+  trackEvent('reset-filters')
   render()
 })
 
-el.tableBody.addEventListener('click', handleBookmarkClick)
-el.mobileContainer.addEventListener('click', handleBookmarkClick)
+el.tableBody.addEventListener('click', handleListInteraction)
+el.mobileContainer.addEventListener('click', handleListInteraction)
 
 syncIndonesiaControlVisibility()
 renderLangSwitcher()
