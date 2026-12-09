@@ -209,11 +209,6 @@ function hydrateStateFromUrl() {
 
     const page = Number(params.get('page'))
     if (Number.isInteger(page) && page >= 1) state.page = page
-
-    const lang = params.get('lang')
-    if (lang === 'en' || lang === 'id') {
-      state.lang = setStoredLocale(lang)
-    }
   } catch {
     // Ignore malformed query strings
   }
@@ -916,7 +911,6 @@ el.tableBody.addEventListener('click', handleListInteraction)
 el.mobileContainer.addEventListener('click', handleListInteraction)
 
 hydrateStateFromUrl()
-applyDocumentLang(state.lang)
 syncIndonesiaControlVisibility()
 renderLangSwitcher()
 applyStaticCopy()
@@ -924,12 +918,10 @@ syncControlsFromState()
 render()
 
 detectVisitorProfile().then(({ country, lang }) => {
-  const hasUrlLang = new URLSearchParams(window.location.search).has('lang')
-  const nextLang = hasUrlLang ? state.lang : lang
   const countryChanged = country !== state.visitorCountry
-  const langChanged = nextLang !== state.lang
+  const langChanged = lang !== state.lang
   state.visitorCountry = country
-  state.lang = nextLang
+  state.lang = lang
   syncIndonesiaControlVisibility()
   if (langChanged || countryChanged) {
     renderLangSwitcher()
